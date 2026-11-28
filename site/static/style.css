@@ -612,3 +612,13 @@ body.ai-open .wa,body.ai-open .ai-fab{display:none}
 .yt-play::after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
 
 .social-old{margin-top:10px;font-size:12px;color:#8a8f96}.social-old a{color:#8a8f96;text-decoration:underline;text-underline-offset:2px}.social-old a:hover{color:var(--acc)}
+
+.social a{color:#fff;border-color:transparent}
+.social a.s-instagram{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.social a.s-facebook{background:#1877f2}
+.social a.s-youtube{background:#ff0000}
+.social a.s-linkedin{background:#0a66c2}
+.social a.s-x{background:#000}
+.social a.s-tiktok{background:#000}
+.social a.s-whatsapp{background:#25d366}
+.social a.s-tiktok:hover,.social a.s-tiktok:focus-visible{background:#111}
