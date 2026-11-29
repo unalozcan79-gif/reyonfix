@@ -662,7 +662,7 @@ def write_ai_files():
     # llms.txt — yapay zekâ asistanları için özet
     L = 'en'
     lines = ['# Reyonfix', '',
-             '> Reyonfix is the brand of Huzur Pano (Istanbul, Turkey, founded 1994). It designs, manufactures and installs made-to-measure fixtures for supermarkets, greengrocers, olive and deli counters, bakeries, cafés and specialty stores. 200+ models in 13 categories. Production in its own 2,000 m² factory in Sancaktepe, Istanbul. Website available in Turkish, English, German, French and Arabic.',
+             '> Reyonfix is the brand of Huzur Pano (Istanbul, Turkey, founded 1994). It designs, manufactures and installs made-to-measure fixtures for supermarkets, greengrocers, olive and deli counters, bakeries, cafés and specialty stores. 700+ models in 13 categories. Production in its own 2,000 m² factory in Sancaktepe, Istanbul. Website available in Turkish, English, German, French and Arabic.',
              '', '## Key facts', '',
              '- Manufacturer: Huzur Pano (brand: Reyonfix), founded 1994, Istanbul, Turkey',
              '- Products are made to measure; materials, colours and accessories are chosen per project',
