@@ -45,6 +45,6 @@ C = {
 'MOBILE · WHATSAPP': ('MOBIEL · WHATSAPP', 'მობილური · WHATSAPP'),
 'E-MAIL · WEB': ('E-MAIL · WEB', 'ელფოსტა · ვები'),
 'This catalogue presents a selection of our range; visit our website for all 200\ue09d models. All products are made to measure in the size and colour you need; scene images are illustrative.':
- ('Deze catalogus toont een selectie uit ons assortiment; bezoek onze website voor alle 200+ modellen. Alle producten worden op maat gemaakt in de afmeting en kleur die u nodig heeft; sfeerbeelden zijn ter illustratie.',
-  'ეს კატალოგი ჩვენი ასორტიმენტის ნაწილს წარმოადგენს; ყველა 200+ მოდელისთვის ეწვიეთ ჩვენს ვებგვერდს. ყველა პროდუქტი მზადდება ზომაზე, თქვენთვის საჭირო ზომითა და ფერით; სურათები საილუსტრაციოა.'),
+ ('Deze catalogus toont een selectie uit ons assortiment van meer dan 700 modellen; neem contact met ons op voor het volledige assortiment. Alle producten worden op maat gemaakt in de afmeting en kleur die u nodig heeft; sfeerbeelden zijn ter illustratie.',
+  'ეს კატალოგი წარმოადგენს არჩეულ მოდელებს ჩვენი 700-ზე მეტი მოდელის ასორტიმენტიდან; სრული ასორტიმენტისთვის დაგვიკავშირდით. ყველა პროდუქტი მზადდება ზომაზე, თქვენთვის საჭირო ზომითა და ფერით; სურათები საილუსტრაციოა.'),
 }
