@@ -11,14 +11,18 @@
     "en": "Island Promotion Stand",
     "de": "Mittelraum-Aktionsstand",
     "fr": "Présentoir promotionnel central",
-    "ar": "ستاند عروض وسطي"
+    "ar": "ستاند عروض وسطي",
+    "nl": "Eiland-promotiestand",
+    "ka": "კუნძულოვანი აქციური სადგამი"
   },
   "descs": {
     "tr": "Kampanyalı ürünleri öne çıkaran promosyon standı.",
     "en": "Promotion stand that puts offers in the spotlight.",
     "de": "Aktionsstand, der Angebote in den Mittelpunkt stellt.",
     "fr": "Présentoir qui met les offres en avant.",
-    "ar": "ستاند يضع العروض في دائرة الضوء."
+    "ar": "ستاند يضع العروض في دائرة الضوء.",
+    "nl": "Promotiestand die aanbiedingen in de schijnwerpers zet.",
+    "ka": "აქციური სადგამი, რომელიც შეთავაზებებს წინა პლანზე წევს."
   },
   "images": [
     "media/products/orta-alan-promosyon-standi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Island Promotion Stand is designed to put promotions and seasonal products in the spotlight. Promotion stand that puts offers in the spotlight.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mittelraum-Aktionsstand wurde entwickelt, um Aktions- und Saisonware hervorzuheben. Aktionsstand, der Angebote in den Mittelpunkt stellt.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir promotionnel central : une solution conçue pour mettre en avant promotions et produits de saison. Présentoir qui met les offres en avant.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند عروض وسطي: صُمِّم لإبراز العروض الترويجية والمنتجات الموسمية. ستاند يضع العروض في دائرة الضوء.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند عروض وسطي: صُمِّم لإبراز العروض الترويجية والمنتجات الموسمية. ستاند يضع العروض في دائرة الضوء.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Eiland-promotiestand is ontworpen om promoties en seizoensproducten in de schijnwerpers te zetten. Promotiestand die aanbiedingen in de schijnwerpers zet.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კუნძულოვანი აქციური სადგამი შექმნილია აქციებისა და სეზონური პროდუქტების წინა პლანზე წამოსაწევად. აქციური სადგამი, რომელიც შეთავაზებებს წინა პლანზე წევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "للاستخدام في وسط المتجر",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "محلات الخضار والفواكه",
       "مداخل المتاجر",
       "مناطق الدفع"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Winkelingangen",
+      "Kassagebieden"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "მაღაზიის შესასვლელები",
+      "სალაროს ზონები"
     ]
   }
 }

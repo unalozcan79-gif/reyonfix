@@ -9,14 +9,18 @@
     "en": "Mirrored Wall Bakery Counter",
     "de": "Wand-Brottheke mit Spiegel",
     "fr": "Comptoir mural à miroir pour boulangerie",
-    "ar": "طاولة مخبوزات جدارية بمرآة"
+    "ar": "طاولة مخبوزات جدارية بمرآة",
+    "nl": "Bakkerijwandtoonbank met spiegel",
+    "ka": "სარკიანი კედლის საცხობის დახლი"
   },
   "descs": {
     "tr": "Poşetli ve açık ürünler için unlu mamul duvar tezgahı.",
     "en": "Wall bakery counter for bagged and loose products.",
     "de": "Wand-Backwarentheke für verpackte und lose Ware.",
     "fr": "Comptoir mural pour pain emballé et en vrac.",
-    "ar": "طاولة مخبوزات جدارية للمنتجات المعبأة والسائبة."
+    "ar": "طاولة مخبوزات جدارية للمنتجات المعبأة والسائبة.",
+    "nl": "Bakkerijwandtoonbank voor verpakte en losse producten.",
+    "ka": "კედლის საცხობის დახლი დაფასოებული და ნაყარი პროდუქტისთვის."
   },
   "images": [
     "media/products/aynali-duvar-ekmek-ve-unlu-mamul-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Mirrored Wall Bakery Counter is designed to keep bread and baked goods fresh, clean and in view. Wall bakery counter for bagged and loose products. The mirrored back panel makes the display look fuller and brighter.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wand-Brottheke mit Spiegel wurde entwickelt, um Brot und Backwaren frisch, sauber und sichtbar zu halten. Wand-Backwarentheke für verpackte und lose Ware. Die Spiegelrückwand lässt die Auslage voller und heller wirken.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir mural à miroir pour boulangerie : une solution conçue pour garder le pain et les viennoiseries frais, propres et bien visibles. Comptoir mural pour pain emballé et en vrac. Le fond miroir donne une présentation plus pleine et plus lumineuse.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة مخبوزات جدارية بمرآة: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. طاولة مخبوزات جدارية للمنتجات المعبأة والسائبة. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة مخبوزات جدارية بمرآة: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. طاولة مخبوزات جدارية للمنتجات المعبأة والسائبة. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Bakkerijwandtoonbank met spiegel is ontworpen om brood en gebak vers, schoon en zichtbaar te houden. Bakkerijwandtoonbank voor verpakte en losse producten. De spiegelachterwand laat de presentatie voller en lichter ogen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "სარკიანი კედლის საცხობის დახლი შექმნილია იმისთვის, რომ პური და ცომეული ახალი, სუფთა და თვალსაჩინო იყოს. კედლის საცხობის დახლი დაფასოებული და ნაყარი პროდუქტისთვის. სარკიანი უკანა პანელი ექსპოზიციას უფრო სავსეს და ნათელს აჩენს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -55,6 +61,16 @@
       "لوح خلفي مرآتي",
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Spiegelachterwand",
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "სარკიანი უკანა პანელი",
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -87,6 +103,18 @@
       "أقسام الخبز في السوبرماركت",
       "محلات الحلويات",
       "محلات المعجنات"
+    ],
+    "nl": [
+      "Bakkerijen",
+      "Broodafdelingen in supermarkten",
+      "Patisserieën",
+      "Bakkerswinkels"
+    ],
+    "ka": [
+      "საცხობები",
+      "სუპერმარკეტების პურის განყოფილებები",
+      "საკონდიტროები",
+      "საცხობ-მაღაზიები"
     ]
   }
 }

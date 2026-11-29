@@ -6,14 +6,18 @@
     "en": "Pulses & Nuts Stands",
     "de": "Stände für Hülsenfrüchte & Nüsse",
     "fr": "Présentoirs légumineuses & fruits secs",
-    "ar": "ستاندات البقوليات والمكسرات"
+    "ar": "ستاندات البقوليات والمكسرات",
+    "nl": "Displays voor peulvruchten & noten",
+    "ka": "პარკოსნებისა და თხილეულის სადგამები"
   },
   "descs": {
     "tr": "Bakliyat, çerez ve kuruyemiş için teşhir standları.",
     "en": "Display stands for pulses, snacks and nuts.",
     "de": "Präsentationsständer für Hülsenfrüchte, Snacks und Nüsse.",
     "fr": "Présentoirs pour légumineuses, snacks et fruits secs.",
-    "ar": "ستاندات عرض للبقوليات والمكسرات والوجبات الخفيفة."
+    "ar": "ستاندات عرض للبقوليات والمكسرات والوجبات الخفيفة.",
+    "nl": "Displays voor peulvruchten, snacks en noten.",
+    "ka": "საჩვენებელი სადგამები პარკოსნებისთვის, სნეკებისა და თხილეულისთვის."
   },
   "image": "media/products/cerez-ve-kuruyemis-standi-1.webp",
   "icon": ""

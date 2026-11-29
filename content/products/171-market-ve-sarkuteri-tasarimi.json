@@ -9,14 +9,18 @@
     "en": "Store & Deli Design",
     "de": "Laden- & Feinkostdesign",
     "fr": "Conception de magasin et d’épicerie fine",
-    "ar": "تصميم المتاجر ومحلات الأطعمة الفاخرة"
+    "ar": "تصميم المتاجر ومحلات الأطعمة الفاخرة",
+    "nl": "Winkel- & delicatesseontwerp",
+    "ka": "მაღაზიისა და დელიკატესების დიზაინი"
   },
   "descs": {
     "tr": "Amaca yönelik, anahtar teslim market mimarisi.",
     "en": "Purpose-driven, turnkey store architecture.",
     "de": "Zweckorientierte Ladenarchitektur schlüsselfertig.",
     "fr": "Architecture commerciale clés en main, pensée pour l’usage.",
-    "ar": "عمارة متجر متكاملة جاهزة للتسليم."
+    "ar": "عمارة متجر متكاملة جاهزة للتسليم.",
+    "nl": "Doelgerichte, kant-en-klare winkelarchitectuur.",
+    "ka": "მიზანზე ორიენტირებული, „გასაღებით ჩაბარების“ მაღაზიის არქიტექტურა."
   },
   "images": [
     "media/products/market-ve-sarkuteri-tasarimi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Store & Deli Design is designed to improve store layout and sales-floor efficiency. Purpose-driven, turnkey store architecture.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Laden- & Feinkostdesign wurde entwickelt, um Ordnung und Effizienz auf der Verkaufsfläche zu verbessern. Zweckorientierte Ladenarchitektur schlüsselfertig.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Conception de magasin et d’épicerie fine : une solution conçue pour améliorer l’organisation et l’efficacité de la surface de vente. Architecture commerciale clés en main, pensée pour l’usage.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "تصميم المتاجر ومحلات الأطعمة الفاخرة: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. عمارة متجر متكاملة جاهزة للتسليم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "تصميم المتاجر ومحلات الأطعمة الفاخرة: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. عمارة متجر متكاملة جاهزة للتسليم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Winkel- & delicatesseontwerp is ontworpen om de winkelindeling en de efficiëntie van de verkoopvloer te verbeteren. Doelgerichte, kant-en-klare winkelarchitectuur.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მაღაზიისა და დელიკატესების დიზაინი შექმნილია მაღაზიის განლაგებისა და სავაჭრო დარბაზის ეფექტურობის გასაუმჯობესებლად. მიზანზე ორიენტირებული, „გასაღებით ჩაბარების“ მაღაზიის არქიტექტურა.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "متاجر الأحياء",
       "محلات الأطعمة الفاخرة",
       "متاجر التجزئة"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Gemakswinkels",
+      "Delicatessezaken",
+      "Winkels"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ახლომდებარე მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "საცალო მაღაზიები"
     ]
   }
 }

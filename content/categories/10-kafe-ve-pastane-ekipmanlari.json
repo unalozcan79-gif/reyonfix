@@ -6,14 +6,18 @@
     "en": "Café & Patisserie",
     "de": "Café & Konditorei",
     "fr": "Café & Pâtisserie",
-    "ar": "المقاهي ومحلات الحلويات"
+    "ar": "المقاهي ومحلات الحلويات",
+    "nl": "Café & patisserie",
+    "ka": "კაფე და საკონდიტრო"
   },
   "descs": {
     "tr": "Kafe ve pastaneler için vitrin, mobilya ve sunum ekipmanları.",
     "en": "Showcases, furniture and display equipment for cafés and patisseries.",
     "de": "Vitrinen, Möbel und Präsentationsmöbel für Cafés und Konditoreien.",
     "fr": "Vitrines, mobilier et présentoirs pour cafés et pâtisseries.",
-    "ar": "واجهات عرض وأثاث وتجهيزات للمقاهي ومحلات الحلويات."
+    "ar": "واجهات عرض وأثاث وتجهيزات للمقاهي ومحلات الحلويات.",
+    "nl": "Vitrines, meubilair en presentatie-inrichting voor cafés en patisserieën.",
+    "ka": "ვიტრინები, ავეჯი და საჩვენებელი აღჭურვილობა კაფეებისა და საკონდიტროებისთვის."
   },
   "image": "media/products/duvar-tipi-ekmek-ve-pasta-reyonu-1.webp",
   "icon": ""

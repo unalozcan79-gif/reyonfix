@@ -9,14 +9,18 @@
     "en": "Fresh Juice & Vitamin Bar Stand",
     "de": "Saftbar- & Vitamin-Bar-Stand",
     "fr": "Stand bar à jus et vitamines",
-    "ar": "ستاند عصائر وفيتامين بار"
+    "ar": "ستاند عصائر وفيتامين بار",
+    "nl": "Stand voor vers sap & vitaminebar",
+    "ka": "ფრეშისა და ვიტამინ-ბარის სადგამი"
   },
   "descs": {
     "tr": "Taze meyve suyu ve satış standı olarak kullanılabilir.",
     "en": "Can be used as a fresh juice bar or retail stand.",
     "de": "Als Saftbar oder als Verkaufsstand nutzbar.",
     "fr": "Utilisable comme bar à jus frais ou stand de vente.",
-    "ar": "يُستخدم كبار عصائر طازجة أو كستاند بيع."
+    "ar": "يُستخدم كبار عصائر طازجة أو كستاند بيع.",
+    "nl": "Te gebruiken als verse-sapbar of verkoopstand.",
+    "ka": "შეიძლება გამოიყენოთ როგორც ფრეშ-ბარი ან სავაჭრო სადგამი."
   },
   "images": [
     "media/products/fresh-juice-ve-vitamin-bar-standi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Fresh Juice & Vitamin Bar Stand is designed to make fresh juice, coffee or product sales possible almost anywhere. Can be used as a fresh juice bar or retail stand.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Saftbar- & Vitamin-Bar-Stand wurde entwickelt, um Saft-, Kaffee- oder Warenverkauf fast überall zu ermöglichen. Als Saftbar oder als Verkaufsstand nutzbar.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Stand bar à jus et vitamines : une solution conçue pour vendre jus frais, café ou produits presque partout. Utilisable comme bar à jus frais ou stand de vente.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند عصائر وفيتامين بار: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. يُستخدم كبار عصائر طازجة أو كستاند بيع.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند عصائر وفيتامين بار: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. يُستخدم كبار عصائر طازجة أو كستاند بيع.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Stand voor vers sap & vitaminebar is ontworpen om vers sap, koffie of producten bijna overal te kunnen verkopen. Te gebruiken als verse-sapbar of verkoopstand.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ფრეშისა და ვიტამინ-ბარის სადგამი შექმნილია იმისთვის, რომ ფრეში, ყავა ან სხვა პროდუქტი თითქმის ყველგან გაყიდოთ. შეიძლება გამოიყენოთ როგორც ფრეშ-ბარი ან სავაჭრო სადგამი.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "السوبرماركت",
       "الفنادق",
       "الشوارع والواجهات البحرية"
+    ],
+    "nl": [
+      "Winkelcentra",
+      "Supermarkten",
+      "Hotels",
+      "Straten en boulevards"
+    ],
+    "ka": [
+      "სავაჭრო ცენტრები",
+      "სუპერმარკეტები",
+      "სასტუმროები",
+      "ქუჩები და სანაპიროები"
     ]
   },
   "videos": [

@@ -6,14 +6,18 @@
     "en": "Tobacco & Spirits",
     "de": "Wein- & Spirituosenregale",
     "fr": "Rayonnages vins & spiritueux",
-    "ar": "رفوف النبيذ والمشروبات"
+    "ar": "رفوف النبيذ والمشروبات",
+    "nl": "Tabak & sterke drank",
+    "ka": "თამბაქო და ალკოჰოლური სასმელები"
   },
   "descs": {
     "tr": "Sigara, şarap ve alkollü ürünler için raf ve standlar.",
     "en": "Shelving and stands for tobacco, wine and spirits.",
     "de": "Regale und Ständer für Wein und Spirituosen.",
     "fr": "Étagères et présentoirs pour vins et spiritueux.",
-    "ar": "رفوف وستاندات للنبيذ والمشروبات."
+    "ar": "رفوف وستاندات للنبيذ والمشروبات.",
+    "nl": "Schappen en displays voor tabak, wijn en sterke drank.",
+    "ka": "თაროები და სადგამები თამბაქოს, ღვინისა და ალკოჰოლური სასმელებისთვის."
   },
   "image": "media/products/alkol-sarap-ve-viski-rafi-1.webp",
   "icon": ""

@@ -67,7 +67,9 @@ collections:
           - { label: "English", name: en, widget: string }
           - { label: "Deutsch", name: de, widget: string, required: false }
           - { label: "Français", name: fr, widget: string, required: false }
+          - { label: "Nederlands", name: nl, widget: string, required: false }
           - { label: "العربية", name: ar, widget: string, required: false }
+          - { label: "ქართული", name: ka, widget: string, required: false }
       - label: Kısa açıklama
         name: descs
         widget: object
@@ -76,7 +78,9 @@ collections:
           - { label: "English", name: en, widget: text }
           - { label: "Deutsch", name: de, widget: text, required: false }
           - { label: "Français", name: fr, widget: text, required: false }
+          - { label: "Nederlands", name: nl, widget: text, required: false }
           - { label: "العربية", name: ar, widget: text, required: false }
+          - { label: "ქართული", name: ka, widget: text, required: false }
       - label: Detaylı açıklama
         name: details
         widget: object
@@ -88,7 +92,9 @@ collections:
           - { label: "English", name: en, widget: text, required: false }
           - { label: "Deutsch", name: de, widget: text, required: false }
           - { label: "Français", name: fr, widget: text, required: false }
+          - { label: "Nederlands", name: nl, widget: text, required: false }
           - { label: "العربية", name: ar, widget: text, required: false }
+          - { label: "ქართული", name: ka, widget: text, required: false }
       - label: Öne çıkan özellikler
         name: features
         widget: object
@@ -99,7 +105,9 @@ collections:
           - { label: "English", name: en, widget: list, required: false }
           - { label: "Deutsch", name: de, widget: list, required: false }
           - { label: "Français", name: fr, widget: list, required: false }
+          - { label: "Nederlands", name: nl, widget: list, required: false }
           - { label: "العربية", name: ar, widget: list, required: false }
+          - { label: "ქართული", name: ka, widget: list, required: false }
       - label: Kullanım alanları
         name: uses
         widget: object
@@ -110,7 +118,9 @@ collections:
           - { label: "English", name: en, widget: list, required: false }
           - { label: "Deutsch", name: de, widget: list, required: false }
           - { label: "Français", name: fr, widget: list, required: false }
+          - { label: "Nederlands", name: nl, widget: list, required: false }
           - { label: "العربية", name: ar, widget: list, required: false }
+          - { label: "ქართული", name: ka, widget: list, required: false }
       - label: Fotoğraflar
         name: images
         widget: list
@@ -155,7 +165,9 @@ collections:
           - { label: "English", name: en, widget: string }
           - { label: "Deutsch", name: de, widget: string }
           - { label: "Français", name: fr, widget: string }
+          - { label: "Nederlands", name: nl, widget: string, required: false }
           - { label: "العربية", name: ar, widget: string }
+          - { label: "ქართული", name: ka, widget: string, required: false }
       - label: Kısa açıklama
         name: descs
         widget: object
@@ -164,7 +176,9 @@ collections:
           - { label: "English", name: en, widget: text }
           - { label: "Deutsch", name: de, widget: text }
           - { label: "Français", name: fr, widget: text }
+          - { label: "Nederlands", name: nl, widget: text, required: false }
           - { label: "العربية", name: ar, widget: text }
+          - { label: "ქართული", name: ka, widget: text, required: false }
       - { label: "Kategori fotoğrafı", name: image, widget: image }
       - { label: "Kategori ikonu (şeffaf zeminli, isteğe bağlı)", name: icon, widget: image, required: false, hint: "Boş bırakılırsa kategori fotoğrafı yuvarlak köşeli olarak kullanılır." }
 

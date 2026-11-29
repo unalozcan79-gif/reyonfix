@@ -11,14 +11,18 @@
     "en": "Decorative Island Counters",
     "de": "Dekorative Inseltheken",
     "fr": "Îlots décoratifs",
-    "ar": "طاولات جزيرة ديكورية"
+    "ar": "طاولات جزيرة ديكورية",
+    "nl": "Decoratieve eilandtoonbanken",
+    "ka": "დეკორატიული კუნძულოვანი დახლები"
   },
   "descs": {
     "tr": "Marketlere özel tasarım dokunuşu katan orta alan tezgahları.",
     "en": "Island counters adding a bespoke design touch to stores.",
     "de": "Inseltheken mit individueller Designnote für Ihr Geschäft.",
     "fr": "Îlots apportant une touche de design sur mesure.",
-    "ar": "طاولات وسطية تضيف لمسة تصميم خاصة للمتجر."
+    "ar": "طاولات وسطية تضيف لمسة تصميم خاصة للمتجر.",
+    "nl": "Eilandtoonbanken die winkels een eigen designaccent geven.",
+    "ka": "კუნძულოვანი დახლები, რომლებიც მაღაზიას ინდივიდუალურ დიზაინს მატებს."
   },
   "images": [
     "media/products/orta-alan-dekor-tezgahlari-1.webp"
@@ -29,7 +33,9 @@
     "en": "Decorative Island Counters is designed for an eye-catching display that sets your sales floor apart. Island counters adding a bespoke design touch to stores.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Dekorative Inseltheken wurde für eine auffällige Präsentation entwickelt, die Ihre Verkaufsfläche hervorhebt. Inseltheken mit individueller Designnote für Ihr Geschäft.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Îlots décoratifs : une solution conçue pour une présentation remarquable qui distingue votre surface de vente. Îlots apportant une touche de design sur mesure.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولات جزيرة ديكورية: صُمِّم لعرض لافت يميّز مساحة البيع لديك. طاولات وسطية تضيف لمسة تصميم خاصة للمتجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولات جزيرة ديكورية: صُمِّم لعرض لافت يميّز مساحة البيع لديك. طاولات وسطية تضيف لمسة تصميم خاصة للمتجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Decoratieve eilandtoonbanken is ontworpen voor een opvallende presentatie die uw verkoopvloer onderscheidt. Eilandtoonbanken die winkels een eigen designaccent geven.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "დეკორატიული კუნძულოვანი დახლები შექმნილია თვალშისაცემი ექსპოზიციისთვის, რომელიც თქვენს სავაჭრო დარბაზს გამოარჩევს. კუნძულოვანი დახლები, რომლებიც მაღაზიას ინდივიდუალურ დიზაინს მატებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -51,6 +57,14 @@
     "ar": [
       "للاستخدام في وسط المتجر",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -83,6 +97,18 @@
       "محلات الخضار والفواكه",
       "محلات الأطعمة الفاخرة",
       "المتاجر المفاهيمية"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Delicatessezaken",
+      "Conceptstores"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "კონცეპტ-მაღაზიები"
     ]
   }
 }

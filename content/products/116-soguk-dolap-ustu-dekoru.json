@@ -9,14 +9,18 @@
     "en": "Refrigerator Overhead Décor",
     "de": "Dekoration über Kühlschränken",
     "fr": "Décor au-dessus des réfrigérateurs",
-    "ar": "ديكور فوق الثلاجات"
+    "ar": "ديكور فوق الثلاجات",
+    "nl": "Bovendecoratie voor koelkasten",
+    "ka": "მაცივრების ზედა დეკორი"
   },
   "descs": {
     "tr": "Soğuk dolap üstü alanları için modern dekor.",
     "en": "Modern décor for the area above refrigerated cabinets.",
     "de": "Moderne Dekoration für den Bereich über Kühlmöbeln.",
     "fr": "Décor moderne pour la zone au-dessus des meubles froids.",
-    "ar": "ديكور حديث للمساحة فوق وحدات التبريد."
+    "ar": "ديكور حديث للمساحة فوق وحدات التبريد.",
+    "nl": "Moderne decoratie voor de ruimte boven koelmeubels.",
+    "ka": "თანამედროვე დეკორი მაცივარი კარადების ზედა სივრცისთვის."
   },
   "images": [
     "media/products/soguk-dolap-ustu-dekoru-1.webp"
@@ -27,7 +31,9 @@
     "en": "Refrigerator Overhead Décor is designed to give the store its identity and make each section stand out. Modern décor for the area above refrigerated cabinets.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Dekoration über Kühlschränken wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Moderne Dekoration für den Bereich über Kühlmöbeln.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Décor au-dessus des réfrigérateurs : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Décor moderne pour la zone au-dessus des meubles froids.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ديكور فوق الثلاجات: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور حديث للمساحة فوق وحدات التبريد.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ديكور فوق الثلاجات: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور حديث للمساحة فوق وحدات التبريد.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Bovendecoratie voor koelkasten is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Moderne decoratie voor de ruimte boven koelmeubels.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მაცივრების ზედა დეკორი შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. თანამედროვე დეკორი მაცივარი კარადების ზედა სივრცისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -44,6 +50,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -76,6 +88,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   }
 }

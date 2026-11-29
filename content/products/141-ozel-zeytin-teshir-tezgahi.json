@@ -11,14 +11,18 @@
     "en": "Custom Olive Display Counter",
     "de": "Individuelle Oliventheke",
     "fr": "Comptoir à olives sur mesure",
-    "ar": "طاولة زيتون حسب الطلب"
+    "ar": "طاولة زيتون حسب الطلب",
+    "nl": "Olijventoonbank op maat",
+    "ka": "ინდივიდუალური ზეითუნის საჩვენებელი დახლი"
   },
   "descs": {
     "tr": "Sınırlı alanlar için özel tasarım zeytin tezgahı.",
     "en": "Custom olive counter for limited spaces.",
     "de": "Maßgefertigte Oliventheke für kleine Flächen.",
     "fr": "Comptoir à olives conçu pour les petits espaces.",
-    "ar": "طاولة زيتون مصممة للمساحات الصغيرة."
+    "ar": "طاولة زيتون مصممة للمساحات الصغيرة.",
+    "nl": "Olijventoonbank op maat voor beperkte ruimtes.",
+    "ka": "ინდივიდუალური ზეითუნის დახლი მცირე სივრცეებისთვის."
   },
   "images": [
     "media/products/ozel-zeytin-teshir-tezgahi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Custom Olive Display Counter is designed to present olives, meze and salads hygienically and appetisingly. Custom olive counter for limited spaces.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Individuelle Oliventheke wurde entwickelt, um Oliven, Meze und Salate hygienisch und appetitlich zu präsentieren. Maßgefertigte Oliventheke für kleine Flächen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir à olives sur mesure : une solution conçue pour présenter olives, mezzés et salades de façon hygiénique et appétissante. Comptoir à olives conçu pour les petits espaces.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة زيتون حسب الطلب: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. طاولة زيتون مصممة للمساحات الصغيرة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة زيتون حسب الطلب: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. طاولة زيتون مصممة للمساحات الصغيرة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Olijventoonbank op maat is ontworpen om olijven, meze en salades hygiënisch en smakelijk te presenteren. Olijventoonbank op maat voor beperkte ruimtes.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ინდივიდუალური ზეითუნის საჩვენებელი დახლი შექმნილია ზეითუნის, მეზესა და სალათების ჰიგიენურად და მადისაღმძვრელად საჩვენებლად. ინდივიდუალური ზეითუნის დახლი მცირე სივრცეებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -48,6 +54,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -80,6 +92,18 @@
       "محلات الأطعمة الفاخرة",
       "السوبرماركت",
       "الفنادق والبوفيهات"
+    ],
+    "nl": [
+      "Olijvenwinkels",
+      "Delicatessezaken",
+      "Supermarkten",
+      "Hotels en buffetten"
+    ],
+    "ka": [
+      "ზეითუნის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "სუპერმარკეტები",
+      "სასტუმროები და ბუფეტები"
     ]
   }
 }

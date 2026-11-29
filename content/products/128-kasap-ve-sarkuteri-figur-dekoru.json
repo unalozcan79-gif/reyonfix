@@ -9,14 +9,18 @@
     "en": "Butcher & Deli Figure Décor",
     "de": "Figurendekoration für Metzgerei & Feinkost",
     "fr": "Décor à figurines boucherie et traiteur",
-    "ar": "ديكور مجسمات للحوم والأجبان"
+    "ar": "ديكور مجسمات للحوم والأجبان",
+    "nl": "Figuurdecoratie voor slagerij & delicatessen",
+    "ka": "ხორცისა და დელიკატესების ფიგურული დეკორი"
   },
   "descs": {
     "tr": "Bıçak, koç, inek ve tavuk figürleriyle ışıklı dekor.",
     "en": "Illuminated décor with knife, ram, cow and chicken figures.",
     "de": "Beleuchtete Dekoration mit Messer-, Widder-, Rind- und Huhnfiguren.",
     "fr": "Décor lumineux avec couteau, bélier, vache et poulet.",
-    "ar": "ديكور مضيء بمجسمات سكين وكبش وبقرة ودجاجة."
+    "ar": "ديكور مضيء بمجسمات سكين وكبش وبقرة ودجاجة.",
+    "nl": "Verlichte decoratie met figuren van mes, ram, koe en kip.",
+    "ka": "მანათობელი დეკორი დანის, ვერძის, ძროხისა და ქათმის ფიგურებით."
   },
   "images": [
     "media/products/kasap-ve-sarkuteri-figur-dekoru-1.webp",
@@ -28,7 +32,9 @@
     "en": "Butcher & Deli Figure Décor is designed to give the store its identity and make each section stand out. Illuminated décor with knife, ram, cow and chicken figures.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Figurendekoration für Metzgerei & Feinkost wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Beleuchtete Dekoration mit Messer-, Widder-, Rind- und Huhnfiguren.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Décor à figurines boucherie et traiteur : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Décor lumineux avec couteau, bélier, vache et poulet.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ديكور مجسمات للحوم والأجبان: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور مضيء بمجسمات سكين وكبش وبقرة ودجاجة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ديكور مجسمات للحوم والأجبان: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور مضيء بمجسمات سكين وكبش وبقرة ودجاجة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Figuurdecoratie voor slagerij & delicatessen is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Verlichte decoratie met figuren van mes, ram, koe en kip.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ხორცისა და დელიკატესების ფიგურული დეკორი შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. მანათობელი დეკორი დანის, ვერძის, ძროხისა და ქათმის ფიგურებით.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "مضيء",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Verlicht",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "მანათობელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   }
 }

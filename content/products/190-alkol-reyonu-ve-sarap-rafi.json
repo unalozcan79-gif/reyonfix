@@ -9,14 +9,18 @@
     "en": "Alcohol Section & Wine Rack",
     "de": "Alkoholabteilung & Weinregal",
     "fr": "Rayon alcools et cave à vin",
-    "ar": "قسم المشروبات ورف النبيذ"
+    "ar": "قسم المشروبات ورف النبيذ",
+    "nl": "Alcoholafdeling & wijnrek",
+    "ka": "ალკოჰოლის განყოფილება და ღვინის თარო"
   },
   "descs": {
     "tr": "Şarapları doğru saklayıp şık sergileyen raf sistemi.",
     "en": "Shelving that stores wine correctly and displays it elegantly.",
     "de": "Regal, das Wein richtig lagert und elegant präsentiert.",
     "fr": "Étagère qui stocke correctement le vin et le présente avec élégance.",
-    "ar": "رف يخزن النبيذ بشكل صحيح ويعرضه بأناقة."
+    "ar": "رف يخزن النبيذ بشكل صحيح ويعرضه بأناقة.",
+    "nl": "Schappen die wijn correct bewaren en elegant presenteren.",
+    "ka": "თაროები, რომლებიც ღვინოს სწორად ინახავს და ელეგანტურად აჩვენებს."
   },
   "images": [
     "media/products/alkol-reyonu-ve-sarap-rafi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Alcohol Section & Wine Rack is designed to display tobacco and beverages neatly, securely and elegantly. Shelving that stores wine correctly and displays it elegantly.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Alkoholabteilung & Weinregal wurde entwickelt, um Tabakwaren und Getränke ordentlich, sicher und elegant zu präsentieren. Regal, das Wein richtig lagert und elegant präsentiert.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Rayon alcools et cave à vin : une solution conçue pour présenter tabac et boissons de façon ordonnée, sûre et élégante. Étagère qui stocke correctement le vin et le présente avec élégance.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "قسم المشروبات ورف النبيذ: صُمِّم لعرض منتجات التبغ والمشروبات بشكل منظم وآمن وأنيق. رف يخزن النبيذ بشكل صحيح ويعرضه بأناقة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "قسم المشروبات ورف النبيذ: صُمِّم لعرض منتجات التبغ والمشروبات بشكل منظم وآمن وأنيق. رف يخزن النبيذ بشكل صحيح ويعرضه بأناقة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Alcoholafdeling & wijnrek is ontworpen om tabak en dranken netjes, veilig en elegant te presenteren. Schappen die wijn correct bewaren en elegant presenteren.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ალკოჰოლის განყოფილება და ღვინის თარო შექმნილია თამბაქოსა და სასმელების მოწესრიგებულად, უსაფრთხოდ და ელეგანტურად საჩვენებლად. თაროები, რომლებიც ღვინოს სწორად ინახავს და ელეგანტურად აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "السوبرماركت",
       "خلف منطقة الدفع",
       "أقسام المشروبات"
+    ],
+    "nl": [
+      "Tabakszaken",
+      "Supermarkten",
+      "Achter de kassa",
+      "Drankenafdelingen"
+    ],
+    "ka": [
+      "თამბაქოს მაღაზიები",
+      "სუპერმარკეტები",
+      "სალაროს უკან",
+      "სასმელების განყოფილებები"
     ]
   },
   "videos": [

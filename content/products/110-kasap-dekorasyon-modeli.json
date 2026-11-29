@@ -9,14 +9,18 @@
     "en": "Butcher Shop Décor",
     "de": "Metzgerei-Dekoration",
     "fr": "Décoration de boucherie",
-    "ar": "ديكور محل اللحوم"
+    "ar": "ديكور محل اللحوم",
+    "nl": "Slagerijdecoratie",
+    "ka": "ხორცის მაღაზიის დეკორი"
   },
   "descs": {
     "tr": "Tavan ve duvar dekoruyla kasabın atmosferini belirleyen tasarım.",
     "en": "Ceiling and wall décor that defines the butcher's atmosphere.",
     "de": "Decken- und Wanddekoration, die die Metzgerei-Atmosphäre prägt.",
     "fr": "Décor plafond et murs qui crée l’ambiance de la boucherie.",
-    "ar": "ديكور للسقف والجدران يصنع أجواء محل اللحوم."
+    "ar": "ديكور للسقف والجدران يصنع أجواء محل اللحوم.",
+    "nl": "Plafond- en wanddecoratie die de sfeer van de slagerij bepaalt.",
+    "ka": "ჭერისა და კედლის დეკორი, რომელიც ხორცის მაღაზიის ატმოსფეროს ქმნის."
   },
   "images": [
     "media/products/kasap-dekorasyon-modeli-1.webp",
@@ -28,7 +32,9 @@
     "en": "Butcher Shop Décor is designed to give the store its identity and make each section stand out. Ceiling and wall décor that defines the butcher's atmosphere.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Metzgerei-Dekoration wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Decken- und Wanddekoration, die die Metzgerei-Atmosphäre prägt.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Décoration de boucherie : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Décor plafond et murs qui crée l’ambiance de la boucherie.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ديكور محل اللحوم: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور للسقف والجدران يصنع أجواء محل اللحوم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ديكور محل اللحوم: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور للسقف والجدران يصنع أجواء محل اللحوم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Slagerijdecoratie is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Plafond- en wanddecoratie die de sfeer van de slagerij bepaalt.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ხორცის მაღაზიის დეკორი შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. ჭერისა და კედლის დეკორი, რომელიც ხორცის მაღაზიის ატმოსფეროს ქმნის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   }
 }

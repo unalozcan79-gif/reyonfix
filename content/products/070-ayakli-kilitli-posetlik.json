@@ -9,14 +9,18 @@
     "en": "Free-Standing Lockable Bag Holder",
     "de": "Freistehender abschließbarer Tütenhalter",
     "fr": "Porte-sacs autoportant verrouillable",
-    "ar": "حامل أكياس قائم بقفل"
+    "ar": "حامل أكياس قائم بقفل",
+    "nl": "Vrijstaande afsluitbare zakkenhouder",
+    "ka": "თავისუფლად მდგომი ჩასაკეტი პარკების დამჭერი"
   },
   "descs": {
     "tr": "Park, bahçe ve dış mekanlar için ayaklı kilitli poşetlik.",
     "en": "Free-standing lockable bag holder for parks and outdoor areas.",
     "de": "Freistehender, abschließbarer Tütenhalter für Parks und Außenbereiche.",
     "fr": "Porte-sacs autoportant verrouillable pour parcs et extérieurs.",
-    "ar": "حامل أكياس قائم بقفل للحدائق والمساحات الخارجية."
+    "ar": "حامل أكياس قائم بقفل للحدائق والمساحات الخارجية.",
+    "nl": "Vrijstaande afsluitbare zakkenhouder voor parken en buitenruimtes.",
+    "ka": "თავისუფლად მდგომი ჩასაკეტი პარკების დამჭერი პარკებისა და ღია სივრცეებისთვის."
   },
   "images": [
     "media/products/ayakli-kilitli-posetlik-1.webp"
@@ -27,7 +31,9 @@
     "en": "Free-Standing Lockable Bag Holder is designed to show fruit and vegetables fresh, plentiful and tidy. Free-standing lockable bag holder for parks and outdoor areas. It is suitable for shopfronts and outdoor areas.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Freistehender abschließbarer Tütenhalter wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Freistehender, abschließbarer Tütenhalter für Parks und Außenbereiche. Geeignet für Ladenfront und Außenbereich.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Porte-sacs autoportant verrouillable : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Porte-sacs autoportant verrouillable pour parcs et extérieurs. Il convient aux devantures et aux espaces extérieurs.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "حامل أكياس قائم بقفل: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حامل أكياس قائم بقفل للحدائق والمساحات الخارجية. مناسب لواجهات المحلات والمساحات الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "حامل أكياس قائم بقفل: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حامل أكياس قائم بقفل للحدائق والمساحات الخارجية. مناسب لواجهات المحلات والمساحات الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Vrijstaande afsluitbare zakkenhouder is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Vrijstaande afsluitbare zakkenhouder voor parken en buitenruimtes. Het is geschikt voor winkelpuien en buitenruimtes.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "თავისუფლად მდგომი ჩასაკეტი პარკების დამჭერი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. თავისუფლად მდგომი ჩასაკეტი პარკების დამჭერი პარკებისა და ღია სივრცეებისთვის. ვარგისია მაღაზიის წინა ნაწილისა და ღია სივრცეებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -54,6 +60,16 @@
       "مناسب للخارج وواجهات المحلات",
       "قابل للقفل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Geschikt voor buiten en de winkelpui",
+      "Afsluitbaar",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ვარგისია ღია სივრცისა და მაღაზიის წინა ნაწილისთვის",
+      "ჩასაკეტი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -86,6 +102,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   }
 }

@@ -6,14 +6,18 @@
     "en": "Store Equipment",
     "de": "Ladenausstattung",
     "fr": "Équipements de magasin",
-    "ar": "تجهيزات المتاجر"
+    "ar": "تجهيزات المتاجر",
+    "nl": "Winkelinrichting",
+    "ka": "მაღაზიის აღჭურვილობა"
   },
   "descs": {
     "tr": "Banko, raf, tezgah ve tamamlayıcı market ekipmanları.",
     "en": "Counters, shelving and complementary store equipment.",
     "de": "Theken, Regale und ergänzende Ladeneinrichtung.",
     "fr": "Comptoirs, rayonnages et équipements complémentaires.",
-    "ar": "طاولات ورفوف وتجهيزات متممة للمتاجر."
+    "ar": "طاولات ورفوف وتجهيزات متممة للمتاجر.",
+    "nl": "Toonbanken, schappen en aanvullende winkelinrichting.",
+    "ka": "დახლები, თაროები და მაღაზიის დამხმარე აღჭურვილობა."
   },
   "image": "media/products/ahsap-market-raflari-1.webp",
   "icon": ""

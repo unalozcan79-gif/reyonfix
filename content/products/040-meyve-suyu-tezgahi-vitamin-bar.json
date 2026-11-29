@@ -11,14 +11,18 @@
     "en": "Fresh Juice Counter – Vitamin Bar",
     "de": "Saftbar-Theke – Vitamin Bar",
     "fr": "Comptoir à jus frais – Vitamin Bar",
-    "ar": "طاولة عصائر طازجة – Vitamin Bar"
+    "ar": "طاولة عصائر طازجة – Vitamin Bar",
+    "nl": "Toonbank voor vers sap – vitaminebar",
+    "ka": "ფრეშის დახლი – ვიტამინ-ბარი"
   },
   "descs": {
     "tr": "Taze meyve ve sebze suyu satışı için ideal tezgah.",
     "en": "Ideal counter for selling fresh fruit and vegetable juices.",
     "de": "Ideale Theke für frisch gepresste Obst- und Gemüsesäfte.",
     "fr": "Comptoir idéal pour la vente de jus de fruits et légumes frais.",
-    "ar": "طاولة مثالية لبيع عصائر الفواكه والخضار الطازجة."
+    "ar": "طاولة مثالية لبيع عصائر الفواكه والخضار الطازجة.",
+    "nl": "Ideale toonbank voor de verkoop van verse fruit- en groentesappen.",
+    "ka": "იდეალური დახლი ახალი ხილისა და ბოსტნეულის წვენების გასაყიდად."
   },
   "images": [
     "media/products/meyve-suyu-tezgahi-vitamin-bar-1.webp",
@@ -31,7 +35,9 @@
     "en": "Fresh Juice Counter – Vitamin Bar is designed to show fruit and vegetables fresh, plentiful and tidy. Ideal counter for selling fresh fruit and vegetable juices.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Saftbar-Theke – Vitamin Bar wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Ideale Theke für frisch gepresste Obst- und Gemüsesäfte.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir à jus frais – Vitamin Bar : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Comptoir idéal pour la vente de jus de fruits et légumes frais.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة عصائر طازجة – Vitamin Bar: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة مثالية لبيع عصائر الفواكه والخضار الطازجة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة عصائر طازجة – Vitamin Bar: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة مثالية لبيع عصائر الفواكه والخضار الطازجة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Toonbank voor vers sap – vitaminebar is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Ideale toonbank voor de verkoop van verse fruit- en groentesappen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ფრეშის დახლი – ვიტამინ-ბარი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. იდეალური დახლი ახალი ხილისა და ბოსტნეულის წვენების გასაყიდად.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -48,6 +54,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -80,6 +92,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

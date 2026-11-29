@@ -23,10 +23,10 @@ CACHE = imgproc.CACHE
 NOINDEX = PREVIEW or not settings().get('launched', False)
 
 SEG = {
-    'products': dict(tr='urunler', en='products', de='produkte', fr='produits', ar='products'),
-    'about': dict(tr='hakkimizda', en='about', de='ueber-uns', fr='a-propos', ar='about'),
-    'contact': dict(tr='iletisim', en='contact', de='kontakt', fr='contact', ar='contact'),
-    'catalog': dict(tr='katalog', en='catalogue', de='katalog', fr='catalogue', ar='catalogue'),
+    'products': dict(tr='urunler', en='products', de='produkte', fr='produits', nl='producten', ar='products', ka='products'),
+    'about': dict(tr='hakkimizda', en='about', de='ueber-uns', fr='a-propos', nl='over-ons', ar='about', ka='about'),
+    'contact': dict(tr='iletisim', en='contact', de='kontakt', fr='contact', nl='contact', ar='contact', ka='contact'),
+    'catalog': dict(tr='katalog', en='catalogue', de='katalog', fr='catalogue', nl='catalogus', ar='catalogue', ka='catalogue'),
 }
 
 cats = build_categories()
@@ -109,6 +109,10 @@ SEARCH_T = {
  'fr': dict(open='Rechercher un produit', ph='Nom du produit, référence ou catégorie…', none='Aucun résultat. Essayez un autre mot ou écrivez-nous.', hint='ex. olive, miroir, OG-2', close='Fermer', n='résultats'),
  'ar': dict(open='ابحث عن منتج', ph='اسم المنتج أو رقم الطراز أو الفئة…', none='لا توجد نتائج. جرّب كلمة أخرى أو راسلنا.', hint='مثال: زيتون، مرآة، OG-2', close='إغلاق', n='نتيجة'),
 }
+SEARCH_T['nl'] = dict(open='Producten zoeken', ph='Productnaam, modelcode of categorie…', none='Geen resultaten. Probeer een ander woord of stuur ons een bericht.', hint='bijv. olijf, spiegel, OG-2', close='Sluiten', n='resultaten')
+SEARCH_T['ka'] = dict(open='პროდუქტის ძიება', ph='პროდუქტის სახელი, მოდელის კოდი ან კატეგორია…', none='შედეგი ვერ მოიძებნა. სცადეთ სხვა სიტყვა ან მოგვწერეთ.', hint='მაგ. ზეითუნი, სარკე, OG-2', close='დახურვა', n='შედეგი')
+OLD_H.update(nl='Onze andere accounts', ka='ჩვენი სხვა ანგარიშები')
+VID_H.update(nl=('Productvideo', 'Video afspelen'), ka=('პროდუქტის ვიდეო', 'ვიდეოს ჩართვა'))
 SEARCH_ICO = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>'
 
 SOCIAL_SVG = {
@@ -406,7 +410,7 @@ ORG = {"@type": ["Organization", "LocalBusiness"], "@id": BASE + "/#org", "name"
        "address": {"@type": "PostalAddress", "streetAddress": CONTACT['street'], "addressLocality": CONTACT['city'],
                    "addressRegion": CONTACT['region'], "postalCode": CONTACT['postal'], "addressCountry": "TR"},
        "contactPoint": [{"@type": "ContactPoint", "telephone": CONTACT['mobile'], "contactType": "sales",
-                         "availableLanguage": ["tr", "en", "de", "fr", "ar"]}],
+                         "availableLanguage": ["tr", "en", "de", "fr", "nl", "ar", "ka"]}],
        "sameAs": ["https://manavreyonu.com.tr/"] + [u for _, u in CONTACT["social"] + CONTACT["social_old"]],
        "geo": {"@type": "GeoCoordinates", "latitude": CONTACT["geo"][0], "longitude": CONTACT["geo"][1]}, "hasMap": CONTACT["maps"]}
 

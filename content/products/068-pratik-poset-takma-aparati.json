@@ -11,14 +11,18 @@
     "en": "Practical Bag Dispenser",
     "de": "Praktischer Tütenspender",
     "fr": "Distributeur de sacs pratique",
-    "ar": "موزّع أكياس عملي"
+    "ar": "موزّع أكياس عملي",
+    "nl": "Praktische zakkendispenser",
+    "ka": "პრაქტიკული პარკების დისპენსერი"
   },
   "descs": {
     "tr": "Manav reyonlarında poşeti hızlı ve düzenli sunan aparat.",
     "en": "Dispenser offering bags quickly and neatly at produce areas.",
     "de": "Spender für schnelle, ordentliche Tütenausgabe in der Obstabteilung.",
     "fr": "Distribue rapidement et proprement les sacs au rayon fruits et légumes.",
-    "ar": "يوفّر الأكياس بسرعة وترتيب في قسم الخضار."
+    "ar": "يوفّر الأكياس بسرعة وترتيب في قسم الخضار.",
+    "nl": "Dispenser die zakken snel en netjes aanbiedt bij de groenteafdeling.",
+    "ka": "დისპენსერი, რომელიც ბოსტნეულის ზონაში პარკებს სწრაფად და მოწესრიგებულად გასცემს."
   },
   "images": [
     "media/products/pratik-poset-takma-aparati-1.webp",
@@ -31,7 +35,9 @@
     "en": "Practical Bag Dispenser is designed to show fruit and vegetables fresh, plentiful and tidy. Dispenser offering bags quickly and neatly at produce areas.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Praktischer Tütenspender wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Spender für schnelle, ordentliche Tütenausgabe in der Obstabteilung.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Distributeur de sacs pratique : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Distribue rapidement et proprement les sacs au rayon fruits et légumes.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "موزّع أكياس عملي: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. يوفّر الأكياس بسرعة وترتيب في قسم الخضار.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "موزّع أكياس عملي: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. يوفّر الأكياس بسرعة وترتيب في قسم الخضار.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Praktische zakkendispenser is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Dispenser die zakken snel en netjes aanbiedt bij de groenteafdeling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "პრაქტიკული პარკების დისპენსერი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. დისპენსერი, რომელიც ბოსტნეულის ზონაში პარკებს სწრაფად და მოწესრიგებულად გასცემს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -48,6 +54,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -80,6 +92,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   }
 }

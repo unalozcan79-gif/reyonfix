@@ -6,14 +6,18 @@
     "en": "Produce Equipment",
     "de": "Obst- und Gemüseausstattung",
     "fr": "Équipements primeur",
-    "ar": "تجهيزات الخضار والفواكه"
+    "ar": "تجهيزات الخضار والفواكه",
+    "nl": "Groente- en fruitinrichting",
+    "ka": "ხილ-ბოსტნეულის აღჭურვილობა"
   },
   "descs": {
     "tr": "Ürünü taze, bol ve davetkâr gösteren manav reyonları, tezgahlar ve aksesuarlar.",
     "en": "Produce units, counters and accessories that make fruit and vegetables look fresh and abundant.",
     "de": "Mittelraumständer, Theken und Zubehör, die Obst und Gemüse frisch und reichhaltig wirken lassen.",
     "fr": "Gondoles centrales, comptoirs et accessoires qui mettent en valeur la fraîcheur des fruits et légumes.",
-    "ar": "وحدات وسطية وطاولات وإكسسوارات تُظهر الخضار والفواكه طازجة ووفيرة."
+    "ar": "وحدات وسطية وطاولات وإكسسوارات تُظهر الخضار والفواكه طازجة ووفيرة.",
+    "nl": "Presentatiemeubels, toonbanken en accessoires die groente en fruit vers en overvloedig laten ogen.",
+    "ka": "სადგამები, დახლები და აქსესუარები, რომლებიც ხილსა და ბოსტნეულს ახალს და უხვს აჩენს."
   },
   "image": "media/products/aynali-duvar-meyve-ve-sebze-tezgahi-1.webp",
   "icon": ""

@@ -9,14 +9,18 @@
     "en": "Butcher Shop Animal Figures",
     "de": "Tierfiguren für Metzgereien",
     "fr": "Figurines animales pour boucherie",
-    "ar": "مجسمات حيوانات لمحلات اللحوم"
+    "ar": "مجسمات حيوانات لمحلات اللحوم",
+    "nl": "Dierfiguren voor slagerijen",
+    "ka": "ხორცის მაღაზიის ცხოველების ფიგურები"
   },
   "descs": {
     "tr": "Ahşap oymalı kuzu, tavuk ve inek figürleriyle güven veren dekor.",
     "en": "Carved wooden lamb, chicken and cow figures for butcher shops.",
     "de": "Geschnitzte Holzfiguren von Lamm, Huhn und Rind für Metzgereien.",
     "fr": "Figurines en bois sculpté d’agneau, poulet et vache.",
-    "ar": "مجسمات خشبية منحوتة لخروف ودجاجة وبقرة."
+    "ar": "مجسمات خشبية منحوتة لخروف ودجاجة وبقرة.",
+    "nl": "Gesneden houten figuren van lam, kip en koe voor slagerijen.",
+    "ka": "ხეზე ნაკვეთი ცხვრის, ქათმისა და ძროხის ფიგურები ხორცის მაღაზიებისთვის."
   },
   "images": [
     "media/products/kasap-dukkani-figuru-1.webp",
@@ -28,7 +32,9 @@
     "en": "Butcher Shop Animal Figures is designed to give the store its identity and make each section stand out. Carved wooden lamb, chicken and cow figures for butcher shops. The wood finish gives the store a warm, natural feel.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Tierfiguren für Metzgereien wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Geschnitzte Holzfiguren von Lamm, Huhn und Rind für Metzgereien. Die Holzoptik verleiht dem Geschäft eine warme, natürliche Atmosphäre.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Figurines animales pour boucherie : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Figurines en bois sculpté d’agneau, poulet et vache. La finition bois apporte une ambiance chaleureuse et naturelle.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "مجسمات حيوانات لمحلات اللحوم: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. مجسمات خشبية منحوتة لخروف ودجاجة وبقرة. يمنح التشطيب الخشبي المتجر أجواء دافئة وطبيعية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "مجسمات حيوانات لمحلات اللحوم: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. مجسمات خشبية منحوتة لخروف ودجاجة وبقرة. يمنح التشطيب الخشبي المتجر أجواء دافئة وطبيعية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Dierfiguren voor slagerijen is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Gesneden houten figuren van lam, kip en koe voor slagerijen. De houtafwerking geeft de winkel een warme, natuurlijke uitstraling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ხორცის მაღაზიის ცხოველების ფიგურები შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. ხეზე ნაკვეთი ცხვრის, ქათმისა და ძროხის ფიგურები ხორცის მაღაზიებისთვის. ხის მოპირკეთება მაღაზიას თბილ, ბუნებრივ იერს აძლევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "تشطيب خشبي",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Houtafwerking",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ხის მოპირკეთება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   }
 }

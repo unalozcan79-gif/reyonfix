@@ -6,14 +6,18 @@
     "en": "Vitamin Bars & Kiosks",
     "de": "Vitaminbars & Kioske",
     "fr": "Bars à vitamines & kiosques",
-    "ar": "بارات العصير والأكشاك"
+    "ar": "بارات العصير والأكشاك",
+    "nl": "Vitaminebars & kiosken",
+    "ka": "ვიტამინ-ბარები და ჯიხურები"
   },
   "descs": {
     "tr": "Taze meyve suyu barları, kiosklar ve seyyar satış tezgahları.",
     "en": "Fresh juice bars, kiosks and mobile sales counters.",
     "de": "Saftbars, Kioske und mobile Verkaufstheken.",
     "fr": "Bars à jus frais, kiosques et comptoirs de vente mobiles.",
-    "ar": "بارات العصير الطازج والأكشاك وطاولات البيع المتنقلة."
+    "ar": "بارات العصير الطازج والأكشاك وطاولات البيع المتنقلة.",
+    "nl": "Verse-sapbars, kiosken en verrijdbare verkooptoonbanken.",
+    "ka": "ფრეშ-ბარები, ჯიხურები და მოძრავი სავაჭრო დახლები."
   },
   "image": "media/products/otel-seyyar-vitamin-bar-tezgahi-3.webp",
   "icon": ""

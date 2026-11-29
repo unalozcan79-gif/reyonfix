@@ -11,14 +11,18 @@
     "en": "Mobile Watermelon Cutting Counter",
     "de": "Mobile Schneidetheke für Wassermelonen",
     "fr": "Comptoir mobile de découpe de pastèques",
-    "ar": "طاولة متنقلة لتقطيع البطيخ"
+    "ar": "طاولة متنقلة لتقطيع البطيخ",
+    "nl": "Verrijdbare snijtoonbank voor watermeloen",
+    "ka": "მოძრავი საზამთროს საჭრელი დახლი"
   },
   "descs": {
     "tr": "Kavun ve karpuz kesimi için tasarlanmış tekerlekli tezgah.",
     "en": "Mobile counter designed for cutting melons and watermelons.",
     "de": "Mobile Theke zum Schneiden von Melonen und Wassermelonen.",
     "fr": "Comptoir mobile conçu pour découper melons et pastèques.",
-    "ar": "طاولة متنقلة مصممة لتقطيع الشمام والبطيخ."
+    "ar": "طاولة متنقلة مصممة لتقطيع الشمام والبطيخ.",
+    "nl": "Verrijdbare toonbank om meloenen en watermeloenen te snijden.",
+    "ka": "მოძრავი დახლი ნესვისა და საზამთროს დასაჭრელად."
   },
   "images": [
     "media/products/tekerlekli-karpuz-kesme-tezgahi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Mobile Watermelon Cutting Counter is designed to show fruit and vegetables fresh, plentiful and tidy. Mobile counter designed for cutting melons and watermelons. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mobile Schneidetheke für Wassermelonen wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Mobile Theke zum Schneiden von Melonen und Wassermelonen. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir mobile de découpe de pastèques : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Comptoir mobile conçu pour découper melons et pastèques. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة متنقلة لتقطيع البطيخ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة متنقلة مصممة لتقطيع الشمام والبطيخ. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة متنقلة لتقطيع البطيخ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة متنقلة مصممة لتقطيع الشمام والبطيخ. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Verrijdbare snijtoonbank voor watermeloen is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Verrijdbare toonbank om meloenen en watermeloenen te snijden. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მოძრავი საზამთროს საჭრელი დახლი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. მოძრავი დახლი ნესვისა და საზამთროს დასაჭრელად. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -58,6 +64,16 @@
       "للاستخدام في وسط المتجر",
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -90,6 +106,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

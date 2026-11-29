@@ -11,14 +11,18 @@
     "en": "Canopied Fresh Juice Stand",
     "de": "Saftstand mit Dach",
     "fr": "Bar à jus avec auvent",
-    "ar": "ستاند عصير طازج بمظلة"
+    "ar": "ستاند عصير طازج بمظلة",
+    "nl": "Verse-sapstand met luifel",
+    "ka": "გადახურვიანი ფრეშის სადგამი"
   },
   "descs": {
     "tr": "Tekerli, çatılı orta alan vitamin barı.",
     "en": "Mobile, canopied island vitamin bar.",
     "de": "Mobile Vitaminbar mit Dach für die Ladenmitte.",
     "fr": "Bar à vitamines mobile avec auvent pour le centre du magasin.",
-    "ar": "بار فيتامين متنقل بمظلة لوسط المتجر."
+    "ar": "بار فيتامين متنقل بمظلة لوسط المتجر.",
+    "nl": "Verrijdbare eiland-vitaminebar met luifel.",
+    "ka": "მოძრავი, გადახურვიანი კუნძულოვანი ვიტამინ-ბარი."
   },
   "images": [
     "media/products/catili-taze-meyve-suyu-standi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Canopied Fresh Juice Stand is designed to make fresh juice, coffee or product sales possible almost anywhere. Mobile, canopied island vitamin bar. Its castors let you move it easily around the store or out to the shopfront. The canopy top gives the display a shopfront feel.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Saftstand mit Dach wurde entwickelt, um Saft-, Kaffee- oder Warenverkauf fast überall zu ermöglichen. Mobile Vitaminbar mit Dach für die Ladenmitte. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen. Die Überdachung verleiht der Auslage Marktstand-Charakter.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Bar à jus avec auvent : une solution conçue pour vendre jus frais, café ou produits presque partout. Bar à vitamines mobile avec auvent pour le centre du magasin. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine. L’auvent donne à la présentation un effet d’échoppe.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند عصير طازج بمظلة: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. بار فيتامين متنقل بمظلة لوسط المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند عصير طازج بمظلة: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. بار فيتامين متنقل بمظلة لوسط المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Verse-sapstand met luifel is ontworpen om vers sap, koffie of producten bijna overal te kunnen verkopen. Verrijdbare eiland-vitaminebar met luifel. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui. De luifel geeft de presentatie een winkelpui-uitstraling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "გადახურვიანი ფრეშის სადგამი შექმნილია იმისთვის, რომ ფრეში, ყავა ან სხვა პროდუქტი თითქმის ყველგან გაყიდოთ. მოძრავი, გადახურვიანი კუნძულოვანი ვიტამინ-ბარი. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან. ზედა გადახურვა ექსპოზიციას ვიტრინის იერს აძლევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -63,6 +69,18 @@
       "بعجلات وسهل التنقل",
       "بمظلة علوية",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Met luifel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზედა გადახურვით",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -95,6 +113,18 @@
       "السوبرماركت",
       "الفنادق",
       "الشوارع والواجهات البحرية"
+    ],
+    "nl": [
+      "Winkelcentra",
+      "Supermarkten",
+      "Hotels",
+      "Straten en boulevards"
+    ],
+    "ka": [
+      "სავაჭრო ცენტრები",
+      "სუპერმარკეტები",
+      "სასტუმროები",
+      "ქუჩები და სანაპიროები"
     ]
   }
 }

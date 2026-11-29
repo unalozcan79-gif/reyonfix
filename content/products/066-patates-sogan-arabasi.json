@@ -9,14 +9,18 @@
     "en": "Potato & Onion Cart",
     "de": "Kartoffel- & Zwiebelwagen",
     "fr": "Chariot pommes de terre et oignons",
-    "ar": "عربة البطاطا والبصل"
+    "ar": "عربة البطاطا والبصل",
+    "nl": "Kar voor aardappelen & uien",
+    "ka": "კარტოფილისა და ხახვის ურიკა"
   },
   "descs": {
     "tr": "Çuvallı ürünleri taşımak ve sergilemek için tekerli araba.",
     "en": "Mobile cart for transporting and displaying sacked produce.",
     "de": "Mobiler Wagen zum Transport und zur Präsentation von Sackware.",
     "fr": "Chariot mobile pour transporter et présenter les produits en sacs.",
-    "ar": "عربة متنقلة لنقل وعرض المنتجات المعبأة في أكياس."
+    "ar": "عربة متنقلة لنقل وعرض المنتجات المعبأة في أكياس.",
+    "nl": "Verrijdbare kar om waar in zakken te vervoeren en te presenteren.",
+    "ka": "მოძრავი ურიკა ტომრებში დაფასოებული პროდუქტის გადასატანად და საჩვენებლად."
   },
   "images": [
     "media/products/patates-sogan-arabasi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Potato & Onion Cart is designed to show fruit and vegetables fresh, plentiful and tidy. Mobile cart for transporting and displaying sacked produce. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Kartoffel- & Zwiebelwagen wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Mobiler Wagen zum Transport und zur Präsentation von Sackware. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Chariot pommes de terre et oignons : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Chariot mobile pour transporter et présenter les produits en sacs. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "عربة البطاطا والبصل: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. عربة متنقلة لنقل وعرض المنتجات المعبأة في أكياس. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "عربة البطاطا والبصل: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. عربة متنقلة لنقل وعرض المنتجات المعبأة في أكياس. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Kar voor aardappelen & uien is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Verrijdbare kar om waar in zakken te vervoeren en te presenteren. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კარტოფილისა და ხახვის ურიკა შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. მოძრავი ურიკა ტომრებში დაფასოებული პროდუქტის გადასატანად და საჩვენებლად. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   }
 }

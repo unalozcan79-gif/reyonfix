@@ -6,14 +6,18 @@
     "en": "New Store Equipment",
     "de": "Neue Marktausstattung",
     "fr": "Nouveaux équipements de magasin",
-    "ar": "تجهيزات المتاجر الحديثة"
+    "ar": "تجهيزات المتاجر الحديثة",
+    "nl": "Nieuwe winkelinrichting",
+    "ka": "მაღაზიის ახალი აღჭურვილობა"
   },
   "descs": {
     "tr": "Satış alanına fark katan yeni nesil teşhir ve sunum çözümleri.",
     "en": "New-generation display and presentation solutions.",
     "de": "Präsentationslösungen der neuen Generation.",
     "fr": "Solutions de présentation de nouvelle génération.",
-    "ar": "حلول عرض من الجيل الجديد."
+    "ar": "حلول عرض من الجيل الجديد.",
+    "nl": "Presentatie- en displayoplossingen van de nieuwe generatie.",
+    "ka": "ახალი თაობის საჩვენებელი და საექსპოზიციო გადაწყვეტილებები."
   },
   "image": "media/products/meyve-agaci-promosyon-tezgahi-1.webp",
   "icon": ""

@@ -9,14 +9,18 @@
     "en": "Island Fruit Display with Trays",
     "de": "Insel-Obstpräsentation mit Tablaren",
     "fr": "Présentoir îlot à fruits avec plateaux",
-    "ar": "عرض فواكه وسطي بصوانٍ"
+    "ar": "عرض فواكه وسطي بصوانٍ",
+    "nl": "Eilandfruitdisplay met schalen",
+    "ka": "კუნძულოვანი ხილის სადგამი ლანგრებით"
   },
   "descs": {
     "tr": "Yaş meyveleri orta alanda bolluk hissiyle sergileyen ada.",
     "en": "Island that displays fresh fruit with a sense of abundance.",
     "de": "Insel, die frisches Obst üppig präsentiert.",
     "fr": "Îlot qui présente les fruits frais avec abondance.",
-    "ar": "جزيرة تعرض الفواكه الطازجة بوفرة."
+    "ar": "جزيرة تعرض الفواكه الطازجة بوفرة.",
+    "nl": "Eiland dat vers fruit met een gevoel van overvloed presenteert.",
+    "ka": "კუნძული, რომელიც ახალ ხილს სიუხვის განცდით აჩვენებს."
   },
   "images": [
     "media/products/aynasiz-tablali-meyve-adasi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Island Fruit Display with Trays is designed to show fruit and vegetables fresh, plentiful and tidy. Island that displays fresh fruit with a sense of abundance.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Insel-Obstpräsentation mit Tablaren wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Insel, die frisches Obst üppig präsentiert.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir îlot à fruits avec plateaux : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Îlot qui présente les fruits frais avec abondance.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "عرض فواكه وسطي بصوانٍ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. جزيرة تعرض الفواكه الطازجة بوفرة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "عرض فواكه وسطي بصوانٍ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. جزيرة تعرض الفواكه الطازجة بوفرة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Eilandfruitdisplay met schalen is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Eiland dat vers fruit met een gevoel van overvloed presenteert.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კუნძულოვანი ხილის სადგამი ლანგრებით შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. კუნძული, რომელიც ახალ ხილს სიუხვის განცდით აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -60,6 +66,18 @@
       "للاستخدام في وسط المتجر",
       "صوانٍ للعرض",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Strak ontwerp zonder spiegel",
+      "Voor eiland / midden in de winkel",
+      "Presentatieschalen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "მარტივი დიზაინი სარკის გარეშე",
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "საჩვენებელი ლანგრები",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -92,6 +110,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

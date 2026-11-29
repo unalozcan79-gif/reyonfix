@@ -11,14 +11,18 @@
     "en": "Meat Skewer Display Stand",
     "de": "Fleischspieß-Präsentationsständer",
     "fr": "Présentoir à brochettes de viande",
-    "ar": "ستاند عرض أسياخ اللحم"
+    "ar": "ستاند عرض أسياخ اللحم",
+    "nl": "Display voor vleesspiesen",
+    "ka": "შამფურების საჩვენებელი სადგამი"
   },
   "descs": {
     "tr": "Açı ayarlı, metal et şiş teşhir standı.",
     "en": "Angle-adjustable metal skewer display stand.",
     "de": "Neigungsverstellbarer Metallständer für Fleischspieße.",
     "fr": "Présentoir métallique inclinable pour brochettes.",
-    "ar": "ستاند معدني قابل لتعديل الزاوية لعرض الأسياخ."
+    "ar": "ستاند معدني قابل لتعديل الزاوية لعرض الأسياخ.",
+    "nl": "Metalen spiesendisplay met verstelbare hoek.",
+    "ka": "კუთხით რეგულირებადი ლითონის შამფურების სადგამი."
   },
   "images": [
     "media/products/et-sis-sergileme-standi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Meat Skewer Display Stand is designed for an eye-catching display that sets your sales floor apart. Angle-adjustable metal skewer display stand.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Fleischspieß-Präsentationsständer wurde für eine auffällige Präsentation entwickelt, die Ihre Verkaufsfläche hervorhebt. Neigungsverstellbarer Metallständer für Fleischspieße.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir à brochettes de viande : une solution conçue pour une présentation remarquable qui distingue votre surface de vente. Présentoir métallique inclinable pour brochettes.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند عرض أسياخ اللحم: صُمِّم لعرض لافت يميّز مساحة البيع لديك. ستاند معدني قابل لتعديل الزاوية لعرض الأسياخ.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند عرض أسياخ اللحم: صُمِّم لعرض لافت يميّز مساحة البيع لديك. ستاند معدني قابل لتعديل الزاوية لعرض الأسياخ.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Display voor vleesspiesen is ontworpen voor een opvallende presentatie die uw verkoopvloer onderscheidt. Metalen spiesendisplay met verstelbare hoek.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "შამფურების საჩვენებელი სადგამი შექმნილია თვალშისაცემი ექსპოზიციისთვის, რომელიც თქვენს სავაჭრო დარბაზს გამოარჩევს. კუთხით რეგულირებადი ლითონის შამფურების სადგამი.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -58,6 +64,16 @@
       "هيكل معدني",
       "قابل للتعديل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Metalen frame",
+      "Verstelbaar",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ლითონის კორპუსი",
+      "რეგულირებადი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -90,6 +106,18 @@
       "محلات الخضار والفواكه",
       "محلات الأطعمة الفاخرة",
       "المتاجر المفاهيمية"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Delicatessezaken",
+      "Conceptstores"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "კონცეპტ-მაღაზიები"
     ]
   },
   "videos": [

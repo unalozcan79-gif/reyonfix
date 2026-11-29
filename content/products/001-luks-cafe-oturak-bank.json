@@ -9,14 +9,18 @@
     "en": "Luxury Café Bench Seating",
     "de": "Luxus-Sitzbänke für Cafés",
     "fr": "Banquettes de luxe pour café",
-    "ar": "مقاعد كنب فاخرة للمقاهي"
+    "ar": "مقاعد كنب فاخرة للمقاهي",
+    "nl": "Luxe cafébank",
+    "ka": "ლუქს კლასის კაფეს სკამ-დივანი"
   },
   "descs": {
     "tr": "Kafe ve restoranlarda şık ve konforlu oturma düzeni sağlayan bank sistemi.",
     "en": "Bench seating system bringing style and comfort to cafés and restaurants.",
     "de": "Sitzbanksystem für Stil und Komfort in Cafés und Restaurants.",
     "fr": "Système de banquettes alliant style et confort pour cafés et restaurants.",
-    "ar": "نظام مقاعد يجمع الأناقة والراحة للمقاهي والمطاعم."
+    "ar": "نظام مقاعد يجمع الأناقة والراحة للمقاهي والمطاعم.",
+    "nl": "Bankzitsysteem dat stijl en comfort brengt in cafés en restaurants.",
+    "ka": "სკამ-დივნების სისტემა, რომელიც კაფეებსა და რესტორნებს სტილსა და კომფორტს მატებს."
   },
   "images": [
     "media/products/luks-cafe-oturak-bank-1.webp",
@@ -28,7 +32,9 @@
     "en": "Luxury Café Bench Seating is designed for a stylish yet practical setting in cafés and patisseries. Bench seating system bringing style and comfort to cafés and restaurants.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Luxus-Sitzbänke für Cafés wurde für eine stilvolle und praktische Einrichtung in Cafés und Konditoreien entwickelt. Sitzbanksystem für Stil und Komfort in Cafés und Restaurants.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Banquettes de luxe pour café : une solution conçue pour un aménagement élégant et pratique en café et pâtisserie. Système de banquettes alliant style et confort pour cafés et restaurants.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "مقاعد كنب فاخرة للمقاهي: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. نظام مقاعد يجمع الأناقة والراحة للمقاهي والمطاعم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "مقاعد كنب فاخرة للمقاهي: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. نظام مقاعد يجمع الأناقة والراحة للمقاهي والمطاعم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Luxe cafébank is ontworpen voor een stijlvolle én praktische inrichting in cafés en patisserieën. Bankzitsysteem dat stijl en comfort brengt in cafés en restaurants.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ლუქს კლასის კაფეს სკამ-დივანი შექმნილია კაფეებსა და საკონდიტროებში ელეგანტური და ამავე დროს პრაქტიკული მოწყობისთვის. სკამ-დივნების სისტემა, რომელიც კაფეებსა და რესტორნებს სტილსა და კომფორტს მატებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "محلات الحلويات",
       "المخابز",
       "المطاعم"
+    ],
+    "nl": [
+      "Cafés",
+      "Patisserieën",
+      "Bakkerijen",
+      "Restaurants"
+    ],
+    "ka": [
+      "კაფეები",
+      "საკონდიტროები",
+      "საცხობები",
+      "რესტორნები"
     ]
   }
 }

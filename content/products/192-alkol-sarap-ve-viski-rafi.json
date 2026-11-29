@@ -11,14 +11,18 @@
     "en": "Wine & Spirits Shelving",
     "de": "Wein- und Spirituosenregal",
     "fr": "Rayonnage vins et spiritueux",
-    "ar": "رف النبيذ والمشروبات"
+    "ar": "رف النبيذ والمشروبات",
+    "nl": "Schappen voor wijn & sterke drank",
+    "ka": "ღვინისა და ალკოჰოლური სასმელების თაროები"
   },
   "descs": {
     "tr": "Alkollü ürünler için özel tasarım raf sistemi.",
     "en": "Purpose-designed shelving for alcoholic beverages.",
     "de": "Speziell entwickeltes Regal für alkoholische Getränke.",
     "fr": "Rayonnage conçu spécialement pour les boissons alcoolisées.",
-    "ar": "رف مصمم خصيصًا للمشروبات."
+    "ar": "رف مصمم خصيصًا للمشروبات.",
+    "nl": "Speciaal ontworpen schappen voor alcoholische dranken.",
+    "ka": "სპეციალურად შექმნილი თაროები ალკოჰოლური სასმელებისთვის."
   },
   "images": [
     "media/products/alkol-sarap-ve-viski-rafi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Wine & Spirits Shelving is designed to display tobacco and beverages neatly, securely and elegantly. Purpose-designed shelving for alcoholic beverages.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wein- und Spirituosenregal wurde entwickelt, um Tabakwaren und Getränke ordentlich, sicher und elegant zu präsentieren. Speziell entwickeltes Regal für alkoholische Getränke.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Rayonnage vins et spiritueux : une solution conçue pour présenter tabac et boissons de façon ordonnée, sûre et élégante. Rayonnage conçu spécialement pour les boissons alcoolisées.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "رف النبيذ والمشروبات: صُمِّم لعرض منتجات التبغ والمشروبات بشكل منظم وآمن وأنيق. رف مصمم خصيصًا للمشروبات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "رف النبيذ والمشروبات: صُمِّم لعرض منتجات التبغ والمشروبات بشكل منظم وآمن وأنيق. رف مصمم خصيصًا للمشروبات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Schappen voor wijn & sterke drank is ontworpen om tabak en dranken netjes, veilig en elegant te presenteren. Speciaal ontworpen schappen voor alcoholische dranken.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ღვინისა და ალკოჰოლური სასმელების თაროები შექმნილია თამბაქოსა და სასმელების მოწესრიგებულად, უსაფრთხოდ და ელეგანტურად საჩვენებლად. სპეციალურად შექმნილი თაროები ალკოჰოლური სასმელებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -48,6 +54,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -80,6 +92,18 @@
       "السوبرماركت",
       "خلف منطقة الدفع",
       "أقسام المشروبات"
+    ],
+    "nl": [
+      "Tabakszaken",
+      "Supermarkten",
+      "Achter de kassa",
+      "Drankenafdelingen"
+    ],
+    "ka": [
+      "თამბაქოს მაღაზიები",
+      "სუპერმარკეტები",
+      "სალაროს უკან",
+      "სასმელების განყოფილებები"
     ]
   }
 }

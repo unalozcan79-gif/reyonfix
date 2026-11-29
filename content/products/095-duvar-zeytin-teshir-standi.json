@@ -11,14 +11,18 @@
     "en": "Wall Olive Display Stand",
     "de": "Wand-Olivenständer",
     "fr": "Présentoir mural à olives",
-    "ar": "ستاند جداري للزيتون"
+    "ar": "ستاند جداري للزيتون",
+    "nl": "Wanddisplay voor olijven",
+    "ka": "კედლის ზეითუნის სადგამი"
   },
   "descs": {
     "tr": "Zeytin ürünlerini etkileyici ve erişilebilir sunan duvar standı.",
     "en": "Wall stand presenting olive products attractively and accessibly.",
     "de": "Wandständer, der Olivenprodukte ansprechend und gut erreichbar zeigt.",
     "fr": "Présentoir mural qui met les olives en valeur et à portée de main.",
-    "ar": "ستاند جداري يعرض منتجات الزيتون بجاذبية وسهولة وصول."
+    "ar": "ستاند جداري يعرض منتجات الزيتون بجاذبية وسهولة وصول.",
+    "nl": "Wanddisplay dat olijfproducten aantrekkelijk en bereikbaar presenteert.",
+    "ka": "კედლის სადგამი, რომელიც ზეითუნის პროდუქტებს მიმზიდველად და ხელმისაწვდომად აჩვენებს."
   },
   "images": [
     "media/products/duvar-zeytin-teshir-standi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Wall Olive Display Stand is designed for an eye-catching display that sets your sales floor apart. Wall stand presenting olive products attractively and accessibly.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wand-Olivenständer wurde für eine auffällige Präsentation entwickelt, die Ihre Verkaufsfläche hervorhebt. Wandständer, der Olivenprodukte ansprechend und gut erreichbar zeigt.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir mural à olives : une solution conçue pour une présentation remarquable qui distingue votre surface de vente. Présentoir mural qui met les olives en valeur et à portée de main.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند جداري للزيتون: صُمِّم لعرض لافت يميّز مساحة البيع لديك. ستاند جداري يعرض منتجات الزيتون بجاذبية وسهولة وصول.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند جداري للزيتون: صُمِّم لعرض لافت يميّز مساحة البيع لديك. ستاند جداري يعرض منتجات الزيتون بجاذبية وسهولة وصول.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Wanddisplay voor olijven is ontworpen voor een opvallende presentatie die uw verkoopvloer onderscheidt. Wanddisplay dat olijfproducten aantrekkelijk en bereikbaar presenteert.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კედლის ზეითუნის სადგამი შექმნილია თვალშისაცემი ექსპოზიციისთვის, რომელიც თქვენს სავაჭრო დარბაზს გამოარჩევს. კედლის სადგამი, რომელიც ზეითუნის პროდუქტებს მიმზიდველად და ხელმისაწვდომად აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -52,6 +58,14 @@
     "ar": [
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -84,6 +98,18 @@
       "محلات الخضار والفواكه",
       "محلات الأطعمة الفاخرة",
       "المتاجر المفاهيمية"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Delicatessezaken",
+      "Conceptstores"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "კონცეპტ-მაღაზიები"
     ]
   },
   "videos": [

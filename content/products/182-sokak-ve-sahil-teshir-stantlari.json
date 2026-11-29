@@ -9,14 +9,18 @@
     "en": "Street & Seaside Display Stands",
     "de": "Präsentationsstände für Straße & Strand",
     "fr": "Présentoirs pour rue et bord de mer",
-    "ar": "ستاندات عرض للشوارع والشواطئ"
+    "ar": "ستاندات عرض للشوارع والشواطئ",
+    "nl": "Displays voor straat & strand",
+    "ka": "ქუჩისა და სანაპიროს სადგამები"
   },
   "descs": {
     "tr": "Sahil ve caddeler için takı ve ürün teşhir stantları.",
     "en": "Jewellery and product stands for seafronts and streets.",
     "de": "Schmuck- und Warenstände für Uferpromenaden und Straßen.",
     "fr": "Présentoirs à bijoux et produits pour fronts de mer et rues.",
-    "ar": "ستاندات للمجوهرات والمنتجات على الواجهات البحرية والشوارع."
+    "ar": "ستاندات للمجوهرات والمنتجات على الواجهات البحرية والشوارع.",
+    "nl": "Sieraden- en productdisplays voor boulevards en straten.",
+    "ka": "სამკაულებისა და პროდუქტის სადგამები სანაპიროებისა და ქუჩებისთვის."
   },
   "images": [
     "media/products/sokak-ve-sahil-teshir-stantlari-1.webp",
@@ -28,7 +32,9 @@
     "en": "Street & Seaside Display Stands is designed to make fresh juice, coffee or product sales possible almost anywhere. Jewellery and product stands for seafronts and streets. It is suitable for shopfronts and outdoor areas.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Präsentationsstände für Straße & Strand wurde entwickelt, um Saft-, Kaffee- oder Warenverkauf fast überall zu ermöglichen. Schmuck- und Warenstände für Uferpromenaden und Straßen. Geeignet für Ladenfront und Außenbereich.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoirs pour rue et bord de mer : une solution conçue pour vendre jus frais, café ou produits presque partout. Présentoirs à bijoux et produits pour fronts de mer et rues. Il convient aux devantures et aux espaces extérieurs.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاندات عرض للشوارع والشواطئ: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. ستاندات للمجوهرات والمنتجات على الواجهات البحرية والشوارع. مناسب لواجهات المحلات والمساحات الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاندات عرض للشوارع والشواطئ: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. ستاندات للمجوهرات والمنتجات على الواجهات البحرية والشوارع. مناسب لواجهات المحلات والمساحات الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Displays voor straat & strand is ontworpen om vers sap, koffie of producten bijna overal te kunnen verkopen. Sieraden- en productdisplays voor boulevards en straten. Het is geschikt voor winkelpuien en buitenruimtes.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ქუჩისა და სანაპიროს სადგამები შექმნილია იმისთვის, რომ ფრეში, ყავა ან სხვა პროდუქტი თითქმის ყველგან გაყიდოთ. სამკაულებისა და პროდუქტის სადგამები სანაპიროებისა და ქუჩებისთვის. ვარგისია მაღაზიის წინა ნაწილისა და ღია სივრცეებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "مناسب للخارج وواجهات المحلات",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Geschikt voor buiten en de winkelpui",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ვარგისია ღია სივრცისა და მაღაზიის წინა ნაწილისთვის",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "السوبرماركت",
       "الفنادق",
       "الشوارع والواجهات البحرية"
+    ],
+    "nl": [
+      "Winkelcentra",
+      "Supermarkten",
+      "Hotels",
+      "Straten en boulevards"
+    ],
+    "ka": [
+      "სავაჭრო ცენტრები",
+      "სუპერმარკეტები",
+      "სასტუმროები",
+      "ქუჩები და სანაპიროები"
     ]
   },
   "videos": [

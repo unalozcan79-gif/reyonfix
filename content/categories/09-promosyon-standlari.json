@@ -6,14 +6,18 @@
     "en": "Promotion Stands",
     "de": "Aktionsstände",
     "fr": "Stands promotionnels",
-    "ar": "ستاندات العروض"
+    "ar": "ستاندات العروض",
+    "nl": "Promotiedisplays",
+    "ka": "აქციური სადგამები"
   },
   "descs": {
     "tr": "Kampanya ve mevsim ürünlerini öne çıkaran özel standlar.",
     "en": "Special stands that spotlight offers and seasonal products.",
     "de": "Sonderstände, die Angebote und Saisonware ins Rampenlicht rücken.",
     "fr": "Présentoirs qui mettent en avant les promotions et les produits de saison.",
-    "ar": "ستاندات خاصة تُبرز العروض ومنتجات الموسم."
+    "ar": "ستاندات خاصة تُبرز العروض ومنتجات الموسم.",
+    "nl": "Speciale displays die aanbiedingen en seizoensproducten in de schijnwerpers zetten.",
+    "ka": "სპეციალური სადგამები, რომლებიც აქციებსა და სეზონურ პროდუქტებს წინა პლანზე წევს."
   },
   "image": "media/products/tekerli-kiraz-ve-erik-standi-1.webp",
   "icon": ""

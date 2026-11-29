@@ -11,14 +11,18 @@
     "en": "Rectangular Olive Display Stand",
     "de": "Rechteckiger Olivenständer",
     "fr": "Présentoir rectangulaire à olives",
-    "ar": "ستاند زيتون مستطيل"
+    "ar": "ستاند زيتون مستطيل",
+    "nl": "Rechthoekig olijvendisplay",
+    "ka": "მართკუთხა ზეითუნის სადგამი"
   },
   "descs": {
     "tr": "Tekerlekli, orta alan dikdörtgen zeytin standı.",
     "en": "Mobile rectangular olive stand for the store centre.",
     "de": "Mobiler, rechteckiger Olivenständer für die Ladenmitte.",
     "fr": "Présentoir mobile rectangulaire pour le centre du magasin.",
-    "ar": "ستاند زيتون متنقل مستطيل لمنتصف المتجر."
+    "ar": "ستاند زيتون متنقل مستطيل لمنتصف المتجر.",
+    "nl": "Verrijdbaar rechthoekig olijvendisplay voor het midden van de winkel.",
+    "ka": "მოძრავი მართკუთხა ზეითუნის სადგამი მაღაზიის ცენტრისთვის."
   },
   "images": [
     "media/products/dikdortgen-zeytin-teshir-standi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Rectangular Olive Display Stand is designed to present olives, meze and salads hygienically and appetisingly. Mobile rectangular olive stand for the store centre. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Rechteckiger Olivenständer wurde entwickelt, um Oliven, Meze und Salate hygienisch und appetitlich zu präsentieren. Mobiler, rechteckiger Olivenständer für die Ladenmitte. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir rectangulaire à olives : une solution conçue pour présenter olives, mezzés et salades de façon hygiénique et appétissante. Présentoir mobile rectangulaire pour le centre du magasin. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند زيتون مستطيل: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. ستاند زيتون متنقل مستطيل لمنتصف المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند زيتون مستطيل: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. ستاند زيتون متنقل مستطيل لمنتصف المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Rechthoekig olijvendisplay is ontworpen om olijven, meze en salades hygiënisch en smakelijk te presenteren. Verrijdbaar rechthoekig olijvendisplay voor het midden van de winkel. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მართკუთხა ზეითუნის სადგამი შექმნილია ზეითუნის, მეზესა და სალათების ჰიგიენურად და მადისაღმძვრელად საჩვენებლად. მოძრავი მართკუთხა ზეითუნის სადგამი მაღაზიის ცენტრისთვის. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -58,6 +64,16 @@
       "للاستخدام في وسط المتجر",
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -90,6 +106,18 @@
       "محلات الأطعمة الفاخرة",
       "السوبرماركت",
       "الفنادق والبوفيهات"
+    ],
+    "nl": [
+      "Olijvenwinkels",
+      "Delicatessezaken",
+      "Supermarkten",
+      "Hotels en buffetten"
+    ],
+    "ka": [
+      "ზეითუნის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "სუპერმარკეტები",
+      "სასტუმროები და ბუფეტები"
     ]
   },
   "videos": [

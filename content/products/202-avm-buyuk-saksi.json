@@ -9,14 +9,18 @@
     "en": "Mall Planter",
     "de": "Pflanzkübel für Einkaufszentren",
     "fr": "Jardinière pour centres commerciaux",
-    "ar": "حوض نباتات للمراكز التجارية"
+    "ar": "حوض نباتات للمراكز التجارية",
+    "nl": "Plantenbak voor winkelcentra",
+    "ka": "სავაჭრო ცენტრის ქოთანი"
   },
   "descs": {
     "tr": "AVM ve kamusal alanlar için büyük boy metal saksı.",
     "en": "Large metal planter for malls and public spaces.",
     "de": "Großer Metall-Pflanzkübel für Einkaufszentren und öffentliche Räume.",
     "fr": "Grande jardinière métallique pour centres commerciaux et espaces publics.",
-    "ar": "حوض نباتات معدني كبير للمراكز التجارية والأماكن العامة."
+    "ar": "حوض نباتات معدني كبير للمراكز التجارية والأماكن العامة.",
+    "nl": "Grote metalen plantenbak voor winkelcentra en openbare ruimtes.",
+    "ka": "დიდი ლითონის ქოთანი სავაჭრო ცენტრებისა და საჯარო სივრცეებისთვის."
   },
   "images": [
     "media/products/avm-buyuk-saksi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Mall Planter is designed to present flowers and plants vividly and neatly. Large metal planter for malls and public spaces.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Pflanzkübel für Einkaufszentren wurde entwickelt, um Blumen und Pflanzen lebendig und ordentlich zu präsentieren. Großer Metall-Pflanzkübel für Einkaufszentren und öffentliche Räume.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Jardinière pour centres commerciaux : une solution conçue pour présenter fleurs et plantes de façon vivante et ordonnée. Grande jardinière métallique pour centres commerciaux et espaces publics.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "حوض نباتات للمراكز التجارية: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. حوض نباتات معدني كبير للمراكز التجارية والأماكن العامة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "حوض نباتات للمراكز التجارية: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. حوض نباتات معدني كبير للمراكز التجارية والأماكن العامة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Plantenbak voor winkelcentra is ontworpen om bloemen en planten levendig en netjes te presenteren. Grote metalen plantenbak voor winkelcentra en openbare ruimtes.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "სავაჭრო ცენტრის ქოთანი შექმნილია ყვავილებისა და მცენარეების ცოცხლად და მოწესრიგებულად საჩვენებლად. დიდი ლითონის ქოთანი სავაჭრო ცენტრებისა და საჯარო სივრცეებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "هيكل معدني",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Metalen frame",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ლითონის კორპუსი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "المطاعم والمقاهي",
       "مراكز التسوق",
       "مداخل الفنادق"
+    ],
+    "nl": [
+      "Bloemisten",
+      "Restaurants en cafés",
+      "Winkelcentra",
+      "Hotelingangen"
+    ],
+    "ka": [
+      "ყვავილების მაღაზიები",
+      "რესტორნები და კაფეები",
+      "სავაჭრო ცენტრები",
+      "სასტუმროს შესასვლელები"
     ]
   }
 }

@@ -9,14 +9,18 @@
     "en": "Bakery Goods Counter",
     "de": "Theke für Backwaren",
     "fr": "Comptoir de boulangerie-viennoiserie",
-    "ar": "طاولة عرض للمخبوزات"
+    "ar": "طاولة عرض للمخبوزات",
+    "nl": "Toonbank voor bakkerijproducten",
+    "ka": "ცომეულის დახლი"
   },
   "descs": {
     "tr": "Simit, poğaça ve ekmek satışı için düzenli ve hijyenik sunum tezgahı.",
     "en": "Tidy, hygienic counter for selling simit, pastries and bread.",
     "de": "Ordentliche, hygienische Theke für Simit, Gebäck und Brot.",
     "fr": "Comptoir propre et hygiénique pour simits, viennoiseries et pain.",
-    "ar": "طاولة مرتبة وصحية لبيع السميت والمعجنات والخبز."
+    "ar": "طاولة مرتبة وصحية لبيع السميت والمعجنات والخبز.",
+    "nl": "Nette, hygiënische toonbank voor de verkoop van simit, gebak en brood.",
+    "ka": "მოწესრიგებული, ჰიგიენური დახლი სიმიტის, ცომეულისა და პურის გასაყიდად."
   },
   "images": [
     "media/products/simit-pogaca-ve-unlu-mamul-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Bakery Goods Counter is designed for a stylish yet practical setting in cafés and patisseries. Tidy, hygienic counter for selling simit, pastries and bread.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Theke für Backwaren wurde für eine stilvolle und praktische Einrichtung in Cafés und Konditoreien entwickelt. Ordentliche, hygienische Theke für Simit, Gebäck und Brot.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir de boulangerie-viennoiserie : une solution conçue pour un aménagement élégant et pratique en café et pâtisserie. Comptoir propre et hygiénique pour simits, viennoiseries et pain.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة عرض للمخبوزات: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. طاولة مرتبة وصحية لبيع السميت والمعجنات والخبز.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة عرض للمخبوزات: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. طاولة مرتبة وصحية لبيع السميت والمعجنات والخبز.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Toonbank voor bakkerijproducten is ontworpen voor een stijlvolle én praktische inrichting in cafés en patisserieën. Nette, hygiënische toonbank voor de verkoop van simit, gebak en brood.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ცომეულის დახლი შექმნილია კაფეებსა და საკონდიტროებში ელეგანტური და ამავე დროს პრაქტიკული მოწყობისთვის. მოწესრიგებული, ჰიგიენური დახლი სიმიტის, ცომეულისა და პურის გასაყიდად.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "محلات الحلويات",
       "المخابز",
       "المطاعم"
+    ],
+    "nl": [
+      "Cafés",
+      "Patisserieën",
+      "Bakkerijen",
+      "Restaurants"
+    ],
+    "ka": [
+      "კაფეები",
+      "საკონდიტროები",
+      "საცხობები",
+      "რესტორნები"
     ]
   },
   "videos": [

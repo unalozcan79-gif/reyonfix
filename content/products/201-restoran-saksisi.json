@@ -9,14 +9,18 @@
     "en": "Restaurant Planter Divider",
     "de": "Pflanzkübel-Raumteiler für Restaurants",
     "fr": "Jardinière séparatrice pour restaurant",
-    "ar": "حوض نباتات فاصل للمطاعم"
+    "ar": "حوض نباتات فاصل للمطاعم",
+    "nl": "Plantenbak als scheidingswand voor restaurants",
+    "ka": "რესტორნის გამყოფი ქოთანი"
   },
   "descs": {
     "tr": "Restoranlarda bölme görevi gören dekoratif saksı.",
     "en": "Decorative planter that also serves as a divider.",
     "de": "Dekorativer Pflanzkübel, der zugleich als Raumteiler dient.",
     "fr": "Jardinière décorative servant aussi de séparation.",
-    "ar": "حوض نباتات ديكوري يعمل كفاصل أيضًا."
+    "ar": "حوض نباتات ديكوري يعمل كفاصل أيضًا.",
+    "nl": "Decoratieve plantenbak die ook als scheidingswand dient.",
+    "ka": "დეკორატიული ქოთანი, რომელიც გამყოფის ფუნქციასაც ასრულებს."
   },
   "images": [
     "media/products/restoran-saksisi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Restaurant Planter Divider is designed to present flowers and plants vividly and neatly. Decorative planter that also serves as a divider.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Pflanzkübel-Raumteiler für Restaurants wurde entwickelt, um Blumen und Pflanzen lebendig und ordentlich zu präsentieren. Dekorativer Pflanzkübel, der zugleich als Raumteiler dient.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Jardinière séparatrice pour restaurant : une solution conçue pour présenter fleurs et plantes de façon vivante et ordonnée. Jardinière décorative servant aussi de séparation.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "حوض نباتات فاصل للمطاعم: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. حوض نباتات ديكوري يعمل كفاصل أيضًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "حوض نباتات فاصل للمطاعم: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. حوض نباتات ديكوري يعمل كفاصل أيضًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Plantenbak als scheidingswand voor restaurants is ontworpen om bloemen en planten levendig en netjes te presenteren. Decoratieve plantenbak die ook als scheidingswand dient.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "რესტორნის გამყოფი ქოთანი შექმნილია ყვავილებისა და მცენარეების ცოცხლად და მოწესრიგებულად საჩვენებლად. დეკორატიული ქოთანი, რომელიც გამყოფის ფუნქციასაც ასრულებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "المطاعم والمقاهي",
       "مراكز التسوق",
       "مداخل الفنادق"
+    ],
+    "nl": [
+      "Bloemisten",
+      "Restaurants en cafés",
+      "Winkelcentra",
+      "Hotelingangen"
+    ],
+    "ka": [
+      "ყვავილების მაღაზიები",
+      "რესტორნები და კაფეები",
+      "სავაჭრო ცენტრები",
+      "სასტუმროს შესასვლელები"
     ]
   }
 }

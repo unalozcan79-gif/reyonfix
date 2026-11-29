@@ -11,14 +11,18 @@
     "en": "Multi-Purpose Mobile Kiosk",
     "de": "Mobiler Mehrzweck-Kiosk",
     "fr": "Kiosque mobile polyvalent",
-    "ar": "كشك متنقل متعدد الأغراض"
+    "ar": "كشك متنقل متعدد الأغراض",
+    "nl": "Multifunctionele verrijdbare kiosk",
+    "ka": "მრავალფუნქციური მოძრავი ჯიხური"
   },
   "descs": {
     "tr": "Her yerde satış imkânı sunan çok yönlü tezgah.",
     "en": "Versatile counter that lets you sell anywhere.",
     "de": "Vielseitige Theke für den Verkauf an jedem Ort.",
     "fr": "Comptoir polyvalent pour vendre partout.",
-    "ar": "طاولة متعددة الاستخدامات للبيع في أي مكان."
+    "ar": "طاولة متعددة الاستخدامات للبيع في أي مكان.",
+    "nl": "Veelzijdige toonbank waarmee u overal kunt verkopen.",
+    "ka": "მრავალმხრივი დახლი, რომლითაც ყველგან შეგიძლიათ გაყიდვა."
   },
   "images": [
     "media/products/cok-amacli-tasinabilir-satis-tezgahi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Multi-Purpose Mobile Kiosk is designed to make fresh juice, coffee or product sales possible almost anywhere. Versatile counter that lets you sell anywhere. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mobiler Mehrzweck-Kiosk wurde entwickelt, um Saft-, Kaffee- oder Warenverkauf fast überall zu ermöglichen. Vielseitige Theke für den Verkauf an jedem Ort. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Kiosque mobile polyvalent : une solution conçue pour vendre jus frais, café ou produits presque partout. Comptoir polyvalent pour vendre partout. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "كشك متنقل متعدد الأغراض: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. طاولة متعددة الاستخدامات للبيع في أي مكان. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "كشك متنقل متعدد الأغراض: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. طاولة متعددة الاستخدامات للبيع في أي مكان. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Multifunctionele verrijdbare kiosk is ontworpen om vers sap, koffie of producten bijna overal te kunnen verkopen. Veelzijdige toonbank waarmee u overal kunt verkopen. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მრავალფუნქციური მოძრავი ჯიხური შექმნილია იმისთვის, რომ ფრეში, ყავა ან სხვა პროდუქტი თითქმის ყველგან გაყიდოთ. მრავალმხრივი დახლი, რომლითაც ყველგან შეგიძლიათ გაყიდვა. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -52,6 +58,14 @@
     "ar": [
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -84,6 +98,18 @@
       "السوبرماركت",
       "الفنادق",
       "الشوارع والواجهات البحرية"
+    ],
+    "nl": [
+      "Winkelcentra",
+      "Supermarkten",
+      "Hotels",
+      "Straten en boulevards"
+    ],
+    "ka": [
+      "სავაჭრო ცენტრები",
+      "სუპერმარკეტები",
+      "სასტუმროები",
+      "ქუჩები და სანაპიროები"
     ]
   }
 }

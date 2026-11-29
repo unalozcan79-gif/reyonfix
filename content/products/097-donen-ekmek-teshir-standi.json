@@ -11,14 +11,18 @@
     "en": "Rotating Bread Display",
     "de": "Drehbare Brotpräsentation",
     "fr": "Présentoir rotatif à pain",
-    "ar": "عرض دوّار للخبز"
+    "ar": "عرض دوّار للخبز",
+    "nl": "Draaiend broodpresentatiemeubel",
+    "ka": "პურის მბრუნავი ვიტრინა"
   },
   "descs": {
     "tr": "Fırın ve marketler için dikey dönen ekmek vitrini.",
     "en": "Vertical rotating bread showcase for bakeries and stores.",
     "de": "Vertikale, drehbare Brotvitrine für Bäckereien und Märkte.",
     "fr": "Vitrine à pain verticale et rotative pour boulangeries et magasins.",
-    "ar": "واجهة خبز عمودية دوّارة للمخابز والمتاجر."
+    "ar": "واجهة خبز عمودية دوّارة للمخابز والمتاجر.",
+    "nl": "Verticale draaiende broodvitrine voor bakkerijen en winkels.",
+    "ka": "ვერტიკალური მბრუნავი პურის ვიტრინა საცხობებისა და მაღაზიებისთვის."
   },
   "images": [
     "media/products/donen-ekmek-teshir-standi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Rotating Bread Display is designed for an eye-catching display that sets your sales floor apart. Vertical rotating bread showcase for bakeries and stores. Its rotating design shows products from every angle.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Drehbare Brotpräsentation wurde für eine auffällige Präsentation entwickelt, die Ihre Verkaufsfläche hervorhebt. Vertikale, drehbare Brotvitrine für Bäckereien und Märkte. Die Drehfunktion zeigt die Ware von allen Seiten.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir rotatif à pain : une solution conçue pour une présentation remarquable qui distingue votre surface de vente. Vitrine à pain verticale et rotative pour boulangeries et magasins. Sa rotation montre les produits sous tous les angles.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "عرض دوّار للخبز: صُمِّم لعرض لافت يميّز مساحة البيع لديك. واجهة خبز عمودية دوّارة للمخابز والمتاجر. تصميمه الدوّار يُظهر المنتجات من كل الجهات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "عرض دوّار للخبز: صُمِّم لعرض لافت يميّز مساحة البيع لديك. واجهة خبز عمودية دوّارة للمخابز والمتاجر. تصميمه الدوّار يُظهر المنتجات من كل الجهات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Draaiend broodpresentatiemeubel is ontworpen voor een opvallende presentatie die uw verkoopvloer onderscheidt. Verticale draaiende broodvitrine voor bakkerijen en winkels. Dankzij het draaiende ontwerp zijn de producten van alle kanten zichtbaar.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "პურის მბრუნავი ვიტრინა შექმნილია თვალშისაცემი ექსპოზიციისთვის, რომელიც თქვენს სავაჭრო დარბაზს გამოარჩევს. ვერტიკალური მბრუნავი პურის ვიტრინა საცხობებისა და მაღაზიებისთვის. მბრუნავი დიზაინი პროდუქტს ყველა კუთხიდან აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -52,6 +58,14 @@
     "ar": [
       "عرض دوّار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Draaiende presentatie",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "მბრუნავი ექსპოზიცია",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -84,6 +98,18 @@
       "محلات الخضار والفواكه",
       "محلات الأطعمة الفاخرة",
       "المتاجر المفاهيمية"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Delicatessezaken",
+      "Conceptstores"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "კონცეპტ-მაღაზიები"
     ]
   },
   "videos": [

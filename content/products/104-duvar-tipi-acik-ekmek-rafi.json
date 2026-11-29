@@ -11,14 +11,18 @@
     "en": "Wall Open Bread Shelving",
     "de": "Offenes Wand-Brotregal",
     "fr": "Étagère murale ouverte pour le pain",
-    "ar": "رف خبز جداري مفتوح"
+    "ar": "رف خبز جداري مفتوح",
+    "nl": "Open wandschappen voor brood",
+    "ka": "ღია კედლის პურის თაროები"
   },
   "descs": {
     "tr": "Ekmek, simit ve pastalar için açık raf sistemi.",
     "en": "Open shelving for bread, simit and pastries.",
     "de": "Offenes Regal für Brot, Simit und Gebäck.",
     "fr": "Étagère ouverte pour pains, simits et viennoiseries.",
-    "ar": "رف مفتوح للخبز والسميت والمعجنات."
+    "ar": "رف مفتوح للخبز والسميت والمعجنات.",
+    "nl": "Open schappen voor brood, simit en gebak.",
+    "ka": "ღია თაროები პურის, სიმიტისა და ცომეულისთვის."
   },
   "images": [
     "media/products/duvar-tipi-acik-ekmek-rafi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Wall Open Bread Shelving is designed to keep bread and baked goods fresh, clean and in view. Open shelving for bread, simit and pastries.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Offenes Wand-Brotregal wurde entwickelt, um Brot und Backwaren frisch, sauber und sichtbar zu halten. Offenes Regal für Brot, Simit und Gebäck.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Étagère murale ouverte pour le pain : une solution conçue pour garder le pain et les viennoiseries frais, propres et bien visibles. Étagère ouverte pour pains, simits et viennoiseries.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "رف خبز جداري مفتوح: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. رف مفتوح للخبز والسميت والمعجنات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "رف خبز جداري مفتوح: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. رف مفتوح للخبز والسميت والمعجنات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Open wandschappen voor brood is ontworpen om brood en gebak vers, schoon en zichtbaar te houden. Open schappen voor brood, simit en gebak.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ღია კედლის პურის თაროები შექმნილია იმისთვის, რომ პური და ცომეული ახალი, სუფთა და თვალსაჩინო იყოს. ღია თაროები პურის, სიმიტისა და ცომეულისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "أقسام الخبز في السوبرماركت",
       "محلات الحلويات",
       "محلات المعجنات"
+    ],
+    "nl": [
+      "Bakkerijen",
+      "Broodafdelingen in supermarkten",
+      "Patisserieën",
+      "Bakkerswinkels"
+    ],
+    "ka": [
+      "საცხობები",
+      "სუპერმარკეტების პურის განყოფილებები",
+      "საკონდიტროები",
+      "საცხობ-მაღაზიები"
     ]
   },
   "videos": [

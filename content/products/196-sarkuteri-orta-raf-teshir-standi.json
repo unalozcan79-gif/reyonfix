@@ -9,14 +9,18 @@
     "en": "Deli Island Display Shelf",
     "de": "Feinkost-Inselregal",
     "fr": "Étagère îlot pour traiteur",
-    "ar": "رف جزيرة للأطعمة الباردة"
+    "ar": "رف جزيرة للأطعمة الباردة",
+    "nl": "Delicatesse-eilandschap",
+    "ka": "დელიკატესების კუნძულოვანი თარო"
   },
   "descs": {
     "tr": "Şarküteri alanlarının ortası için dikkat çekici raf.",
     "en": "Eye-catching shelf for the middle of deli areas.",
     "de": "Auffälliges Regal für die Mitte des Feinkostbereichs.",
     "fr": "Étagère accrocheuse pour le centre de l’espace traiteur.",
-    "ar": "رف لافت لمنتصف قسم الأطعمة الباردة."
+    "ar": "رف لافت لمنتصف قسم الأطعمة الباردة.",
+    "nl": "Opvallend schap voor het midden van delicatesseafdelingen.",
+    "ka": "თვალშისაცემი თარო დელიკატესების ზონის ცენტრისთვის."
   },
   "images": [
     "media/products/sarkuteri-orta-raf-teshir-standi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Deli Island Display Shelf is designed to put promotions and seasonal products in the spotlight. Eye-catching shelf for the middle of deli areas.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Feinkost-Inselregal wurde entwickelt, um Aktions- und Saisonware hervorzuheben. Auffälliges Regal für die Mitte des Feinkostbereichs.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Étagère îlot pour traiteur : une solution conçue pour mettre en avant promotions et produits de saison. Étagère accrocheuse pour le centre de l’espace traiteur.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "رف جزيرة للأطعمة الباردة: صُمِّم لإبراز العروض الترويجية والمنتجات الموسمية. رف لافت لمنتصف قسم الأطعمة الباردة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "رف جزيرة للأطعمة الباردة: صُمِّم لإبراز العروض الترويجية والمنتجات الموسمية. رف لافت لمنتصف قسم الأطعمة الباردة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Delicatesse-eilandschap is ontworpen om promoties en seizoensproducten in de schijnwerpers te zetten. Opvallend schap voor het midden van delicatesseafdelingen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "დელიკატესების კუნძულოვანი თარო შექმნილია აქციებისა და სეზონური პროდუქტების წინა პლანზე წამოსაწევად. თვალშისაცემი თარო დელიკატესების ზონის ცენტრისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "للاستخدام في وسط المتجر",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "محلات الخضار والفواكه",
       "مداخل المتاجر",
       "مناطق الدفع"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Winkelingangen",
+      "Kassagebieden"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "მაღაზიის შესასვლელები",
+      "სალაროს ზონები"
     ]
   }
 }

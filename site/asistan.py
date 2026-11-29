@@ -82,6 +82,37 @@ A = {
    k_ss=["ستانلس", "ستانلس ستيل", "نظافة", "زيتون", "لحوم"], k_wood=["خشب", "طبيعي"]),
 }
 
+A["nl"] = dict(fab="Vraag de assistent", title="Reyonfix Assistent", sub="Producten vinden en een offerte voorbereiden", close="Sluiten", ph="Wat heeft u nodig voor uw winkel?", send="Versturen", dialog="Reyonfix AI-assistent",
+   hi="Hallo! Ik ben de Reyonfix-assistent. Vertel me over uw winkel en wat u nodig heeft; ik zoek passende inrichting en bereid uw offerteaanvraag voor.",
+   chips=["Groentemeubel", "Olijvenbar", "Broodkast", "Supermarktschap", "Kassatoonbank", "Hoe wordt de prijs bepaald?"],
+   price="Alle producten worden op maat voor uw winkel gemaakt, dus de prijs hangt af van <b>maten, materiaal (hout / RVS / gepoedercoat staal), aantal en accessoires</b>. Stuur me maten en aantal en ik bereid uw offerteaanvraag voor.",
+   ship="Wij produceren, verpakken en verzenden; montage ter plaatse is mogelijk. We leveren in heel Turkije en in het buitenland. De levertijd staat in de offerte, afhankelijk van product en aantal.",
+   draw="Ja, we bouwen volgens uw winkelplattegrond of tekeningen (DWG, PDF, foto's). We kunnen ook een compleet winkelproject ontwerpen.",
+   best="Best passende producten:", more="Misschien ook interessant:",
+   t_ss="Voor hygiënegevoelige afdelingen (olijven, delicatessen, bakkerij) raden we een oppervlak van roestvrij staal aan.", t_wood="Voor een warme, natuurlijke uitstraling zijn modellen met houtbekleding een goede keuze.",
+   measure="Geef voor een offerte de maten van de winkel of het product (B×H×D), het aantal en het gewenste materiaal door.",
+   none="Dat kon ik niet precies vinden. Kunt u meer vertellen: welke afdeling, wat wordt er gepresenteerd, ongeveer welke maat?",
+   wa_btn="Offerte aanvragen via WhatsApp", wa_intro="Hallo, ik schrijf via de Reyonfix-website.", wa_prod="Product(en) waarin ik geïnteresseerd ben:", wa_tail="Maat: …\nAantal: …",
+   phone="Telefoon", email="E-mail", address="Adres",
+   k_price=["prijs", "kost", "hoeveel", "offerte"], k_contact=["adres", "waar", "locatie", "telefoon", "contact", "mail"],
+   k_ship=["montage", "levering", "verzending", "export", "buitenland"], k_draw=["tekening", "plattegrond", "plan", "op maat", "dwg"],
+   k_ss=["rvs", "roestvrij", "inox", "hygien", "olijf", "delicates", "vlees"], k_wood=["hout", "natuurlijk"])
+A["ka"] = dict(fab="ჰკითხეთ ასისტენტს", title="Reyonfix ასისტენტი", sub="პროდუქციის მოძიება და ფასის მოთხოვნის მომზადება", close="დახურვა", ph="რა გჭირდებათ თქვენი მაღაზიისთვის?", send="გაგზავნა", dialog="Reyonfix-ის AI ასისტენტი",
+   hi="გამარჯობა! მე ვარ Reyonfix-ის ასისტენტი. მომიყევით თქვენი მაღაზიისა და საჭიროებების შესახებ; მოვძებნი შესაფერის აღჭურვილობას და მოვამზადებ ფასის მოთხოვნის შეტყობინებას.",
+   chips=["ბოსტნეულის სადგამი", "ზეითუნის დახლი", "პურის კარადა", "მარკეტის თარო", "სალაროს დახლი", "როგორ განისაზღვრება ფასი?"],
+   price="ყველა პროდუქტი თქვენი მაღაზიისთვის ზომაზე მზადდება, ამიტომ ფასი დამოკიდებულია <b>ზომებზე, მასალაზე (ხე / უჟანგავი ფოლადი / შეღებილი ლითონი), რაოდენობასა და აქსესუარებზე</b>. მომწერეთ ზომები და რაოდენობა და მოვამზადებ მოთხოვნას.",
+   ship="ჩვენ ვაწარმოებთ, ვფუთავთ და ვაგზავნით; შესაძლებელია ადგილზე მონტაჟიც. ვაწვდით მთელ თურქეთში და საზღვარგარეთ. მიწოდების ვადა მითითებულია შეთავაზებაში პროდუქტისა და რაოდენობის მიხედვით.",
+   draw="დიახ, ვამზადებთ თქვენი მაღაზიის გეგმის ან ნახაზის მიხედვით (DWG, PDF, ფოტოები). შეგვიძლია სრული მაღაზიის პროექტის მომზადებაც.",
+   best="თქვენთვის ყველაზე შესაფერისი პროდუქტები:", more="შეიძლება ესეც დაგაინტერესოთ:",
+   t_ss="ჰიგიენურად მგრძნობიარე განყოფილებებისთვის (ზეითუნი, დელიკატესები, საცხობი) რეკომენდებულია უჟანგავი ფოლადის ზედაპირი.", t_wood="თბილი, ბუნებრივი იერისთვის კარგი არჩევანია ხით მოპირკეთებული მოდელები.",
+   measure="ფასის შეთავაზებისთვის მიუთითეთ მაღაზიის ან პროდუქტის ზომები (სიგ.×სიმ.×სიღრ.), რაოდენობა და სასურველი მასალა.",
+   none="ზუსტი შესაბამისობა ვერ ვიპოვე. შეგიძლიათ მეტი მომიყვეთ: რომელი განყოფილებისთვის, რა იქნება გამოფენილი, დაახლოებით რა ზომის?",
+   wa_btn="ფასის მოთხოვნა WhatsApp-ით", wa_intro="გამარჯობა, გწერთ Reyonfix-ის ვებგვერდიდან.", wa_prod="პროდუქტ(ებ)ი, რომლებიც მაინტერესებს:", wa_tail="ზომა: …\nრაოდენობა: …",
+   phone="ტელეფონი", email="ელფოსტა", address="მისამართი",
+   k_price=["ფასი", "ღირს", "რამდენი", "შეთავაზება"], k_contact=["მისამართ", "სად", "მდებარეობ", "ტელეფონ", "კონტაქტ", "ფოსტ"],
+   k_ship=["მონტაჟ", "მიწოდებ", "გაგზავნ", "ექსპორტ", "საზღვარგარეთ"], k_draw=["ნახაზ", "გეგმ", "პროექტ", "ზომაზე", "dwg"],
+   k_ss=["უჟანგავ", "inox", "ჰიგიენ", "ზეითუნ", "დელიკატეს", "ხორც"], k_wood=["ხის", "ხე", "ბუნებრივ"])
+
 def markup(L, contact):
     a = A[L]
     data = dict(a, lang=L, wa=contact["wa"], phone_v=contact["phone1"], mobile_v=contact["mobile"], email_v=contact["email"],

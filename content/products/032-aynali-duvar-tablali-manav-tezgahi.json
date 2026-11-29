@@ -9,14 +9,18 @@
     "en": "Mirrored Wall Counter with Trays",
     "de": "Wandtheke mit Spiegel und Tablaren",
     "fr": "Comptoir mural à miroir avec plateaux",
-    "ar": "طاولة جدارية بمرآة وصوانٍ"
+    "ar": "طاولة جدارية بمرآة وصوانٍ",
+    "nl": "Wandtoonbank met spiegel en schalen",
+    "ka": "სარკიანი ლანგრებიანი კედლის დახლი"
   },
   "descs": {
     "tr": "Tablalı yapısıyla geniş sunum alanı sağlayan duvar tezgahı.",
     "en": "Wall counter with trays offering a large display area.",
     "de": "Wandtheke mit Tablaren für eine große Präsentationsfläche.",
     "fr": "Comptoir mural à plateaux offrant une grande surface d’exposition.",
-    "ar": "طاولة جدارية بصوانٍ توفر مساحة عرض كبيرة."
+    "ar": "طاولة جدارية بصوانٍ توفر مساحة عرض كبيرة.",
+    "nl": "Wandtoonbank met schalen en een groot presentatieoppervlak.",
+    "ka": "ლანგრებიანი კედლის დახლი დიდი საჩვენებელი ფართით."
   },
   "images": [
     "media/products/aynali-duvar-tablali-manav-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Mirrored Wall Counter with Trays is designed to show fruit and vegetables fresh, plentiful and tidy. Wall counter with trays offering a large display area. The mirrored back panel makes the display look fuller and brighter.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wandtheke mit Spiegel und Tablaren wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Wandtheke mit Tablaren für eine große Präsentationsfläche. Die Spiegelrückwand lässt die Auslage voller und heller wirken.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir mural à miroir avec plateaux : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Comptoir mural à plateaux offrant une grande surface d’exposition. Le fond miroir donne une présentation plus pleine et plus lumineuse.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة جدارية بمرآة وصوانٍ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة جدارية بصوانٍ توفر مساحة عرض كبيرة. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة جدارية بمرآة وصوانٍ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة جدارية بصوانٍ توفر مساحة عرض كبيرة. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Wandtoonbank met spiegel en schalen is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Wandtoonbank met schalen en een groot presentatieoppervlak. De spiegelachterwand laat de presentatie voller en lichter ogen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "სარკიანი ლანგრებიანი კედლის დახლი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. ლანგრებიანი კედლის დახლი დიდი საჩვენებელი ფართით. სარკიანი უკანა პანელი ექსპოზიციას უფრო სავსეს და ნათელს აჩენს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -60,6 +66,18 @@
       "يُركَّب على امتداد الجدار",
       "صوانٍ للعرض",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Spiegelachterwand",
+      "Langs de wand te plaatsen",
+      "Presentatieschalen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "სარკიანი უკანა პანელი",
+      "კედლის გასწვრივ განთავსება",
+      "საჩვენებელი ლანგრები",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -92,6 +110,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

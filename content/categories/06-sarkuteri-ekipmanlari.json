@@ -6,14 +6,18 @@
     "en": "Delicatessen Equipment",
     "de": "Feinkostausstattung",
     "fr": "Équipements d’épicerie fine",
-    "ar": "تجهيزات الأطعمة الفاخرة"
+    "ar": "تجهيزات الأطعمة الفاخرة",
+    "nl": "Delicatesse-inrichting",
+    "ka": "დელიკატესების აღჭურვილობა"
   },
   "descs": {
     "tr": "Gurme ve şarküteri ürünleri için raf ve tezgahlar.",
     "en": "Shelving and counters for gourmet and deli products.",
     "de": "Regale und Theken für Gourmet- und Feinkostprodukte.",
     "fr": "Étagères et comptoirs pour produits gourmets et traiteur.",
-    "ar": "رفوف وطاولات لمنتجات الأطعمة الفاخرة والأجبان واللحوم الباردة."
+    "ar": "رفوف وطاولات لمنتجات الأطعمة الفاخرة والأجبان واللحوم الباردة.",
+    "nl": "Schappen en toonbanken voor gourmet- en delicatesseproducten.",
+    "ka": "თაროები და დახლები გურმე და დელიკატესური პროდუქტებისთვის."
   },
   "image": "media/products/4-katli-orta-alan-gurme-rafi-1.webp",
   "icon": ""

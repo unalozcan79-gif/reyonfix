@@ -9,14 +9,18 @@
     "en": "Organic Produce Unit",
     "de": "Einheit für Bio-Obst & Gemüse",
     "fr": "Meuble pour produits bio",
-    "ar": "وحدة للمنتجات العضوية"
+    "ar": "وحدة للمنتجات العضوية",
+    "nl": "Meubel voor biologische groente",
+    "ka": "ორგანული პროდუქტების სადგამი"
   },
   "descs": {
     "tr": "Organik ürünler için doğal görünümlü duvar reyonu.",
     "en": "Natural-looking wall unit for organic produce.",
     "de": "Wandeinheit mit natürlicher Optik für Bio-Produkte.",
     "fr": "Meuble mural d’aspect naturel pour fruits et légumes bio.",
-    "ar": "وحدة جدارية بمظهر طبيعي للخضار والفواكه العضوية."
+    "ar": "وحدة جدارية بمظهر طبيعي للخضار والفواكه العضوية.",
+    "nl": "Wandmeubel met natuurlijke uitstraling voor biologische producten.",
+    "ka": "ბუნებრივი იერის კედლის სადგამი ორგანული პროდუქტებისთვის."
   },
   "images": [
     "media/products/organik-manav-reyonu-1.webp",
@@ -28,7 +32,9 @@
     "en": "Organic Produce Unit is designed to show fruit and vegetables fresh, plentiful and tidy. Natural-looking wall unit for organic produce.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Einheit für Bio-Obst & Gemüse wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Wandeinheit mit natürlicher Optik für Bio-Produkte.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Meuble pour produits bio : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Meuble mural d’aspect naturel pour fruits et légumes bio.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "وحدة للمنتجات العضوية: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. وحدة جدارية بمظهر طبيعي للخضار والفواكه العضوية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "وحدة للمنتجات العضوية: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. وحدة جدارية بمظهر طبيعي للخضار والفواكه العضوية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Meubel voor biologische groente is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Wandmeubel met natuurlijke uitstraling voor biologische producten.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ორგანული პროდუქტების სადგამი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. ბუნებრივი იერის კედლის სადგამი ორგანული პროდუქტებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -55,6 +61,16 @@
       "تصميم بسيط بدون مرآة",
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Strak ontwerp zonder spiegel",
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "მარტივი დიზაინი სარკის გარეშე",
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -87,6 +103,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

@@ -11,14 +11,18 @@
     "en": "Olive Bar Display Counter",
     "de": "Olivenbar-Theke",
     "fr": "Comptoir de bar à olives",
-    "ar": "طاولة بار الزيتون"
+    "ar": "طاولة بار الزيتون",
+    "nl": "Presentatietoonbank voor olijvenbar",
+    "ka": "ზეითუნის ბარის საჩვენებელი დახლი"
   },
   "descs": {
     "tr": "Çatılı yapısıyla zeytin ve mezeleri öne çıkaran tezgah.",
     "en": "Canopied counter that highlights olives and meze.",
     "de": "Überdachte Theke, die Oliven und Meze hervorhebt.",
     "fr": "Comptoir avec auvent qui met en valeur olives et mezzés.",
-    "ar": "طاولة بمظلة تُبرز الزيتون والمقبلات."
+    "ar": "طاولة بمظلة تُبرز الزيتون والمقبلات.",
+    "nl": "Toonbank met luifel die olijven en meze laat opvallen.",
+    "ka": "გადახურვიანი დახლი, რომელიც ზეითუნსა და მეზეს წინა პლანზე წევს."
   },
   "images": [
     "media/products/zeytin-bar-sunum-tezgahi-1.webp",
@@ -33,7 +37,9 @@
     "en": "Olive Bar Display Counter is designed for an eye-catching display that sets your sales floor apart. Canopied counter that highlights olives and meze. The canopy top gives the display a shopfront feel.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Olivenbar-Theke wurde für eine auffällige Präsentation entwickelt, die Ihre Verkaufsfläche hervorhebt. Überdachte Theke, die Oliven und Meze hervorhebt. Die Überdachung verleiht der Auslage Marktstand-Charakter.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir de bar à olives : une solution conçue pour une présentation remarquable qui distingue votre surface de vente. Comptoir avec auvent qui met en valeur olives et mezzés. L’auvent donne à la présentation un effet d’échoppe.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة بار الزيتون: صُمِّم لعرض لافت يميّز مساحة البيع لديك. طاولة بمظلة تُبرز الزيتون والمقبلات. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة بار الزيتون: صُمِّم لعرض لافت يميّز مساحة البيع لديك. طاولة بمظلة تُبرز الزيتون والمقبلات. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Presentatietoonbank voor olijvenbar is ontworpen voor een opvallende presentatie die uw verkoopvloer onderscheidt. Toonbank met luifel die olijven en meze laat opvallen. De luifel geeft de presentatie een winkelpui-uitstraling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ზეითუნის ბარის საჩვენებელი დახლი შექმნილია თვალშისაცემი ექსპოზიციისთვის, რომელიც თქვენს სავაჭრო დარბაზს გამოარჩევს. გადახურვიანი დახლი, რომელიც ზეითუნსა და მეზეს წინა პლანზე წევს. ზედა გადახურვა ექსპოზიციას ვიტრინის იერს აძლევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -55,6 +61,14 @@
     "ar": [
       "بمظلة علوية",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Met luifel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზედა გადახურვით",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -87,6 +101,18 @@
       "محلات الخضار والفواكه",
       "محلات الأطعمة الفاخرة",
       "المتاجر المفاهيمية"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Delicatessezaken",
+      "Conceptstores"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "კონცეპტ-მაღაზიები"
     ]
   },
   "videos": [

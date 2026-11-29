@@ -9,14 +9,18 @@
     "en": "Wall Watermelon Display Rack",
     "de": "Wandregal für Wassermelonen",
     "fr": "Étagère murale à pastèques",
-    "ar": "رف جداري لعرض البطيخ"
+    "ar": "رف جداري لعرض البطيخ",
+    "nl": "Wandrek voor watermeloenen",
+    "ka": "კედლის საზამთროს თარო"
   },
   "descs": {
     "tr": "Karpuz ve kavunu estetik ve güvenli şekilde sergileyen raf.",
     "en": "Rack displaying watermelons and melons safely and attractively.",
     "de": "Regal, das Wasser- und Honigmelonen sicher und attraktiv zeigt.",
     "fr": "Étagère qui présente pastèques et melons de façon sûre et attrayante.",
-    "ar": "رف يعرض البطيخ والشمام بأمان وجاذبية."
+    "ar": "رف يعرض البطيخ والشمام بأمان وجاذبية.",
+    "nl": "Rek dat watermeloenen en meloenen veilig en aantrekkelijk presenteert.",
+    "ka": "თარო, რომელიც საზამთროსა და ნესვს უსაფრთხოდ და მიმზიდველად აჩვენებს."
   },
   "images": [
     "media/products/duvar-rafli-karpuz-teshir-standi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Wall Watermelon Display Rack is designed to show fruit and vegetables fresh, plentiful and tidy. Rack displaying watermelons and melons safely and attractively.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wandregal für Wassermelonen wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Regal, das Wasser- und Honigmelonen sicher und attraktiv zeigt.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Étagère murale à pastèques : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Étagère qui présente pastèques et melons de façon sûre et attrayante.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "رف جداري لعرض البطيخ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. رف يعرض البطيخ والشمام بأمان وجاذبية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "رف جداري لعرض البطيخ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. رف يعرض البطيخ والشمام بأمان وجاذبية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Wandrek voor watermeloenen is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Rek dat watermeloenen en meloenen veilig en aantrekkelijk presenteert.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კედლის საზამთროს თარო შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. თარო, რომელიც საზამთროსა და ნესვს უსაფრთხოდ და მიმზიდველად აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   }
 }

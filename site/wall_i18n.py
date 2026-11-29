@@ -145,3 +145,51 @@ ICONS = [
  '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
 ]
 
+
+# ---- Hollandaca (nl) ve Gürcüce (ka) ----
+W['nl'] = dict(
+  heroes=[("Wandtoonbanken.", "Maak van elke wand in uw winkel verkoopruimte."),
+          ("Wandontwerp van A tot Z.", "Op uw maten ontworpen, in onze fabriek gebouwd, ter plaatse gemonteerd."),
+          ("Wanddisplays met spiegel.", "Een spiegelachterwand laat elk schap voller en lichter ogen.")],
+  more="Meer informatie", quote="Offerte aanvragen", more_s="Meer informatie ›", quote_s="Offerte aanvragen ›",
+  tiles_h="Een display voor elke wand.", tiles_p="Van groente en fruit tot olijven, van bakkerij tot delicatessen.",
+  cats_h="Ontdek per categorie.", why_h="Waarom Reyonfix?")
+W['ka'] = dict(
+  heroes=[("კედლის დახლები.", "აქციეთ თქვენი მაღაზიის ყოველი კედელი სავაჭრო სივრცედ."),
+          ("კედლის სრული დიზაინი.", "პროექტდება თქვენს ზომებზე, მზადდება ჩვენს ქარხანაში, მონტაჟდება ადგილზე."),
+          ("სარკიანი კედლის სადგამები.", "სარკიანი უკანა პანელი ყოველ თაროს უფრო სავსეს და ნათელს აჩენს.")],
+  more="დაწვრილებით", quote="ფასის მოთხოვნა", more_s="დაწვრილებით ›", quote_s="ფასის მოთხოვნა ›",
+  tiles_h="სადგამი ყოველი კედლისთვის.", tiles_p="ხილ-ბოსტნეულიდან ზეითუნამდე, საცხობიდან დელიკატესებამდე.",
+  cats_h="აღმოაჩინეთ კატეგორიების მიხედვით.", why_h="რატომ Reyonfix?")
+
+S['nl'] = dict(cat_a="Categorieën.", cat_b="De juiste inrichting voor elke afdeling.", intro="Displays op maat voor uw winkel.", l1="Spreek een specialist", l2="Download de catalogus",
+  wall_a="Wandtoonbanken.", wall_b="Maak van elke wand verkoopruimte.", eyebrow="WANDMODEL",
+  why_a="Het Reyonfix-verschil.", why_b="Van ontwerp tot montage, alles uit één hand.",
+  proc_a="Zo werken we.", proc_b="Uw nieuwe winkelinrichting in vier stappen.", all="Alle producten")
+S['ka'] = dict(cat_a="კატეგორიები.", cat_b="სწორი გადაწყვეტა ყველა განყოფილებისთვის.", intro="ზომაზე დამზადებული სადგამები თქვენი მაღაზიისთვის.", l1="ესაუბრეთ სპეციალისტს", l2="კატალოგის ჩამოტვირთვა",
+  wall_a="კედლის დახლები.", wall_b="აქციეთ ყოველი კედელი სავაჭრო სივრცედ.", eyebrow="კედლის მოდელი",
+  why_a="Reyonfix-ის უპირატესობა.", why_b="დიზაინიდან მონტაჟამდე — ერთი ხელით.",
+  proc_a="როგორ ვმუშაობთ.", proc_b="თქვენი ახალი აღჭურვილობა ოთხ ნაბიჯში.", all="ყველა პროდუქტი")
+
+X['nl'] = dict(pages="pagina's", open_pdf="Pdf openen", other_langs="Andere talen", inside="Een blik in de catalogus.", feat_h="Belangrijkste kenmerken", uses_h="Toepassingen", about_h="Over dit product", all_models="Alle modellen.", made="Op maat gemaakt", made_p="Gebouwd in onze eigen fabriek op de maten, kleuren en het concept van uw winkel.", new_a="Het nieuwste.", new_b="Een frisse uitstraling voor uw winkel.", new_eb="NIEUW", code="Model",
+  sh={'manav': ("Voor uw groentezaak.", "Van eilandmeubels tot mandenschappen."), 'firin': ("Voor uw bakkerij en café.", "Voor brood, simit en taart."),
+      'zeytin': ("Olijvenbar en delicatessen.", "Smaak op zijn best gepresenteerd."), 'market': ("Supermarkt en promoties.", "Van noten tot de kassa.")},
+  only_a="Alleen bij Reyonfix.", only_b="Van onze fabriek naar uw winkel.",
+  only=[("ADVIES VAN EEN SPECIALIST", "Spreek een specialist. Samen kiezen we de juiste inrichting.", "Stuur ons een WhatsApp"),
+        ("SINDS 1994", "Meer dan dertig jaar productie-ervaring.", ""),
+        ("EIGEN FABRIEK", "Gemaakt in onze fabriek van 2.000 m² in Sancaktepe, Istanbul.", ""),
+        ("OP MAAT", "Elk stuk gebouwd op de maten, kleuren en het concept van uw winkel.", ""),
+        ("MONTAGE", "Ontwerp, productie en montage door ons eigen team.", ""),
+        ("INTERNATIONAAL", "We maken ook offertes voor projecten buiten Turkije.", "Offerte aanvragen")],
+  ql="Snelle links")
+X['ka'] = dict(pages="გვერდი", open_pdf="PDF-ის გახსნა", other_langs="სხვა ენები", inside="მზერა კატალოგში.", feat_h="ძირითადი მახასიათებლები", uses_h="გამოყენების სფეროები", about_h="პროდუქტის შესახებ", all_models="ყველა მოდელი.", made="ზომაზე დამზადებული", made_p="მზადდება ჩვენს საკუთარ ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით.", new_a="სიახლეები.", new_b="ახალი იერი თქვენი მაღაზიისთვის.", new_eb="ახალი", code="მოდელი",
+  sh={'manav': ("თქვენი ხილ-ბოსტნეულის მაღაზიისთვის.", "კუნძულოვანი სადგამებიდან კალათებიან თაროებამდე."), 'firin': ("თქვენი საცხობისა და კაფესთვის.", "პურის, სიმიტისა და ნამცხვრებისთვის."),
+      'zeytin': ("ზეითუნის ბარი და დელიკატესები.", "გემო საუკეთესო სახით."), 'market': ("სუპერმარკეტი და აქციები.", "თხილეულიდან სალარომდე.")},
+  only_a="მხოლოდ Reyonfix-ში.", only_b="ჩვენი ქარხნიდან თქვენს მაღაზიამდე.",
+  only=[("სპეციალისტის დახმარება", "ესაუბრეთ სპეციალისტს — ერთად შევარჩიოთ სწორი სადგამი.", "მოგვწერეთ WhatsApp-ზე"),
+        ("1994 წლიდან", "ოცდაათ წელზე მეტი საწარმოო გამოცდილება.", ""),
+        ("საკუთარი ქარხანა", "წარმოება ჩვენს 2 000 მ² ქარხანაში, სანჯაქთეფე, სტამბოლი.", ""),
+        ("ზომაზე", "ყოველი ნაკეთობა თქვენი მაღაზიის ზომის, ფერებისა და კონცეფციის მიხედვით.", ""),
+        ("მონტაჟი", "დიზაინი, წარმოება და მონტაჟი ჩვენი გუნდის მიერ.", ""),
+        ("საერთაშორისო", "ფასის შეთავაზებას თურქეთის გარეთ არსებული პროექტებისთვისაც ვამზადებთ.", "ფასის მოთხოვნა")],
+  ql="სწრაფი ბმულები")

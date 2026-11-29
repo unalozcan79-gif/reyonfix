@@ -11,14 +11,18 @@
     "en": "Bakery Shop Fit-Out",
     "de": "Bäckerei-Komplettausstattung",
     "fr": "Aménagement complet de boulangerie",
-    "ar": "تجهيز متكامل للمخابز"
+    "ar": "تجهيز متكامل للمخابز",
+    "nl": "Inrichting van bakkerswinkels",
+    "ka": "საცხობის მაღაზიის მოწყობა"
   },
   "descs": {
     "tr": "Unlu mamul dükkanları için anahtar teslim mağaza çözümü.",
     "en": "Turnkey store solution for bakery shops.",
     "de": "Schlüsselfertige Einrichtung für Bäckereien.",
     "fr": "Solution clé en main pour les boulangeries.",
-    "ar": "حل متكامل جاهز لمحلات المخابز."
+    "ar": "حل متكامل جاهز لمحلات المخابز.",
+    "nl": "Kant-en-klare winkeloplossing voor bakkerswinkels.",
+    "ka": "„გასაღებით ჩაბარების“ გადაწყვეტა საცხობ-მაღაზიებისთვის."
   },
   "images": [
     "media/products/firin-ve-unlu-mamul-dukkani-1.webp",
@@ -31,7 +35,9 @@
     "en": "Bakery Shop Fit-Out is designed to keep bread and baked goods fresh, clean and in view. Turnkey store solution for bakery shops.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Bäckerei-Komplettausstattung wurde entwickelt, um Brot und Backwaren frisch, sauber und sichtbar zu halten. Schlüsselfertige Einrichtung für Bäckereien.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Aménagement complet de boulangerie : une solution conçue pour garder le pain et les viennoiseries frais, propres et bien visibles. Solution clé en main pour les boulangeries.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "تجهيز متكامل للمخابز: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. حل متكامل جاهز لمحلات المخابز.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "تجهيز متكامل للمخابز: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. حل متكامل جاهز لمحلات المخابز.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Inrichting van bakkerswinkels is ontworpen om brood en gebak vers, schoon en zichtbaar te houden. Kant-en-klare winkeloplossing voor bakkerswinkels.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "საცხობის მაღაზიის მოწყობა შექმნილია იმისთვის, რომ პური და ცომეული ახალი, სუფთა და თვალსაჩინო იყოს. „გასაღებით ჩაბარების“ გადაწყვეტა საცხობ-მაღაზიებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -48,6 +54,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -80,6 +92,18 @@
       "أقسام الخبز في السوبرماركت",
       "محلات الحلويات",
       "محلات المعجنات"
+    ],
+    "nl": [
+      "Bakkerijen",
+      "Broodafdelingen in supermarkten",
+      "Patisserieën",
+      "Bakkerswinkels"
+    ],
+    "ka": [
+      "საცხობები",
+      "სუპერმარკეტების პურის განყოფილებები",
+      "საკონდიტროები",
+      "საცხობ-მაღაზიები"
     ]
   },
   "videos": [

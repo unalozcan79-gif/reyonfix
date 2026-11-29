@@ -11,14 +11,18 @@
     "en": "Salad Bar & Bain-Marie Stand",
     "de": "Salatbar und Bain-Marie",
     "fr": "Bar à salades et bain-marie",
-    "ar": "بار سلطات وبان ماري"
+    "ar": "بار سلطات وبان ماري",
+    "nl": "Saladebar & bain-marie",
+    "ka": "სალათ-ბარი და ბენ-მარი"
   },
   "descs": {
     "tr": "Otel ve marketler için zeytin-salata sunum standı.",
     "en": "Olive and salad presentation stand for hotels and stores.",
     "de": "Präsentationsstand für Oliven und Salate in Hotels und Märkten.",
     "fr": "Présentoir à olives et salades pour hôtels et magasins.",
-    "ar": "ستاند لعرض الزيتون والسلطات في الفنادق والمتاجر."
+    "ar": "ستاند لعرض الزيتون والسلطات في الفنادق والمتاجر.",
+    "nl": "Presentatiemeubel voor olijven en salades voor hotels en winkels.",
+    "ka": "ზეითუნისა და სალათების საჩვენებელი სადგამი სასტუმროებისა და მაღაზიებისთვის."
   },
   "images": [
     "media/products/salata-bar-ve-benmari-standi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Salad Bar & Bain-Marie Stand is designed to present olives, meze and salads hygienically and appetisingly. Olive and salad presentation stand for hotels and stores.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Salatbar und Bain-Marie wurde entwickelt, um Oliven, Meze und Salate hygienisch und appetitlich zu präsentieren. Präsentationsstand für Oliven und Salate in Hotels und Märkten.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Bar à salades et bain-marie : une solution conçue pour présenter olives, mezzés et salades de façon hygiénique et appétissante. Présentoir à olives et salades pour hôtels et magasins.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "بار سلطات وبان ماري: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. ستاند لعرض الزيتون والسلطات في الفنادق والمتاجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "بار سلطات وبان ماري: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. ستاند لعرض الزيتون والسلطات في الفنادق والمتاجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Saladebar & bain-marie is ontworpen om olijven, meze en salades hygiënisch en smakelijk te presenteren. Presentatiemeubel voor olijven en salades voor hotels en winkels.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "სალათ-ბარი და ბენ-მარი შექმნილია ზეითუნის, მეზესა და სალათების ჰიგიენურად და მადისაღმძვრელად საჩვენებლად. ზეითუნისა და სალათების საჩვენებელი სადგამი სასტუმროებისა და მაღაზიებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -48,6 +54,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -80,6 +92,18 @@
       "محلات الأطعمة الفاخرة",
       "السوبرماركت",
       "الفنادق والبوفيهات"
+    ],
+    "nl": [
+      "Olijvenwinkels",
+      "Delicatessezaken",
+      "Supermarkten",
+      "Hotels en buffetten"
+    ],
+    "ka": [
+      "ზეითუნის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "სუპერმარკეტები",
+      "სასტუმროები და ბუფეტები"
     ]
   },
   "videos": [

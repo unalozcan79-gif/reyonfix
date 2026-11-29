@@ -11,14 +11,18 @@
     "en": "Sink Counter",
     "de": "Spülbeckentheke",
     "fr": "Comptoir évier",
-    "ar": "طاولة مغسلة"
+    "ar": "طاولة مغسلة",
+    "nl": "Spoeltoonbank",
+    "ka": "ნიჟარიანი დახლი"
   },
   "descs": {
     "tr": "Tekerlekli, taşınabilir ve pratik evye tezgahı.",
     "en": "Mobile, practical sink counter.",
     "de": "Mobile, praktische Theke mit Spülbecken.",
     "fr": "Comptoir évier mobile et pratique.",
-    "ar": "طاولة مغسلة متنقلة وعملية."
+    "ar": "طاولة مغسلة متنقلة وعملية.",
+    "nl": "Verrijdbare, praktische spoeltoonbank.",
+    "ka": "მოძრავი, პრაქტიკული ნიჟარიანი დახლი."
   },
   "images": [
     "media/products/evye-tezgahi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Sink Counter is designed for an eye-catching display that sets your sales floor apart. Mobile, practical sink counter. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Spülbeckentheke wurde für eine auffällige Präsentation entwickelt, die Ihre Verkaufsfläche hervorhebt. Mobile, praktische Theke mit Spülbecken. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir évier : une solution conçue pour une présentation remarquable qui distingue votre surface de vente. Comptoir évier mobile et pratique. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة مغسلة: صُمِّم لعرض لافت يميّز مساحة البيع لديك. طاولة مغسلة متنقلة وعملية. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة مغسلة: صُمِّم لعرض لافت يميّز مساحة البيع لديك. طاولة مغسلة متنقلة وعملية. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Spoeltoonbank is ontworpen voor een opvallende presentatie die uw verkoopvloer onderscheidt. Verrijdbare, praktische spoeltoonbank. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ნიჟარიანი დახლი შექმნილია თვალშისაცემი ექსპოზიციისთვის, რომელიც თქვენს სავაჭრო დარბაზს გამოარჩევს. მოძრავი, პრაქტიკული ნიჟარიანი დახლი. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -52,6 +58,14 @@
     "ar": [
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -84,6 +98,18 @@
       "محلات الخضار والفواكه",
       "محلات الأطعمة الفاخرة",
       "المتاجر المفاهيمية"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Delicatessezaken",
+      "Conceptstores"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "კონცეპტ-მაღაზიები"
     ]
   }
 }

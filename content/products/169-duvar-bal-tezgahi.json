@@ -9,14 +9,18 @@
     "en": "Wall Honey Counter",
     "de": "Wand-Honigtheke",
     "fr": "Comptoir mural à miel",
-    "ar": "طاولة عسل جدارية"
+    "ar": "طاولة عسل جدارية",
+    "nl": "Honingwandtoonbank",
+    "ka": "კედლის თაფლის დახლი"
   },
   "descs": {
     "tr": "Bal ürünlerini en iyi şekilde sunan şarküteri tezgahı.",
     "en": "Deli counter presenting honey products at their best.",
     "de": "Feinkosttheke, die Honigprodukte bestens präsentiert.",
     "fr": "Comptoir d’épicerie fine qui met le miel en valeur.",
-    "ar": "طاولة أطعمة فاخرة تعرض منتجات العسل بأفضل شكل."
+    "ar": "طاولة أطعمة فاخرة تعرض منتجات العسل بأفضل شكل.",
+    "nl": "Delicatessetoonbank die honingproducten optimaal presenteert.",
+    "ka": "დელიკატესების დახლი, რომელიც თაფლის პროდუქტებს საუკეთესოდ აჩვენებს."
   },
   "images": [
     "media/products/duvar-bal-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Wall Honey Counter is designed to improve store layout and sales-floor efficiency. Deli counter presenting honey products at their best.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wand-Honigtheke wurde entwickelt, um Ordnung und Effizienz auf der Verkaufsfläche zu verbessern. Feinkosttheke, die Honigprodukte bestens präsentiert.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir mural à miel : une solution conçue pour améliorer l’organisation et l’efficacité de la surface de vente. Comptoir d’épicerie fine qui met le miel en valeur.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة عسل جدارية: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. طاولة أطعمة فاخرة تعرض منتجات العسل بأفضل شكل.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة عسل جدارية: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. طاولة أطعمة فاخرة تعرض منتجات العسل بأفضل شكل.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Honingwandtoonbank is ontworpen om de winkelindeling en de efficiëntie van de verkoopvloer te verbeteren. Delicatessetoonbank die honingproducten optimaal presenteert.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კედლის თაფლის დახლი შექმნილია მაღაზიის განლაგებისა და სავაჭრო დარბაზის ეფექტურობის გასაუმჯობესებლად. დელიკატესების დახლი, რომელიც თაფლის პროდუქტებს საუკეთესოდ აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "متاجر الأحياء",
       "محلات الأطعمة الفاخرة",
       "متاجر التجزئة"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Gemakswinkels",
+      "Delicatessezaken",
+      "Winkels"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ახლომდებარე მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "საცალო მაღაზიები"
     ]
   }
 }

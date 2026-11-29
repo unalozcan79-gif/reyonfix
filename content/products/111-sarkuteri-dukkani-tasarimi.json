@@ -9,14 +9,18 @@
     "en": "Delicatessen Store Design",
     "de": "Feinkostladen-Design",
     "fr": "Conception d’épicerie fine",
-    "ar": "تصميم محل الأطعمة الفاخرة"
+    "ar": "تصميم محل الأطعمة الفاخرة",
+    "nl": "Ontwerp van delicatessewinkels",
+    "ka": "დელიკატესების მაღაზიის დიზაინი"
   },
   "descs": {
     "tr": "Gurme ürünler için butik şarküteri konsepti.",
     "en": "Boutique delicatessen concept for gourmet products.",
     "de": "Boutique-Feinkostkonzept für Gourmetprodukte.",
     "fr": "Concept boutique pour produits gourmets.",
-    "ar": "مفهوم بوتيك للمنتجات الفاخرة."
+    "ar": "مفهوم بوتيك للمنتجات الفاخرة.",
+    "nl": "Boetiekconcept voor delicatessen en gourmetproducten.",
+    "ka": "ბუტიკ-კონცეფცია გურმე პროდუქტებისთვის."
   },
   "images": [
     "media/products/sarkuteri-dukkani-tasarimi-1.webp"
@@ -27,7 +31,9 @@
     "en": "Delicatessen Store Design is designed to give the store its identity and make each section stand out. Boutique delicatessen concept for gourmet products.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Feinkostladen-Design wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Boutique-Feinkostkonzept für Gourmetprodukte.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Conception d’épicerie fine : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Concept boutique pour produits gourmets.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "تصميم محل الأطعمة الفاخرة: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. مفهوم بوتيك للمنتجات الفاخرة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "تصميم محل الأطعمة الفاخرة: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. مفهوم بوتيك للمنتجات الفاخرة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Ontwerp van delicatessewinkels is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Boetiekconcept voor delicatessen en gourmetproducten.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "დელიკატესების მაღაზიის დიზაინი შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. ბუტიკ-კონცეფცია გურმე პროდუქტებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -44,6 +50,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -76,6 +88,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   }
 }

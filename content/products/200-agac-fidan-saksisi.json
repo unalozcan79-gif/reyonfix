@@ -9,14 +9,18 @@
     "en": "Tree Planter",
     "de": "Baum-Pflanzkübel",
     "fr": "Jardinière pour arbres",
-    "ar": "حوض أشجار"
+    "ar": "حوض أشجار",
+    "nl": "Boombak",
+    "ka": "ხის ქოთანი"
   },
   "descs": {
     "tr": "Kent mekanları için büyük, dayanıklı metal saksı.",
     "en": "Large, durable metal planter for urban spaces.",
     "de": "Großer, robuster Metall-Pflanzkübel für städtische Räume.",
     "fr": "Grande jardinière métallique robuste pour espaces urbains.",
-    "ar": "حوض معدني كبير ومتين للمساحات الحضرية."
+    "ar": "حوض معدني كبير ومتين للمساحات الحضرية.",
+    "nl": "Grote, duurzame metalen plantenbak voor stedelijke ruimtes.",
+    "ka": "დიდი, გამძლე ლითონის ქოთანი ქალაქის სივრცეებისთვის."
   },
   "images": [
     "media/products/agac-fidan-saksisi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Tree Planter is designed to present flowers and plants vividly and neatly. Large, durable metal planter for urban spaces.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Baum-Pflanzkübel wurde entwickelt, um Blumen und Pflanzen lebendig und ordentlich zu präsentieren. Großer, robuster Metall-Pflanzkübel für städtische Räume.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Jardinière pour arbres : une solution conçue pour présenter fleurs et plantes de façon vivante et ordonnée. Grande jardinière métallique robuste pour espaces urbains.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "حوض أشجار: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. حوض معدني كبير ومتين للمساحات الحضرية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "حوض أشجار: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. حوض معدني كبير ومتين للمساحات الحضرية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Boombak is ontworpen om bloemen en planten levendig en netjes te presenteren. Grote, duurzame metalen plantenbak voor stedelijke ruimtes.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ხის ქოთანი შექმნილია ყვავილებისა და მცენარეების ცოცხლად და მოწესრიგებულად საჩვენებლად. დიდი, გამძლე ლითონის ქოთანი ქალაქის სივრცეებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "هيكل معدني",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Metalen frame",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ლითონის კორპუსი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "المطاعم والمقاهي",
       "مراكز التسوق",
       "مداخل الفنادق"
+    ],
+    "nl": [
+      "Bloemisten",
+      "Restaurants en cafés",
+      "Winkelcentra",
+      "Hotelingangen"
+    ],
+    "ka": [
+      "ყვავილების მაღაზიები",
+      "რესტორნები და კაფეები",
+      "სავაჭრო ცენტრები",
+      "სასტუმროს შესასვლელები"
     ]
   }
 }

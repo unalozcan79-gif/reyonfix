@@ -11,14 +11,18 @@
     "en": "Wall-Type Bread & Cake Section",
     "de": "Wandabteilung für Brot und Kuchen",
     "fr": "Rayon mural pain et gâteaux",
-    "ar": "قسم جداري للخبز والكيك"
+    "ar": "قسم جداري للخبز والكيك",
+    "nl": "Wandafdeling voor brood & taart",
+    "ka": "კედლის ტიპის პურისა და ტორტის განყოფილება"
   },
   "descs": {
     "tr": "Ekmek ile yaş ve kuru pastayı tek reyonda sunan duvar tezgahı.",
     "en": "Wall counter presenting bread, fresh and dry cakes in one section.",
     "de": "Wandtheke für Brot sowie frische und trockene Kuchen in einer Abteilung.",
     "fr": "Comptoir mural réunissant pains, gâteaux frais et secs dans un même rayon.",
-    "ar": "طاولة جدارية تجمع الخبز والكيك الطازج والجاف في قسم واحد."
+    "ar": "طاولة جدارية تجمع الخبز والكيك الطازج والجاف في قسم واحد.",
+    "nl": "Wandtoonbank die brood, verse en droge taarten in één afdeling presenteert.",
+    "ka": "კედლის დახლი, რომელიც პურს, ახალ და მშრალ ნამცხვრებს ერთ განყოფილებაში აჩვენებს."
   },
   "images": [
     "media/products/duvar-tipi-ekmek-ve-pasta-reyonu-1.webp",
@@ -31,7 +35,9 @@
     "en": "Wall-Type Bread & Cake Section is designed for a stylish yet practical setting in cafés and patisseries. Wall counter presenting bread, fresh and dry cakes in one section.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wandabteilung für Brot und Kuchen wurde für eine stilvolle und praktische Einrichtung in Cafés und Konditoreien entwickelt. Wandtheke für Brot sowie frische und trockene Kuchen in einer Abteilung.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Rayon mural pain et gâteaux : une solution conçue pour un aménagement élégant et pratique en café et pâtisserie. Comptoir mural réunissant pains, gâteaux frais et secs dans un même rayon.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "قسم جداري للخبز والكيك: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. طاولة جدارية تجمع الخبز والكيك الطازج والجاف في قسم واحد.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "قسم جداري للخبز والكيك: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. طاولة جدارية تجمع الخبز والكيك الطازج والجاف في قسم واحد.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Wandafdeling voor brood & taart is ontworpen voor een stijlvolle én praktische inrichting in cafés en patisserieën. Wandtoonbank die brood, verse en droge taarten in één afdeling presenteert.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კედლის ტიპის პურისა და ტორტის განყოფილება შექმნილია კაფეებსა და საკონდიტროებში ელეგანტური და ამავე დროს პრაქტიკული მოწყობისთვის. კედლის დახლი, რომელიც პურს, ახალ და მშრალ ნამცხვრებს ერთ განყოფილებაში აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "محلات الحلويات",
       "المخابز",
       "المطاعم"
+    ],
+    "nl": [
+      "Cafés",
+      "Patisserieën",
+      "Bakkerijen",
+      "Restaurants"
+    ],
+    "ka": [
+      "კაფეები",
+      "საკონდიტროები",
+      "საცხობები",
+      "რესტორნები"
     ]
   }
 }

@@ -9,14 +9,18 @@
     "en": "Lockable Metal Bag Holder",
     "de": "Abschließbarer Tütenhalter aus Metall",
     "fr": "Porte-sacs métal verrouillable",
-    "ar": "حامل أكياس معدني بقفل"
+    "ar": "حامل أكياس معدني بقفل",
+    "nl": "Afsluitbare metalen zakkenhouder",
+    "ka": "ჩასაკეტი ლითონის პარკების დამჭერი"
   },
   "descs": {
     "tr": "Market ve dış alanlar için kilitli, dayanıklı poşetlik.",
     "en": "Durable, lockable bag holder for stores and outdoor areas.",
     "de": "Robuster, abschließbarer Tütenhalter für innen und außen.",
     "fr": "Porte-sacs robuste et verrouillable, intérieur et extérieur.",
-    "ar": "حامل أكياس متين بقفل للداخل والخارج."
+    "ar": "حامل أكياس متين بقفل للداخل والخارج.",
+    "nl": "Duurzame, afsluitbare zakkenhouder voor winkels en buitenruimtes.",
+    "ka": "გამძლე, ჩასაკეტი პარკების დამჭერი მაღაზიებისა და ღია სივრცეებისთვის."
   },
   "images": [
     "media/products/kilitli-metal-posetlik-1.webp"
@@ -27,7 +31,9 @@
     "en": "Lockable Metal Bag Holder is designed to show fruit and vegetables fresh, plentiful and tidy. Durable, lockable bag holder for stores and outdoor areas. It is suitable for shopfronts and outdoor areas.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Abschließbarer Tütenhalter aus Metall wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Robuster, abschließbarer Tütenhalter für innen und außen. Geeignet für Ladenfront und Außenbereich.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Porte-sacs métal verrouillable : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Porte-sacs robuste et verrouillable, intérieur et extérieur. Il convient aux devantures et aux espaces extérieurs.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "حامل أكياس معدني بقفل: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حامل أكياس متين بقفل للداخل والخارج. مناسب لواجهات المحلات والمساحات الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "حامل أكياس معدني بقفل: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حامل أكياس متين بقفل للداخل والخارج. مناسب لواجهات المحلات والمساحات الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Afsluitbare metalen zakkenhouder is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Duurzame, afsluitbare zakkenhouder voor winkels en buitenruimtes. Het is geschikt voor winkelpuien en buitenruimtes.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ჩასაკეტი ლითონის პარკების დამჭერი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. გამძლე, ჩასაკეტი პარკების დამჭერი მაღაზიებისა და ღია სივრცეებისთვის. ვარგისია მაღაზიის წინა ნაწილისა და ღია სივრცეებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -59,6 +65,18 @@
       "مناسب للخارج وواجهات المحلات",
       "قابل للقفل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Metalen frame",
+      "Geschikt voor buiten en de winkelpui",
+      "Afsluitbaar",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ლითონის კორპუსი",
+      "ვარგისია ღია სივრცისა და მაღაზიის წინა ნაწილისთვის",
+      "ჩასაკეტი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -91,6 +109,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   }
 }

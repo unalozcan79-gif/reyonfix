@@ -9,14 +9,18 @@
     "en": "Olive Shop Counters",
     "de": "Theken für Olivengeschäfte",
     "fr": "Comptoirs pour magasins d’olives",
-    "ar": "طاولات محلات الزيتون"
+    "ar": "طاولات محلات الزيتون",
+    "nl": "Toonbanken voor olijvenwinkels",
+    "ka": "ზეითუნის მაღაზიის დახლები"
   },
   "descs": {
     "tr": "Yoğun zeytin satışı yapan dükkanlar için çok hazneli tezgahlar.",
     "en": "Multi-bin counters for high-volume olive shops.",
     "de": "Theken mit vielen Behältern für Olivengeschäfte mit hohem Umsatz.",
     "fr": "Comptoirs multi-bacs pour magasins d’olives à fort volume.",
-    "ar": "طاولات متعددة الأحواض لمحلات الزيتون كثيرة المبيعات."
+    "ar": "طاولات متعددة الأحواض لمحلات الزيتون كثيرة المبيعات.",
+    "nl": "Toonbanken met veel bakken voor olijvenwinkels met grote volumes.",
+    "ka": "მრავალგანყოფილებიანი დახლები დიდი ბრუნვის ზეითუნის მაღაზიებისთვის."
   },
   "images": [
     "media/products/zeytin-dukkani-tezgahlari-1.webp",
@@ -28,7 +32,9 @@
     "en": "Olive Shop Counters is designed to present olives, meze and salads hygienically and appetisingly. Multi-bin counters for high-volume olive shops.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Theken für Olivengeschäfte wurde entwickelt, um Oliven, Meze und Salate hygienisch und appetitlich zu präsentieren. Theken mit vielen Behältern für Olivengeschäfte mit hohem Umsatz.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoirs pour magasins d’olives : une solution conçue pour présenter olives, mezzés et salades de façon hygiénique et appétissante. Comptoirs multi-bacs pour magasins d’olives à fort volume.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولات محلات الزيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. طاولات متعددة الأحواض لمحلات الزيتون كثيرة المبيعات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولات محلات الزيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. طاولات متعددة الأحواض لمحلات الزيتون كثيرة المبيعات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Toonbanken voor olijvenwinkels is ontworpen om olijven, meze en salades hygiënisch en smakelijk te presenteren. Toonbanken met veel bakken voor olijvenwinkels met grote volumes.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ზეითუნის მაღაზიის დახლები შექმნილია ზეითუნის, მეზესა და სალათების ჰიგიენურად და მადისაღმძვრელად საჩვენებლად. მრავალგანყოფილებიანი დახლები დიდი ბრუნვის ზეითუნის მაღაზიებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "أحواض عميقة",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Diepe bakken",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ღრმა განყოფილებები",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "محلات الأطعمة الفاخرة",
       "السوبرماركت",
       "الفنادق والبوفيهات"
+    ],
+    "nl": [
+      "Olijvenwinkels",
+      "Delicatessezaken",
+      "Supermarkten",
+      "Hotels en buffetten"
+    ],
+    "ka": [
+      "ზეითუნის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "სუპერმარკეტები",
+      "სასტუმროები და ბუფეტები"
     ]
   }
 }

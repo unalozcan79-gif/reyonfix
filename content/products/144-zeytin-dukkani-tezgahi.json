@@ -11,14 +11,18 @@
     "en": "Olive Shop Counter",
     "de": "Olivenladen-Theke",
     "fr": "Comptoir pour magasin d’olives",
-    "ar": "طاولة محل زيتون"
+    "ar": "طاولة محل زيتون",
+    "nl": "Toonbank voor olijvenwinkels",
+    "ka": "ზეითუნის მაღაზიის დახლი"
   },
   "descs": {
     "tr": "Kokuların karışmaması için kapaklı haznelere sahip tezgah.",
     "en": "Counter with lidded bins to keep aromas separate.",
     "de": "Theke mit Deckelbehältern, damit sich die Aromen nicht vermischen.",
     "fr": "Comptoir à bacs couverts pour préserver les arômes.",
-    "ar": "طاولة بأحواض مغطاة تحافظ على الروائح منفصلة."
+    "ar": "طاولة بأحواض مغطاة تحافظ على الروائح منفصلة.",
+    "nl": "Toonbank met bakken met deksels om aroma's gescheiden te houden.",
+    "ka": "დახლი სახურავიანი განყოფილებებით, რომლებიც სურნელებს ერთმანეთისგან გამოყოფს."
   },
   "images": [
     "media/products/zeytin-dukkani-tezgahi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Olive Shop Counter is designed to present olives, meze and salads hygienically and appetisingly. Counter with lidded bins to keep aromas separate. Its lids protect products from dust and the elements.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Olivenladen-Theke wurde entwickelt, um Oliven, Meze und Salate hygienisch und appetitlich zu präsentieren. Theke mit Deckelbehältern, damit sich die Aromen nicht vermischen. Die Deckel schützen die Ware vor Staub und Witterung.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir pour magasin d’olives : une solution conçue pour présenter olives, mezzés et salades de façon hygiénique et appétissante. Comptoir à bacs couverts pour préserver les arômes. Ses couvercles protègent les produits de la poussière et des intempéries.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة محل زيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. طاولة بأحواض مغطاة تحافظ على الروائح منفصلة. تحمي الأغطية المنتجات من الغبار والعوامل الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة محل زيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. طاولة بأحواض مغطاة تحافظ على الروائح منفصلة. تحمي الأغطية المنتجات من الغبار والعوامل الخارجية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Toonbank voor olijvenwinkels is ontworpen om olijven, meze en salades hygiënisch en smakelijk te presenteren. Toonbank met bakken met deksels om aroma's gescheiden te houden. De deksels beschermen de producten tegen stof en weer.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ზეითუნის მაღაზიის დახლი შექმნილია ზეითუნის, მეზესა და სალათების ჰიგიენურად და მადისაღმძვრელად საჩვენებლად. დახლი სახურავიანი განყოფილებებით, რომლებიც სურნელებს ერთმანეთისგან გამოყოფს. სახურავები პროდუქტს მტვრისა და ამინდისგან იცავს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -58,6 +64,16 @@
       "بأغطية وتصميم محمي",
       "أحواض عميقة",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Met deksels, beschermd ontwerp",
+      "Diepe bakken",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "სახურავებიანი, დაცული კონსტრუქცია",
+      "ღრმა განყოფილებები",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -90,6 +106,18 @@
       "محلات الأطعمة الفاخرة",
       "السوبرماركت",
       "الفنادق والبوفيهات"
+    ],
+    "nl": [
+      "Olijvenwinkels",
+      "Delicatessezaken",
+      "Supermarkten",
+      "Hotels en buffetten"
+    ],
+    "ka": [
+      "ზეითუნის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "სუპერმარკეტები",
+      "სასტუმროები და ბუფეტები"
     ]
   },
   "videos": [

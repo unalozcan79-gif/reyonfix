@@ -2,7 +2,7 @@
 import json, re, os, glob, unicodedata, zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['tr', 'en', 'de', 'fr', 'ar']
+LANGS = ['tr', 'en', 'de', 'fr', 'nl', 'ar', 'ka']
 
 TRMAP = str.maketrans({'ı': 'i', 'İ': 'i', 'ş': 's', 'Ş': 's', 'ğ': 'g', 'Ğ': 'g', 'ü': 'u', 'Ü': 'u',
                        'ö': 'o', 'Ö': 'o', 'ç': 'c', 'Ç': 'c', 'ß': 'ss', 'æ': 'ae', 'œ': 'oe', '&': ' '})
@@ -42,8 +42,8 @@ def build_categories():
         names, descs = _clean(d.get('names')), _clean(d.get('descs'))
         if 'tr' not in names or 'en' not in names:
             continue
-        slugs = {L: slugify(names[L], L) for L in names if L != 'ar'}
-        slugs['ar'] = slugs['en']
+        slugs = {L: slugify(names[L], L) for L in names if L not in ('ar', 'ka')}
+        slugs['ar'] = slugs['ka'] = slugs['en']
         for L in names:
             descs.setdefault(L, '')
         cats.append(dict(key=d['key'], names=names, descs=descs, slugs=slugs, image=_abs(d.get('image')), icon=_abs(d.get('icon')) if d.get('icon') else '', cover=None))
@@ -63,7 +63,7 @@ def build_products():
         used.add(pid)
         for L in list(names):
             descs.setdefault(L, '')
-        slugs = {L: (slugify(names[L], L) if L != 'ar' else slugify(names['en'])) for L in names}
+        slugs = {L: (slugify(names[L], L) if L not in ('ar', 'ka') else slugify(names['en'])) for L in names}
         srcs = [_abs(x) for x in (d.get('images') or []) if x]
         srcs = [s for s in srcs if os.path.exists(s)][:6]
         prods.append(dict(id=pid, key=d.get('category', ''), code=(d.get('code') or '').strip(), names=names, descs=descs,

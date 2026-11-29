@@ -9,14 +9,18 @@
     "en": "Produce Section Ceiling Feature",
     "de": "Deckengestaltung für die Obstabteilung",
     "fr": "Plafond décoratif du rayon fruits et légumes",
-    "ar": "تصميم سقف قسم الخضار"
+    "ar": "تصميم سقف قسم الخضار",
+    "nl": "Plafondaccent voor de groenteafdeling",
+    "ka": "ბოსტნეულის განყოფილების ჭერის აქცენტი"
   },
   "descs": {
     "tr": "Manav bölümünün tavanını şık bir alana dönüştürür.",
     "en": "Turns the produce section ceiling into a feature.",
     "de": "Macht die Decke der Obstabteilung zum Gestaltungselement.",
     "fr": "Fait du plafond du rayon un véritable élément de décor.",
-    "ar": "يحوّل سقف قسم الخضار إلى عنصر تصميم."
+    "ar": "يحوّل سقف قسم الخضار إلى عنصر تصميم.",
+    "nl": "Maakt van het plafond van de groenteafdeling een blikvanger.",
+    "ka": "ბოსტნეულის განყოფილების ჭერს ყურადღების ცენტრად აქცევს."
   },
   "images": [
     "media/products/manav-bolumu-ust-tavan-dekoru-1.webp"
@@ -27,7 +31,9 @@
     "en": "Produce Section Ceiling Feature is designed to give the store its identity and make each section stand out. Turns the produce section ceiling into a feature.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Deckengestaltung für die Obstabteilung wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Macht die Decke der Obstabteilung zum Gestaltungselement.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Plafond décoratif du rayon fruits et légumes : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Fait du plafond du rayon un véritable élément de décor.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "تصميم سقف قسم الخضار: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. يحوّل سقف قسم الخضار إلى عنصر تصميم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "تصميم سقف قسم الخضار: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. يحوّل سقف قسم الخضار إلى عنصر تصميم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Plafondaccent voor de groenteafdeling is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Maakt van het plafond van de groenteafdeling een blikvanger.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ბოსტნეულის განყოფილების ჭერის აქცენტი შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. ბოსტნეულის განყოფილების ჭერს ყურადღების ცენტრად აქცევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -44,6 +50,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -76,6 +88,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   },
   "videos": [

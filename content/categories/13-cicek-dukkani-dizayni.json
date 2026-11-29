@@ -6,14 +6,18 @@
     "en": "Florist & Planters",
     "de": "Blumenladen & Pflanzkübel",
     "fr": "Fleuristes & jardinières",
-    "ar": "محلات الزهور والأحواض"
+    "ar": "محلات الزهور والأحواض",
+    "nl": "Bloemisterij & plantenbakken",
+    "ka": "ყვავილების მაღაზია და ქოთნები"
   },
   "descs": {
     "tr": "Çiçekçi dükkanları ve mekanlar için stand ve saksılar.",
     "en": "Stands and planters for florists and venues.",
     "de": "Ständer und Pflanzkübel für Blumenläden, Einkaufszentren und öffentliche Räume.",
     "fr": "Présentoirs et jardinières pour fleuristes, centres commerciaux et espaces publics.",
-    "ar": "ستاندات وأحواض نباتات لمحلات الزهور والمراكز التجارية والأماكن العامة."
+    "ar": "ستاندات وأحواض نباتات لمحلات الزهور والمراكز التجارية والأماكن العامة.",
+    "nl": "Displays en plantenbakken voor bloemisten en locaties.",
+    "ka": "სადგამები და ქოთნები ყვავილების მაღაზიებისა და სივრცეებისთვის."
   },
   "image": "media/products/cicek-rafi-ve-cicekci-tezgahi-3.webp",
   "icon": ""

@@ -11,14 +11,18 @@
     "en": "Mobile Jelly Candy Stand",
     "de": "Mobiler Fruchtgummi-Stand",
     "fr": "Présentoir mobile à bonbons gélifiés",
-    "ar": "ستاند متنقل للحلوى الجيلاتينية"
+    "ar": "ستاند متنقل للحلوى الجيلاتينية",
+    "nl": "Verrijdbaar display voor gomsnoep",
+    "ka": "ჟელე-კანფეტების მოძრავი სადგამი"
   },
   "descs": {
     "tr": "Market içinde kolayca taşınabilen, renkli şekerleme standı.",
     "en": "Colourful candy stand that moves easily around the store.",
     "de": "Farbenfroher Süßwarenstand, leicht im Laden zu verschieben.",
     "fr": "Présentoir coloré, facile à déplacer dans le magasin.",
-    "ar": "ستاند حلوى ملوّن يسهل تحريكه داخل المتجر."
+    "ar": "ستاند حلوى ملوّن يسهل تحريكه داخل المتجر.",
+    "nl": "Kleurrijk snoepdisplay dat eenvoudig door de winkel beweegt.",
+    "ka": "ფერადი კანფეტების სადგამი, რომელიც მაღაზიაში ადვილად გადაადგილდება."
   },
   "images": [
     "media/products/tekerlekli-jelibon-ve-seker-standi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Mobile Jelly Candy Stand is designed for a stylish yet practical setting in cafés and patisseries. Colourful candy stand that moves easily around the store. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mobiler Fruchtgummi-Stand wurde für eine stilvolle und praktische Einrichtung in Cafés und Konditoreien entwickelt. Farbenfroher Süßwarenstand, leicht im Laden zu verschieben. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir mobile à bonbons gélifiés : une solution conçue pour un aménagement élégant et pratique en café et pâtisserie. Présentoir coloré, facile à déplacer dans le magasin. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند متنقل للحلوى الجيلاتينية: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. ستاند حلوى ملوّن يسهل تحريكه داخل المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند متنقل للحلوى الجيلاتينية: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. ستاند حلوى ملوّن يسهل تحريكه داخل المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Verrijdbaar display voor gomsnoep is ontworpen voor een stijlvolle én praktische inrichting in cafés en patisserieën. Kleurrijk snoepdisplay dat eenvoudig door de winkel beweegt. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ჟელე-კანფეტების მოძრავი სადგამი შექმნილია კაფეებსა და საკონდიტროებში ელეგანტური და ამავე დროს პრაქტიკული მოწყობისთვის. ფერადი კანფეტების სადგამი, რომელიც მაღაზიაში ადვილად გადაადგილდება. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "محلات الحلويات",
       "المخابز",
       "المطاعم"
+    ],
+    "nl": [
+      "Cafés",
+      "Patisserieën",
+      "Bakkerijen",
+      "Restaurants"
+    ],
+    "ka": [
+      "კაფეები",
+      "საკონდიტროები",
+      "საცხობები",
+      "რესტორნები"
     ]
   }
 }

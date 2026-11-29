@@ -9,14 +9,18 @@
     "en": "Mobile Wall Egg Display",
     "de": "Mobile Wand-Eierpräsentation",
     "fr": "Présentoir mural mobile à œufs",
-    "ar": "ستاند بيض جداري متنقل"
+    "ar": "ستاند بيض جداري متنقل",
+    "nl": "Verrijdbaar eierwanddisplay",
+    "ka": "კვერცხის მოძრავი კედლის სადგამი"
   },
   "descs": {
     "tr": "Yumurtaları güvenli ve düzenli sunan tekerli stand.",
     "en": "Mobile stand presenting eggs safely and neatly.",
     "de": "Mobiler Ständer, der Eier sicher und ordentlich präsentiert.",
     "fr": "Présentoir mobile qui présente les œufs en sécurité et avec ordre.",
-    "ar": "ستاند متنقل يعرض البيض بأمان وترتيب."
+    "ar": "ستاند متنقل يعرض البيض بأمان وترتيب.",
+    "nl": "Verrijdbaar display dat eieren veilig en netjes presenteert.",
+    "ka": "მოძრავი სადგამი, რომელიც კვერცხს უსაფრთხოდ და მოწესრიგებულად აჩვენებს."
   },
   "images": [
     "media/products/tekerli-duvar-yumurta-teshir-standi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Mobile Wall Egg Display is designed to improve store layout and sales-floor efficiency. Mobile stand presenting eggs safely and neatly. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mobile Wand-Eierpräsentation wurde entwickelt, um Ordnung und Effizienz auf der Verkaufsfläche zu verbessern. Mobiler Ständer, der Eier sicher und ordentlich präsentiert. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir mural mobile à œufs : une solution conçue pour améliorer l’organisation et l’efficacité de la surface de vente. Présentoir mobile qui présente les œufs en sécurité et avec ordre. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند بيض جداري متنقل: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. ستاند متنقل يعرض البيض بأمان وترتيب. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند بيض جداري متنقل: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. ستاند متنقل يعرض البيض بأمان وترتيب. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Verrijdbaar eierwanddisplay is ontworpen om de winkelindeling en de efficiëntie van de verkoopvloer te verbeteren. Verrijdbaar display dat eieren veilig en netjes presenteert. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კვერცხის მოძრავი კედლის სადგამი შექმნილია მაღაზიის განლაგებისა და სავაჭრო დარბაზის ეფექტურობის გასაუმჯობესებლად. მოძრავი სადგამი, რომელიც კვერცხს უსაფრთხოდ და მოწესრიგებულად აჩვენებს. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -55,6 +61,16 @@
       "يُركَّب على امتداد الجدار",
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -87,6 +103,18 @@
       "متاجر الأحياء",
       "محلات الأطعمة الفاخرة",
       "متاجر التجزئة"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Gemakswinkels",
+      "Delicatessezaken",
+      "Winkels"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ახლომდებარე მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "საცალო მაღაზიები"
     ]
   }
 }

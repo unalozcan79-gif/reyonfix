@@ -9,14 +9,18 @@
     "en": "Corner & Gondola Units",
     "de": "Eck- und Gondeleinheiten",
     "fr": "Meubles d’angle et gondoles",
-    "ar": "وحدات زوايا وجندولات"
+    "ar": "وحدات زوايا وجندولات",
+    "nl": "Hoek- & gondelmeubels",
+    "ka": "კუთხის და გონდოლის სადგამები"
   },
   "descs": {
     "tr": "Mağazada düzenli sergileme için köşe ve gondol çözümleri.",
     "en": "Corner and gondola solutions for organised merchandising.",
     "de": "Eck- und Gondellösungen für eine geordnete Warenpräsentation.",
     "fr": "Solutions d’angle et gondoles pour un merchandising ordonné.",
-    "ar": "حلول للزوايا والجندولات لعرض منظم."
+    "ar": "حلول للزوايا والجندولات لعرض منظم.",
+    "nl": "Hoek- en gondeloplossingen voor een overzichtelijke presentatie.",
+    "ka": "კუთხის და გონდოლის გადაწყვეტილებები მოწესრიგებული ექსპოზიციისთვის."
   },
   "images": [
     "media/products/market-kose-ve-gondol-ekipmanlari-1.webp",
@@ -28,7 +32,9 @@
     "en": "Corner & Gondola Units is designed to show fruit and vegetables fresh, plentiful and tidy. Corner and gondola solutions for organised merchandising.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Eck- und Gondeleinheiten wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Eck- und Gondellösungen für eine geordnete Warenpräsentation.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Meubles d’angle et gondoles : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Solutions d’angle et gondoles pour un merchandising ordonné.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "وحدات زوايا وجندولات: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حلول للزوايا والجندولات لعرض منظم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "وحدات زوايا وجندولات: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حلول للزوايا والجندولات لعرض منظم.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Hoek- & gondelmeubels is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Hoek- en gondeloplossingen voor een overzichtelijke presentatie.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კუთხის და გონდოლის სადგამები შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. კუთხის და გონდოლის გადაწყვეტილებები მოწესრიგებული ექსპოზიციისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "للاستخدام في وسط المتجر",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   }
 }

@@ -11,14 +11,18 @@
     "en": "Island Counter with Trays",
     "de": "Mittelraumtheke mit Schalen",
     "fr": "Comptoir central à plateaux",
-    "ar": "طاولة وسطية بصوانٍ"
+    "ar": "طاولة وسطية بصوانٍ",
+    "nl": "Eilandtoonbank met schalen",
+    "ka": "კუნძულოვანი დახლი ლანგრებით"
   },
   "descs": {
     "tr": "Market ortası için tablalı sunum yapısına sahip tezgah.",
     "en": "Island counter with tray-based display for the store centre.",
     "de": "Mittelraumtheke mit Schalen für die Ladenmitte.",
     "fr": "Comptoir central à plateaux pour le milieu du magasin.",
-    "ar": "طاولة وسطية بصوانٍ لمنتصف المتجر."
+    "ar": "طاولة وسطية بصوانٍ لمنتصف المتجر.",
+    "nl": "Eilandtoonbank met presentatie op schalen voor het midden van de winkel.",
+    "ka": "ლანგრებიანი კუნძულოვანი დახლი მაღაზიის ცენტრისთვის."
   },
   "images": [
     "media/products/orta-alan-tablali-manav-tezgahi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Island Counter with Trays is designed to show fruit and vegetables fresh, plentiful and tidy. Island counter with tray-based display for the store centre.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mittelraumtheke mit Schalen wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Mittelraumtheke mit Schalen für die Ladenmitte.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir central à plateaux : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Comptoir central à plateaux pour le milieu du magasin.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة وسطية بصوانٍ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة وسطية بصوانٍ لمنتصف المتجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة وسطية بصوانٍ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة وسطية بصوانٍ لمنتصف المتجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Eilandtoonbank met schalen is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Eilandtoonbank met presentatie op schalen voor het midden van de winkel.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კუნძულოვანი დახლი ლანგრებით შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. ლანგრებიანი კუნძულოვანი დახლი მაღაზიის ცენტრისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -58,6 +64,16 @@
       "للاستخدام في وسط المتجر",
       "صوانٍ للعرض",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Presentatieschalen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "საჩვენებელი ლანგრები",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -90,6 +106,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   }
 }

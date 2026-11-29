@@ -9,14 +9,18 @@
     "en": "Coffee Machine Counter",
     "de": "Theke für Kaffeemaschinen",
     "fr": "Comptoir pour machine à café",
-    "ar": "طاولة ماكينة القهوة"
+    "ar": "طاولة ماكينة القهوة",
+    "nl": "Toonbank voor koffiemachine",
+    "ka": "ყავის აპარატის დახლი"
   },
   "descs": {
     "tr": "Market içinde kahve satışı için kompakt tezgah.",
     "en": "Compact counter for in-store coffee sales.",
     "de": "Kompakte Theke für den Kaffeeverkauf im Laden.",
     "fr": "Comptoir compact pour la vente de café en magasin.",
-    "ar": "طاولة مدمجة لبيع القهوة داخل المتجر."
+    "ar": "طاولة مدمجة لبيع القهوة داخل المتجر.",
+    "nl": "Compacte toonbank voor koffieverkoop in de winkel.",
+    "ka": "კომპაქტური დახლი მაღაზიაში ყავის გასაყიდად."
   },
   "images": [
     "media/products/kahve-makinesi-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Coffee Machine Counter is designed to improve store layout and sales-floor efficiency. Compact counter for in-store coffee sales.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Theke für Kaffeemaschinen wurde entwickelt, um Ordnung und Effizienz auf der Verkaufsfläche zu verbessern. Kompakte Theke für den Kaffeeverkauf im Laden.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir pour machine à café : une solution conçue pour améliorer l’organisation et l’efficacité de la surface de vente. Comptoir compact pour la vente de café en magasin.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة ماكينة القهوة: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. طاولة مدمجة لبيع القهوة داخل المتجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة ماكينة القهوة: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. طاولة مدمجة لبيع القهوة داخل المتجر.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Toonbank voor koffiemachine is ontworpen om de winkelindeling en de efficiëntie van de verkoopvloer te verbeteren. Compacte toonbank voor koffieverkoop in de winkel.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ყავის აპარატის დახლი შექმნილია მაღაზიის განლაგებისა და სავაჭრო დარბაზის ეფექტურობის გასაუმჯობესებლად. კომპაქტური დახლი მაღაზიაში ყავის გასაყიდად.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "متاجر الأحياء",
       "محلات الأطعمة الفاخرة",
       "متاجر التجزئة"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Gemakswinkels",
+      "Delicatessezaken",
+      "Winkels"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ახლომდებარე მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "საცალო მაღაზიები"
     ]
   },
   "videos": [

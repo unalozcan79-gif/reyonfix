@@ -9,14 +9,18 @@
     "en": "Mirrored Deli Store Counter",
     "de": "Feinkost-Ladentheke mit Spiegel",
     "fr": "Comptoir à miroir pour magasin traiteur",
-    "ar": "طاولة متجر أجبان ولحوم باردة بمرآة"
+    "ar": "طاولة متجر أجبان ولحوم باردة بمرآة",
+    "nl": "Delicatessewinkeltoonbank met spiegel",
+    "ka": "სარკიანი დელიკატესების მაღაზიის დახლი"
   },
   "descs": {
     "tr": "Paketli şarküteri ürünleri için duvar tezgahı.",
     "en": "Wall counter for packaged deli products.",
     "de": "Wandtheke für verpackte Feinkostprodukte.",
     "fr": "Comptoir mural pour produits traiteur emballés.",
-    "ar": "طاولة جدارية للمنتجات المعبأة."
+    "ar": "طاولة جدارية للمنتجات المعبأة.",
+    "nl": "Wandtoonbank voor verpakte delicatessen.",
+    "ka": "კედლის დახლი დაფასოებული დელიკატესებისთვის."
   },
   "images": [
     "media/products/aynali-duvar-sarkuteri-magazasi-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Mirrored Deli Store Counter is designed to display gourmet and deli products neatly and to boost sales. Wall counter for packaged deli products. The mirrored back panel makes the display look fuller and brighter.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Feinkost-Ladentheke mit Spiegel wurde entwickelt, um Feinkost ordentlich und verkaufsfördernd zu präsentieren. Wandtheke für verpackte Feinkostprodukte. Die Spiegelrückwand lässt die Auslage voller und heller wirken.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir à miroir pour magasin traiteur : une solution conçue pour présenter les produits fins de façon ordonnée et vendeuse. Comptoir mural pour produits traiteur emballés. Le fond miroir donne une présentation plus pleine et plus lumineuse.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة متجر أجبان ولحوم باردة بمرآة: صُمِّم لعرض المنتجات الفاخرة والأطعمة الباردة بشكل منظم يزيد المبيعات. طاولة جدارية للمنتجات المعبأة. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة متجر أجبان ولحوم باردة بمرآة: صُمِّم لعرض المنتجات الفاخرة والأطعمة الباردة بشكل منظم يزيد المبيعات. طاولة جدارية للمنتجات المعبأة. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Delicatessewinkeltoonbank met spiegel is ontworpen om gourmet- en delicatesseproducten netjes te presenteren en de verkoop te stimuleren. Wandtoonbank voor verpakte delicatessen. De spiegelachterwand laat de presentatie voller en lichter ogen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "სარკიანი დელიკატესების მაღაზიის დახლი შექმნილია გურმე და დელიკატესური პროდუქტების მოწესრიგებულად საჩვენებლად და გაყიდვების გასაზრდელად. კედლის დახლი დაფასოებული დელიკატესებისთვის. სარკიანი უკანა პანელი ექსპოზიციას უფრო სავსეს და ნათელს აჩენს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -55,6 +61,16 @@
       "لوح خلفي مرآتي",
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Spiegelachterwand",
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "სარკიანი უკანა პანელი",
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -87,6 +103,18 @@
       "متاجر الذواقة",
       "السوبرماركت",
       "متاجر منتجات المزارع"
+    ],
+    "nl": [
+      "Delicatessezaken",
+      "Gourmetwinkels",
+      "Supermarkten",
+      "Boerderijwinkels"
+    ],
+    "ka": [
+      "დელიკატესების მაღაზიები",
+      "გურმე მაღაზიები",
+      "სუპერმარკეტები",
+      "ფერმერული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

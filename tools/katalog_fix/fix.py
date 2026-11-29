@@ -13,9 +13,10 @@ for n, f in [('MR', 'Montserrat-Regular'), ('MB', 'Montserrat-Bold'), ('ML', 'Mo
 
 TITLES = {'tr': 'Reyonfix Ürün Kataloğu 2026', 'en': 'Reyonfix Product Catalogue 2026',
           'de': 'Reyonfix Produktkatalog 2026', 'fr': 'Catalogue Produits Reyonfix 2026',
-          'ar': 'كتالوج منتجات Reyonfix 2026'}
+          'ar': 'كتالوج منتجات Reyonfix 2026', 'nl': 'Reyonfix Productcatalogus 2026',
+          'ka': 'Reyonfix პროდუქციის კატალოგი 2026'}
 SOC_H = {'tr': 'SOSYAL MEDYA · SOCIAL', 'en': 'SOCIAL MEDIA', 'de': 'SOZIALE MEDIEN · SOCIAL',
-         'fr': 'RÉSEAUX SOCIAUX · SOCIAL', 'ar': 'SOCIAL MEDIA'}
+         'fr': 'RÉSEAUX SOCIAUX · SOCIAL', 'ar': 'SOCIAL MEDIA', 'nl': 'SOCIALE MEDIA · SOCIAL', 'ka': 'SOCIAL MEDIA'}
 SOCIAL = [('INSTAGRAM', '@reyonfix.tr', 'https://www.instagram.com/reyonfix.tr/'),
           ('FACEBOOK', 'facebook.com/reyonfix.tr', 'https://www.facebook.com/reyonfix.tr'),
           ('YOUTUBE', '@reyonfix', 'https://www.youtube.com/@reyonfix'),

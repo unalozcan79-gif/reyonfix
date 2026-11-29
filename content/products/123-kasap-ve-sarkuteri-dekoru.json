@@ -9,14 +9,18 @@
     "en": "Butcher & Delicatessen Décor",
     "de": "Metzgerei- und Feinkostdekor",
     "fr": "Décor boucherie et épicerie fine",
-    "ar": "ديكور الجزارة والأطعمة الفاخرة"
+    "ar": "ديكور الجزارة والأطعمة الفاخرة",
+    "nl": "Decoratie voor slagerij & delicatessen",
+    "ka": "ხორცისა და დელიკატესების დეკორი"
   },
   "descs": {
     "tr": "Şarküterinin iç düzenini ve görsel kimliğini tamamlar.",
     "en": "Completes the layout and visual identity of a deli.",
     "de": "Vervollständigt Gestaltung und Erscheinungsbild einer Feinkostabteilung.",
     "fr": "Complète l’aménagement et l’identité visuelle d’un rayon traiteur.",
-    "ar": "يكمل تصميم قسم الأطعمة الفاخرة وهويته البصرية."
+    "ar": "يكمل تصميم قسم الأطعمة الفاخرة وهويته البصرية.",
+    "nl": "Maakt de indeling en visuele identiteit van een delicatessezaak compleet.",
+    "ka": "ასრულებს დელიკატესების მაღაზიის განლაგებასა და ვიზუალურ იდენტობას."
   },
   "images": [
     "media/products/kasap-ve-sarkuteri-dekoru-1.webp"
@@ -27,7 +31,9 @@
     "en": "Butcher & Delicatessen Décor is designed to give the store its identity and make each section stand out. Completes the layout and visual identity of a deli.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Metzgerei- und Feinkostdekor wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Vervollständigt Gestaltung und Erscheinungsbild einer Feinkostabteilung.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Décor boucherie et épicerie fine : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Complète l’aménagement et l’identité visuelle d’un rayon traiteur.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ديكور الجزارة والأطعمة الفاخرة: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. يكمل تصميم قسم الأطعمة الفاخرة وهويته البصرية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ديكور الجزارة والأطعمة الفاخرة: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. يكمل تصميم قسم الأطعمة الفاخرة وهويته البصرية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Decoratie voor slagerij & delicatessen is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Maakt de indeling en visuele identiteit van een delicatessezaak compleet.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ხორცისა და დელიკატესების დეკორი შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. ასრულებს დელიკატესების მაღაზიის განლაგებასა და ვიზუალურ იდენტობას.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -44,6 +50,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -76,6 +88,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   },
   "videos": [

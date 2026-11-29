@@ -11,14 +11,18 @@
     "en": "Canopied Pulses & Nuts Stand",
     "de": "Überdachter Stand für Hülsenfrüchte und Nüsse",
     "fr": "Présentoir couvert légumineuses et fruits secs",
-    "ar": "ستاند مغطى للبقوليات والمكسرات"
+    "ar": "ستاند مغطى للبقوليات والمكسرات",
+    "nl": "Stand voor peulvruchten & noten met luifel",
+    "ka": "გადახურვიანი პარკოსნებისა და თხილეულის სადგამი"
   },
   "descs": {
     "tr": "Orta alanda bakliyat ve kuruyemiş sunumu için çatılı stand.",
     "en": "Canopied island stand for pulses and nuts.",
     "de": "Überdachter Mittelraumstand für Hülsenfrüchte und Nüsse.",
     "fr": "Présentoir central couvert pour légumineuses et fruits secs.",
-    "ar": "ستاند وسطي مغطى للبقوليات والمكسرات."
+    "ar": "ستاند وسطي مغطى للبقوليات والمكسرات.",
+    "nl": "Eilandstand met luifel voor peulvruchten en noten.",
+    "ka": "გადახურვიანი კუნძულოვანი სადგამი პარკოსნებისა და თხილეულისთვის."
   },
   "images": [
     "media/products/catili-bakliyat-ve-kuruyemis-standi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Canopied Pulses & Nuts Stand is designed to present pulses, nuts and dried fruit neatly and fresh-looking. Canopied island stand for pulses and nuts. The canopy top gives the display a shopfront feel.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Überdachter Stand für Hülsenfrüchte und Nüsse wurde entwickelt, um Hülsenfrüchte, Nüsse und Trockenobst ordentlich und frisch zu präsentieren. Überdachter Mittelraumstand für Hülsenfrüchte und Nüsse. Die Überdachung verleiht der Auslage Marktstand-Charakter.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir couvert légumineuses et fruits secs : une solution conçue pour présenter légumineuses, fruits secs et noix de façon nette et attrayante. Présentoir central couvert pour légumineuses et fruits secs. L’auvent donne à la présentation un effet d’échoppe.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند مغطى للبقوليات والمكسرات: صُمِّم لعرض البقوليات والمكسرات والفواكه المجففة بشكل مرتب وجذاب. ستاند وسطي مغطى للبقوليات والمكسرات. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند مغطى للبقوليات والمكسرات: صُمِّم لعرض البقوليات والمكسرات والفواكه المجففة بشكل مرتب وجذاب. ستاند وسطي مغطى للبقوليات والمكسرات. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Stand voor peulvruchten & noten met luifel is ontworpen om peulvruchten, noten en gedroogd fruit netjes en vers ogend te presenteren. Eilandstand met luifel voor peulvruchten en noten. De luifel geeft de presentatie een winkelpui-uitstraling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "გადახურვიანი პარკოსნებისა და თხილეულის სადგამი შექმნილია პარკოსნების, თხილეულისა და ჩირის მოწესრიგებულად და ახალი იერით საჩვენებლად. გადახურვიანი კუნძულოვანი სადგამი პარკოსნებისა და თხილეულისთვის. ზედა გადახურვა ექსპოზიციას ვიტრინის იერს აძლევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -57,6 +63,16 @@
       "للاستخدام في وسط المتجر",
       "بمظلة علوية",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Met luifel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ზედა გადახურვით",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -89,6 +105,18 @@
       "السوبرماركت",
       "محلات الأطعمة الفاخرة",
       "متاجر المواد الجافة"
+    ],
+    "nl": [
+      "Notenwinkels",
+      "Supermarkten",
+      "Delicatessezaken",
+      "Winkels voor droge levensmiddelen"
+    ],
+    "ka": [
+      "თხილეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "დელიკატესების მაღაზიები",
+      "მშრალი პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

@@ -9,14 +9,18 @@
     "en": "Olive Display Unit",
     "de": "Oliven-Präsentationseinheit",
     "fr": "Meuble de présentation d’olives",
-    "ar": "وحدة عرض الزيتون"
+    "ar": "وحدة عرض الزيتون",
+    "nl": "Olijvenpresentatiemeubel",
+    "ka": "ზეითუნის საჩვენებელი სადგამი"
   },
   "descs": {
     "tr": "Hijyenik ve fonksiyonel, çatılı zeytin satış reyonu.",
     "en": "Hygienic, functional canopied olive unit.",
     "de": "Hygienische, funktionale Oliveneinheit mit Überdachung.",
     "fr": "Meuble à olives hygiénique et fonctionnel avec auvent.",
-    "ar": "وحدة زيتون صحية وعملية بمظلة."
+    "ar": "وحدة زيتون صحية وعملية بمظلة.",
+    "nl": "Hygiënisch, functioneel olijvenmeubel met luifel.",
+    "ka": "ჰიგიენური, ფუნქციური გადახურვიანი ზეითუნის სადგამი."
   },
   "images": [
     "media/products/zeytin-teshir-reyonu-1.webp",
@@ -28,7 +32,9 @@
     "en": "Olive Display Unit is designed to present olives, meze and salads hygienically and appetisingly. Hygienic, functional canopied olive unit. The canopy top gives the display a shopfront feel.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Oliven-Präsentationseinheit wurde entwickelt, um Oliven, Meze und Salate hygienisch und appetitlich zu präsentieren. Hygienische, funktionale Oliveneinheit mit Überdachung. Die Überdachung verleiht der Auslage Marktstand-Charakter.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Meuble de présentation d’olives : une solution conçue pour présenter olives, mezzés et salades de façon hygiénique et appétissante. Meuble à olives hygiénique et fonctionnel avec auvent. L’auvent donne à la présentation un effet d’échoppe.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "وحدة عرض الزيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. وحدة زيتون صحية وعملية بمظلة. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "وحدة عرض الزيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. وحدة زيتون صحية وعملية بمظلة. تضفي المظلة العلوية طابع الكشك على العرض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Olijvenpresentatiemeubel is ontworpen om olijven, meze en salades hygiënisch en smakelijk te presenteren. Hygiënisch, functioneel olijvenmeubel met luifel. De luifel geeft de presentatie een winkelpui-uitstraling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ზეითუნის საჩვენებელი სადგამი შექმნილია ზეითუნის, მეზესა და სალათების ჰიგიენურად და მადისაღმძვრელად საჩვენებლად. ჰიგიენური, ფუნქციური გადახურვიანი ზეითუნის სადგამი. ზედა გადახურვა ექსპოზიციას ვიტრინის იერს აძლევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "بمظلة علوية",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Met luifel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზედა გადახურვით",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "محلات الأطعمة الفاخرة",
       "السوبرماركت",
       "الفنادق والبوفيهات"
+    ],
+    "nl": [
+      "Olijvenwinkels",
+      "Delicatessezaken",
+      "Supermarkten",
+      "Hotels en buffetten"
+    ],
+    "ka": [
+      "ზეითუნის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "სუპერმარკეტები",
+      "სასტუმროები და ბუფეტები"
     ]
   },
   "videos": [

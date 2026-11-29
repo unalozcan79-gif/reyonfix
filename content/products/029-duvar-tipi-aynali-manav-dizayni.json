@@ -11,14 +11,18 @@
     "en": "Mirrored Wall Produce Design",
     "de": "Obst- und Gemüse-Wanddesign mit Spiegel",
     "fr": "Aménagement mural primeur avec miroir",
-    "ar": "تصميم جداري للخضار بمرآة"
+    "ar": "تصميم جداري للخضار بمرآة",
+    "nl": "Groentewandontwerp met spiegel",
+    "ka": "სარკიანი კედლის ბოსტნეულის დიზაინი"
   },
   "descs": {
     "tr": "Manav bölümü için bütünlüklü, aynalı duvar tasarımı.",
     "en": "Complete mirrored wall design for the produce section.",
     "de": "Komplette Wandgestaltung mit Spiegel für die Obst- und Gemüseabteilung.",
     "fr": "Aménagement mural complet avec miroir pour le rayon fruits et légumes.",
-    "ar": "تصميم جداري متكامل بمرآة لقسم الخضار والفواكه."
+    "ar": "تصميم جداري متكامل بمرآة لقسم الخضار والفواكه.",
+    "nl": "Compleet wandontwerp met spiegel voor de groenteafdeling.",
+    "ka": "ბოსტნეულის განყოფილების სრული სარკიანი კედლის დიზაინი."
   },
   "images": [
     "media/products/duvar-tipi-aynali-manav-dizayni-1.webp",
@@ -30,7 +34,9 @@
     "en": "Mirrored Wall Produce Design is designed to show fruit and vegetables fresh, plentiful and tidy. Complete mirrored wall design for the produce section. The mirrored back panel makes the display look fuller and brighter.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Obst- und Gemüse-Wanddesign mit Spiegel wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Komplette Wandgestaltung mit Spiegel für die Obst- und Gemüseabteilung. Die Spiegelrückwand lässt die Auslage voller und heller wirken.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Aménagement mural primeur avec miroir : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Aménagement mural complet avec miroir pour le rayon fruits et légumes. Le fond miroir donne une présentation plus pleine et plus lumineuse.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "تصميم جداري للخضار بمرآة: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. تصميم جداري متكامل بمرآة لقسم الخضار والفواكه. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "تصميم جداري للخضار بمرآة: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. تصميم جداري متكامل بمرآة لقسم الخضار والفواكه. اللوح الخلفي المرآتي يُظهر العرض أكثر امتلاءً وإشراقًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Groentewandontwerp met spiegel is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Compleet wandontwerp met spiegel voor de groenteafdeling. De spiegelachterwand laat de presentatie voller en lichter ogen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "სარკიანი კედლის ბოსტნეულის დიზაინი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. ბოსტნეულის განყოფილების სრული სარკიანი კედლის დიზაინი. სარკიანი უკანა პანელი ექსპოზიციას უფრო სავსეს და ნათელს აჩენს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -57,6 +63,16 @@
       "لوح خلفي مرآتي",
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Spiegelachterwand",
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "სარკიანი უკანა პანელი",
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -89,6 +105,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

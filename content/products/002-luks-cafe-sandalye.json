@@ -9,14 +9,18 @@
     "en": "Luxury Café Chair",
     "de": "Luxus-Caféstuhl",
     "fr": "Chaise de café de luxe",
-    "ar": "كرسي مقهى فاخر"
+    "ar": "كرسي مقهى فاخر",
+    "nl": "Luxe caféstoel",
+    "ka": "ლუქს კლასის კაფეს სკამი"
   },
   "descs": {
     "tr": "Mekâna prestij katan, dayanıklı ve konforlu kafe sandalyesi.",
     "en": "Durable, comfortable café chair that adds prestige to any venue.",
     "de": "Robuster, bequemer Caféstuhl mit hochwertiger Ausstrahlung.",
     "fr": "Chaise de café robuste et confortable qui valorise l’établissement.",
-    "ar": "كرسي مقهى متين ومريح يضفي فخامة على المكان."
+    "ar": "كرسي مقهى متين ومريح يضفي فخامة على المكان.",
+    "nl": "Duurzame, comfortabele caféstoel die elke zaak prestige geeft.",
+    "ka": "გამძლე, კომფორტული კაფეს სკამი, რომელიც ნებისმიერ სივრცეს პრესტიჟს მატებს."
   },
   "images": [
     "media/products/luks-cafe-sandalye-1.webp",
@@ -28,7 +32,9 @@
     "en": "Luxury Café Chair is designed for a stylish yet practical setting in cafés and patisseries. Durable, comfortable café chair that adds prestige to any venue.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Luxus-Caféstuhl wurde für eine stilvolle und praktische Einrichtung in Cafés und Konditoreien entwickelt. Robuster, bequemer Caféstuhl mit hochwertiger Ausstrahlung.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Chaise de café de luxe : une solution conçue pour un aménagement élégant et pratique en café et pâtisserie. Chaise de café robuste et confortable qui valorise l’établissement.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "كرسي مقهى فاخر: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. كرسي مقهى متين ومريح يضفي فخامة على المكان.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "كرسي مقهى فاخر: صُمِّم لتجهيز أنيق وعملي في المقاهي ومحلات الحلويات. كرسي مقهى متين ومريح يضفي فخامة على المكان.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Luxe caféstoel is ontworpen voor een stijlvolle én praktische inrichting in cafés en patisserieën. Duurzame, comfortabele caféstoel die elke zaak prestige geeft.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ლუქს კლასის კაფეს სკამი შექმნილია კაფეებსა და საკონდიტროებში ელეგანტური და ამავე დროს პრაქტიკული მოწყობისთვის. გამძლე, კომფორტული კაფეს სკამი, რომელიც ნებისმიერ სივრცეს პრესტიჟს მატებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "محلات الحلويات",
       "المخابز",
       "المطاعم"
+    ],
+    "nl": [
+      "Cafés",
+      "Patisserieën",
+      "Bakkerijen",
+      "Restaurants"
+    ],
+    "ka": [
+      "კაფეები",
+      "საკონდიტროები",
+      "საცხობები",
+      "რესტორნები"
     ]
   }
 }

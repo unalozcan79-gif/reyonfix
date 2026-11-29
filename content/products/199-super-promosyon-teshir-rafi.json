@@ -11,14 +11,18 @@
     "en": "Tiered Promotion Display",
     "de": "Stufen-Aktionsdisplay",
     "fr": "Présentoir promotionnel en gradins",
-    "ar": "ستاند عروض متدرج"
+    "ar": "ستاند عروض متدرج",
+    "nl": "Getrapt promotiedisplay",
+    "ka": "საფეხურებიანი აქციური სადგამი"
   },
   "descs": {
     "tr": "Katlı yapısıyla promosyon ürünlerini sergiler.",
     "en": "Tiered display for promotional products.",
     "de": "Stufendisplay für Aktionsware.",
     "fr": "Présentoir en gradins pour produits en promotion.",
-    "ar": "ستاند متدرج لمنتجات العروض."
+    "ar": "ستاند متدرج لمنتجات العروض.",
+    "nl": "Getrapt display voor promotieproducten.",
+    "ka": "საფეხურებიანი სადგამი აქციური პროდუქტებისთვის."
   },
   "images": [
     "media/products/super-promosyon-teshir-rafi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Tiered Promotion Display is designed to put promotions and seasonal products in the spotlight. Tiered display for promotional products.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Stufen-Aktionsdisplay wurde entwickelt, um Aktions- und Saisonware hervorzuheben. Stufendisplay für Aktionsware.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir promotionnel en gradins : une solution conçue pour mettre en avant promotions et produits de saison. Présentoir en gradins pour produits en promotion.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند عروض متدرج: صُمِّم لإبراز العروض الترويجية والمنتجات الموسمية. ستاند متدرج لمنتجات العروض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند عروض متدرج: صُمِّم لإبراز العروض الترويجية والمنتجات الموسمية. ستاند متدرج لمنتجات العروض.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Getrapt promotiedisplay is ontworpen om promoties en seizoensproducten in de schijnwerpers te zetten. Getrapt display voor promotieproducten.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "საფეხურებიანი აქციური სადგამი შექმნილია აქციებისა და სეზონური პროდუქტების წინა პლანზე წამოსაწევად. საფეხურებიანი სადგამი აქციური პროდუქტებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "للاستخدام في وسط المتجر",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "محلات الخضار والفواكه",
       "مداخل المتاجر",
       "مناطق الدفع"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Winkelingangen",
+      "Kassagebieden"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "მაღაზიის შესასვლელები",
+      "სალაროს ზონები"
     ]
   }
 }

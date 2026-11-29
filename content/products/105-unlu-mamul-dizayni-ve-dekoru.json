@@ -11,14 +11,18 @@
     "en": "Bakery Design & Décor",
     "de": "Bäckerei-Design & Dekoration",
     "fr": "Conception et décoration de boulangerie",
-    "ar": "تصميم وديكور المخابز"
+    "ar": "تصميم وديكور المخابز",
+    "nl": "Bakkerijontwerp & -decoratie",
+    "ka": "საცხობის დიზაინი და დეკორი"
   },
   "descs": {
     "tr": "Ekmek ve pasta satış alanları için konsept tasarım.",
     "en": "Concept design for bread and pastry sales areas.",
     "de": "Konzeptdesign für Brot- und Gebäckverkaufsbereiche.",
     "fr": "Conception d’espaces de vente de pain et de pâtisserie.",
-    "ar": "تصميم متكامل لمساحات بيع الخبز والحلويات."
+    "ar": "تصميم متكامل لمساحات بيع الخبز والحلويات.",
+    "nl": "Conceptontwerp voor verkoopruimtes van brood en gebak.",
+    "ka": "პურისა და ცომეულის გაყიდვის სივრცეების კონცეპტუალური დიზაინი."
   },
   "images": [
     "media/products/unlu-mamul-dizayni-ve-dekoru-1.webp",
@@ -30,7 +34,9 @@
     "en": "Bakery Design & Décor is designed to keep bread and baked goods fresh, clean and in view. Concept design for bread and pastry sales areas.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Bäckerei-Design & Dekoration wurde entwickelt, um Brot und Backwaren frisch, sauber und sichtbar zu halten. Konzeptdesign für Brot- und Gebäckverkaufsbereiche.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Conception et décoration de boulangerie : une solution conçue pour garder le pain et les viennoiseries frais, propres et bien visibles. Conception d’espaces de vente de pain et de pâtisserie.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "تصميم وديكور المخابز: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. تصميم متكامل لمساحات بيع الخبز والحلويات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "تصميم وديكور المخابز: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. تصميم متكامل لمساحات بيع الخبز والحلويات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Bakkerijontwerp & -decoratie is ontworpen om brood en gebak vers, schoon en zichtbaar te houden. Conceptontwerp voor verkoopruimtes van brood en gebak.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "საცხობის დიზაინი და დეკორი შექმნილია იმისთვის, რომ პური და ცომეული ახალი, სუფთა და თვალსაჩინო იყოს. პურისა და ცომეულის გაყიდვის სივრცეების კონცეპტუალური დიზაინი.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -47,6 +53,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -79,6 +91,18 @@
       "أقسام الخبز في السوبرماركت",
       "محلات الحلويات",
       "محلات المعجنات"
+    ],
+    "nl": [
+      "Bakkerijen",
+      "Broodafdelingen in supermarkten",
+      "Patisserieën",
+      "Bakkerswinkels"
+    ],
+    "ka": [
+      "საცხობები",
+      "სუპერმარკეტების პურის განყოფილებები",
+      "საკონდიტროები",
+      "საცხობ-მაღაზიები"
     ]
   }
 }

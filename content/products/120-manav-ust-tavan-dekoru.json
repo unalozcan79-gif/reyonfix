@@ -9,14 +9,18 @@
     "en": "Produce Section Ceiling Décor",
     "de": "Deckendekoration für Obst & Gemüse",
     "fr": "Décor de plafond fruits et légumes",
-    "ar": "ديكور سقف قسم الخضار"
+    "ar": "ديكور سقف قسم الخضار",
+    "nl": "Plafonddecoratie voor de groenteafdeling",
+    "ka": "ბოსტნეულის განყოფილების ჭერის დეკორი"
   },
   "descs": {
     "tr": "Manav bölümünü öne çıkaran tavan dekoru.",
     "en": "Ceiling décor that highlights the produce section.",
     "de": "Deckendekoration, die die Obstabteilung hervorhebt.",
     "fr": "Décor de plafond qui met en avant le rayon fruits et légumes.",
-    "ar": "ديكور سقف يُبرز قسم الخضار والفواكه."
+    "ar": "ديكور سقف يُبرز قسم الخضار والفواكه.",
+    "nl": "Plafonddecoratie die de groenteafdeling laat opvallen.",
+    "ka": "ჭერის დეკორი, რომელიც ბოსტნეულის განყოფილებას გამოარჩევს."
   },
   "images": [
     "media/products/manav-ust-tavan-dekoru-1.webp",
@@ -28,7 +32,9 @@
     "en": "Produce Section Ceiling Décor is designed to give the store its identity and make each section stand out. Ceiling décor that highlights the produce section.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Deckendekoration für Obst & Gemüse wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Deckendekoration, die die Obstabteilung hervorhebt.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Décor de plafond fruits et légumes : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Décor de plafond qui met en avant le rayon fruits et légumes.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ديكور سقف قسم الخضار: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور سقف يُبرز قسم الخضار والفواكه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ديكور سقف قسم الخضار: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. ديكور سقف يُبرز قسم الخضار والفواكه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Plafonddecoratie voor de groenteafdeling is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Plafonddecoratie die de groenteafdeling laat opvallen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ბოსტნეულის განყოფილების ჭერის დეკორი შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. ჭერის დეკორი, რომელიც ბოსტნეულის განყოფილებას გამოარჩევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   },
   "videos": [

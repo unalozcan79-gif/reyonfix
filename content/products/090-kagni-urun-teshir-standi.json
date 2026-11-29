@@ -11,14 +11,18 @@
     "en": "Oxcart Product Display",
     "de": "Ochsenkarren-Warenpräsentation",
     "fr": "Présentoir charrette à bœufs",
-    "ar": "عرض بشكل عربة ثيران"
+    "ar": "عرض بشكل عربة ثيران",
+    "nl": "Productdisplay ossenkar",
+    "ka": "ურმის ფორმის საჩვენებელი სადგამი"
   },
   "descs": {
     "tr": "Geleneksel kağnı formunda dikkat çekici teşhir standı.",
     "en": "Eye-catching display in the form of a traditional oxcart.",
     "de": "Blickfang in Form eines traditionellen Ochsenkarrens.",
     "fr": "Présentoir accrocheur en forme de charrette traditionnelle.",
-    "ar": "عرض لافت على شكل عربة ثيران تقليدية."
+    "ar": "عرض لافت على شكل عربة ثيران تقليدية.",
+    "nl": "Opvallend display in de vorm van een traditionele ossenkar.",
+    "ka": "თვალშისაცემი სადგამი ტრადიციული ურმის ფორმით."
   },
   "images": [
     "media/products/kagni-urun-teshir-standi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Oxcart Product Display is designed for an eye-catching display that sets your sales floor apart. Eye-catching display in the form of a traditional oxcart.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Ochsenkarren-Warenpräsentation wurde für eine auffällige Präsentation entwickelt, die Ihre Verkaufsfläche hervorhebt. Blickfang in Form eines traditionellen Ochsenkarrens.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir charrette à bœufs : une solution conçue pour une présentation remarquable qui distingue votre surface de vente. Présentoir accrocheur en forme de charrette traditionnelle.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "عرض بشكل عربة ثيران: صُمِّم لعرض لافت يميّز مساحة البيع لديك. عرض لافت على شكل عربة ثيران تقليدية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "عرض بشكل عربة ثيران: صُمِّم لعرض لافت يميّز مساحة البيع لديك. عرض لافت على شكل عربة ثيران تقليدية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Productdisplay ossenkar is ontworpen voor een opvallende presentatie die uw verkoopvloer onderscheidt. Opvallend display in de vorm van een traditionele ossenkar.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ურმის ფორმის საჩვენებელი სადგამი შექმნილია თვალშისაცემი ექსპოზიციისთვის, რომელიც თქვენს სავაჭრო დარბაზს გამოარჩევს. თვალშისაცემი სადგამი ტრადიციული ურმის ფორმით.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -47,6 +53,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -79,6 +91,18 @@
       "محلات الخضار والفواكه",
       "محلات الأطعمة الفاخرة",
       "المتاجر المفاهيمية"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Groentezaken",
+      "Delicatessezaken",
+      "Conceptstores"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "კონცეპტ-მაღაზიები"
     ]
   }
 }

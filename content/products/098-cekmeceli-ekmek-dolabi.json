@@ -11,14 +11,18 @@
     "en": "Bread Cabinet with Drawers",
     "de": "Brotschrank mit Schubladen",
     "fr": "Armoire à pain à tiroirs",
-    "ar": "خزانة خبز بأدراج"
+    "ar": "خزانة خبز بأدراج",
+    "nl": "Broodkast met lades",
+    "ka": "უჯრიანი პურის კარადა"
   },
   "descs": {
     "tr": "Ekmek ve unlu mamulleri hijyenik saklayan çekmeceli dolap.",
     "en": "Drawer cabinet keeping bread and bakery goods hygienic.",
     "de": "Schubladenschrank, der Brot und Backwaren hygienisch hält.",
     "fr": "Armoire à tiroirs qui garde le pain et les viennoiseries à l’abri.",
-    "ar": "خزانة بأدراج تحفظ الخبز والمعجنات بشكل صحي."
+    "ar": "خزانة بأدراج تحفظ الخبز والمعجنات بشكل صحي.",
+    "nl": "Ladekast die brood en bakkerijproducten hygiënisch bewaart.",
+    "ka": "უჯრიანი კარადა, რომელიც პურსა და ცომეულს ჰიგიენურად ინახავს."
   },
   "images": [
     "media/products/cekmeceli-ekmek-dolabi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Bread Cabinet with Drawers is designed to keep bread and baked goods fresh, clean and in view. Drawer cabinet keeping bread and bakery goods hygienic. Drawer compartments keep products tidy and clean.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Brotschrank mit Schubladen wurde entwickelt, um Brot und Backwaren frisch, sauber und sichtbar zu halten. Schubladenschrank, der Brot und Backwaren hygienisch hält. Schubladenfächer halten die Ware ordentlich und sauber.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Armoire à pain à tiroirs : une solution conçue pour garder le pain et les viennoiseries frais, propres et bien visibles. Armoire à tiroirs qui garde le pain et les viennoiseries à l’abri. Les tiroirs gardent les produits rangés et propres.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "خزانة خبز بأدراج: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. خزانة بأدراج تحفظ الخبز والمعجنات بشكل صحي. تحافظ الأدراج على المنتجات مرتبة ونظيفة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "خزانة خبز بأدراج: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. خزانة بأدراج تحفظ الخبز والمعجنات بشكل صحي. تحافظ الأدراج على المنتجات مرتبة ونظيفة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Broodkast met lades is ontworpen om brood en gebak vers, schoon en zichtbaar te houden. Ladekast die brood en bakkerijproducten hygiënisch bewaart. Vakken met lades houden de producten netjes en schoon.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "უჯრიანი პურის კარადა შექმნილია იმისთვის, რომ პური და ცომეული ახალი, სუფთა და თვალსაჩინო იყოს. უჯრიანი კარადა, რომელიც პურსა და ცომეულს ჰიგიენურად ინახავს. უჯრიანი განყოფილებები პროდუქტს მოწესრიგებულსა და სუფთას ინახავს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -52,6 +58,14 @@
     "ar": [
       "حجيرات بأدراج",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Vakken met lades",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "უჯრიანი განყოფილებები",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -84,6 +98,18 @@
       "أقسام الخبز في السوبرماركت",
       "محلات الحلويات",
       "محلات المعجنات"
+    ],
+    "nl": [
+      "Bakkerijen",
+      "Broodafdelingen in supermarkten",
+      "Patisserieën",
+      "Bakkerswinkels"
+    ],
+    "ka": [
+      "საცხობები",
+      "სუპერმარკეტების პურის განყოფილებები",
+      "საკონდიტროები",
+      "საცხობ-მაღაზიები"
     ]
   },
   "videos": [

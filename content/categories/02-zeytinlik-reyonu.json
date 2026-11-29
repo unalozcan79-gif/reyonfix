@@ -6,14 +6,18 @@
     "en": "Olive Bars",
     "de": "Oliventheken",
     "fr": "Comptoirs à olives",
-    "ar": "طاولات الزيتون"
+    "ar": "طاولات الزيتون",
+    "nl": "Olijvenbars",
+    "ka": "ზეითუნის დახლები"
   },
   "descs": {
     "tr": "Zeytin, salata ve meze için hijyenik ve şık sunum tezgahları.",
     "en": "Hygienic, stylish counters for olives, salads and meze.",
     "de": "Hygienische, elegante Theken für Oliven, Salate und Meze.",
     "fr": "Comptoirs hygiéniques et élégants pour olives, salades et mezzés.",
-    "ar": "طاولات أنيقة وصحية للزيتون والسلطات والمقبلات."
+    "ar": "طاولات أنيقة وصحية للزيتون والسلطات والمقبلات.",
+    "nl": "Hygiënische, stijlvolle toonbanken voor olijven, salades en meze.",
+    "ka": "ჰიგიენური, ელეგანტური დახლები ზეითუნის, სალათებისა და მეზესთვის."
   },
   "image": "media/products/tekerlekli-zeytin-ve-gida-teshir-tezgahi-1.webp",
   "icon": ""

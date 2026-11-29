@@ -11,14 +11,18 @@
     "en": "Olive Cabinet",
     "de": "Olivenschrank",
     "fr": "Armoire à olives",
-    "ar": "خزانة الزيتون"
+    "ar": "خزانة الزيتون",
+    "nl": "Olijvenkast",
+    "ka": "ზეითუნის კარადა"
   },
   "descs": {
     "tr": "Duvar tipi, zeytin satışına özel dolap.",
     "en": "Wall-type cabinet designed for olive sales.",
     "de": "Wandschrank speziell für den Olivenverkauf.",
     "fr": "Armoire murale conçue pour la vente d’olives.",
-    "ar": "خزانة جدارية مصممة لبيع الزيتون."
+    "ar": "خزانة جدارية مصممة لبيع الزيتون.",
+    "nl": "Wandkast ontworpen voor de verkoop van olijven.",
+    "ka": "კედლის ტიპის კარადა, შექმნილი ზეითუნის გასაყიდად."
   },
   "images": [
     "media/products/zeytin-dolabi-sahne-1.jpg",
@@ -31,7 +35,9 @@
     "en": "Olive Cabinet is designed to present olives, meze and salads hygienically and appetisingly. Wall-type cabinet designed for olive sales.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Olivenschrank wurde entwickelt, um Oliven, Meze und Salate hygienisch und appetitlich zu präsentieren. Wandschrank speziell für den Olivenverkauf.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Armoire à olives : une solution conçue pour présenter olives, mezzés et salades de façon hygiénique et appétissante. Armoire murale conçue pour la vente d’olives.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "خزانة الزيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. خزانة جدارية مصممة لبيع الزيتون.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "خزانة الزيتون: صُمِّم لعرض الزيتون والمقبلات والسلطات بشكل صحي وفاتح للشهية. خزانة جدارية مصممة لبيع الزيتون.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Olijvenkast is ontworpen om olijven, meze en salades hygiënisch en smakelijk te presenteren. Wandkast ontworpen voor de verkoop van olijven.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ზეითუნის კარადა შექმნილია ზეითუნის, მეზესა და სალათების ჰიგიენურად და მადისაღმძვრელად საჩვენებლად. კედლის ტიპის კარადა, შექმნილი ზეითუნის გასაყიდად.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "يُركَّب على امتداد الجدار",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "محلات الأطعمة الفاخرة",
       "السوبرماركت",
       "الفنادق والبوفيهات"
+    ],
+    "nl": [
+      "Olijvenwinkels",
+      "Delicatessezaken",
+      "Supermarkten",
+      "Hotels en buffetten"
+    ],
+    "ka": [
+      "ზეითუნის მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "სუპერმარკეტები",
+      "სასტუმროები და ბუფეტები"
     ]
   }
 }

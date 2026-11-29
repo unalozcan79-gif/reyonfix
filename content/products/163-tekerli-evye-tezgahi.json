@@ -9,14 +9,18 @@
     "en": "Mobile Sink Counter",
     "de": "Mobile Spülbeckentheke",
     "fr": "Comptoir évier mobile",
-    "ar": "طاولة مغسلة متنقلة"
+    "ar": "طاولة مغسلة متنقلة",
+    "nl": "Verrijdbare spoeltoonbank",
+    "ka": "მოძრავი ნიჟარიანი დახლი"
   },
   "descs": {
     "tr": "Satış alanlarında pratik kullanım için tekerli evye.",
     "en": "Mobile sink for practical use in sales areas.",
     "de": "Mobiles Spülbecken für den praktischen Einsatz im Verkaufsbereich.",
     "fr": "Évier mobile pour un usage pratique en surface de vente.",
-    "ar": "مغسلة متنقلة للاستخدام العملي في مساحة البيع."
+    "ar": "مغسلة متنقلة للاستخدام العملي في مساحة البيع.",
+    "nl": "Verrijdbare spoelbak voor praktisch gebruik in verkoopruimtes.",
+    "ka": "მოძრავი ნიჟარა სავაჭრო სივრცეში პრაქტიკული გამოყენებისთვის."
   },
   "images": [
     "media/products/tekerli-evye-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Mobile Sink Counter is designed to improve store layout and sales-floor efficiency. Mobile sink for practical use in sales areas. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mobile Spülbeckentheke wurde entwickelt, um Ordnung und Effizienz auf der Verkaufsfläche zu verbessern. Mobiles Spülbecken für den praktischen Einsatz im Verkaufsbereich. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Comptoir évier mobile : une solution conçue pour améliorer l’organisation et l’efficacité de la surface de vente. Évier mobile pour un usage pratique en surface de vente. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة مغسلة متنقلة: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. مغسلة متنقلة للاستخدام العملي في مساحة البيع. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة مغسلة متنقلة: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. مغسلة متنقلة للاستخدام العملي في مساحة البيع. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Verrijdbare spoeltoonbank is ontworpen om de winkelindeling en de efficiëntie van de verkoopvloer te verbeteren. Verrijdbare spoelbak voor praktisch gebruik in verkoopruimtes. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მოძრავი ნიჟარიანი დახლი შექმნილია მაღაზიის განლაგებისა და სავაჭრო დარბაზის ეფექტურობის გასაუმჯობესებლად. მოძრავი ნიჟარა სავაჭრო სივრცეში პრაქტიკული გამოყენებისთვის. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "متاجر الأحياء",
       "محلات الأطعمة الفاخرة",
       "متاجر التجزئة"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Gemakswinkels",
+      "Delicatessezaken",
+      "Winkels"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ახლომდებარე მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "საცალო მაღაზიები"
     ]
   },
   "videos": [

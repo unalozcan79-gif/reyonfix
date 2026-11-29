@@ -9,14 +9,18 @@
     "en": "Flower Rack & Florist Counter",
     "de": "Blumenregal & Floristentheke",
     "fr": "Présentoir à fleurs et comptoir de fleuriste",
-    "ar": "رف زهور وطاولة بائع الزهور"
+    "ar": "رف زهور وطاولة بائع الزهور",
+    "nl": "Bloemenrek & bloemistentoonbank",
+    "ka": "ყვავილების თარო და ყვავილების მაღაზიის დახლი"
   },
   "descs": {
     "tr": "Çiçekçi dükkanları için katlı sunum rafı.",
     "en": "Tiered display rack for florists.",
     "de": "Stufenregal zur Präsentation für Blumenläden.",
     "fr": "Présentoir à gradins pour fleuristes.",
-    "ar": "رف عرض متدرج لمحلات الزهور."
+    "ar": "رف عرض متدرج لمحلات الزهور.",
+    "nl": "Getrapt presentatierek voor bloemisten.",
+    "ka": "საფეხურებიანი საჩვენებელი თარო ყვავილების მაღაზიებისთვის."
   },
   "images": [
     "media/products/cicek-rafi-ve-cicekci-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Flower Rack & Florist Counter is designed to present flowers and plants vividly and neatly. Tiered display rack for florists.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Blumenregal & Floristentheke wurde entwickelt, um Blumen und Pflanzen lebendig und ordentlich zu präsentieren. Stufenregal zur Präsentation für Blumenläden.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir à fleurs et comptoir de fleuriste : une solution conçue pour présenter fleurs et plantes de façon vivante et ordonnée. Présentoir à gradins pour fleuristes.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "رف زهور وطاولة بائع الزهور: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. رف عرض متدرج لمحلات الزهور.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "رف زهور وطاولة بائع الزهور: صُمِّم لعرض الزهور والنباتات بشكل حيوي ومرتب. رف عرض متدرج لمحلات الزهور.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Bloemenrek & bloemistentoonbank is ontworpen om bloemen en planten levendig en netjes te presenteren. Getrapt presentatierek voor bloemisten.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ყვავილების თარო და ყვავილების მაღაზიის დახლი შექმნილია ყვავილებისა და მცენარეების ცოცხლად და მოწესრიგებულად საჩვენებლად. საფეხურებიანი საჩვენებელი თარო ყვავილების მაღაზიებისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "المطاعم والمقاهي",
       "مراكز التسوق",
       "مداخل الفنادق"
+    ],
+    "nl": [
+      "Bloemisten",
+      "Restaurants en cafés",
+      "Winkelcentra",
+      "Hotelingangen"
+    ],
+    "ka": [
+      "ყვავილების მაღაზიები",
+      "რესტორნები და კაფეები",
+      "სავაჭრო ცენტრები",
+      "სასტუმროს შესასვლელები"
     ]
   }
 }

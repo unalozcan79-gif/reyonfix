@@ -9,14 +9,18 @@
     "en": "Mobile Fruit & Veg Vitamin Bar",
     "de": "Mobile Obst- & Gemüse-Vitamin-Bar",
     "fr": "Vitamin bar mobile fruits et légumes",
-    "ar": "فيتامين بار متنقل للخضار والفواكه"
+    "ar": "فيتامين بار متنقل للخضار والفواكه",
+    "nl": "Verrijdbare groente- & fruitvitaminebar",
+    "ka": "მოძრავი ხილ-ბოსტნეულის ვიტამინ-ბარი"
   },
   "descs": {
     "tr": "Orta alanda taze meyve suyu satışı için tekerli bar.",
     "en": "Mobile bar for fresh juice sales in the store centre.",
     "de": "Mobile Bar für den Saftverkauf in der Ladenmitte.",
     "fr": "Bar mobile pour la vente de jus frais au centre du magasin.",
-    "ar": "بار متنقل لبيع العصائر في منتصف المتجر."
+    "ar": "بار متنقل لبيع العصائر في منتصف المتجر.",
+    "nl": "Verrijdbare bar voor de verkoop van vers sap midden in de winkel.",
+    "ka": "მოძრავი ბარი ფრეშის გასაყიდად მაღაზიის ცენტრში."
   },
   "images": [
     "media/products/tekerli-meyve-ve-sebze-vitamin-bar-1.webp",
@@ -28,7 +32,9 @@
     "en": "Mobile Fruit & Veg Vitamin Bar is designed to make fresh juice, coffee or product sales possible almost anywhere. Mobile bar for fresh juice sales in the store centre. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Mobile Obst- & Gemüse-Vitamin-Bar wurde entwickelt, um Saft-, Kaffee- oder Warenverkauf fast überall zu ermöglichen. Mobile Bar für den Saftverkauf in der Ladenmitte. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Vitamin bar mobile fruits et légumes : une solution conçue pour vendre jus frais, café ou produits presque partout. Bar mobile pour la vente de jus frais au centre du magasin. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "فيتامين بار متنقل للخضار والفواكه: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. بار متنقل لبيع العصائر في منتصف المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "فيتامين بار متنقل للخضار والفواكه: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. بار متنقل لبيع العصائر في منتصف المتجر. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Verrijdbare groente- & fruitvitaminebar is ontworpen om vers sap, koffie of producten bijna overal te kunnen verkopen. Verrijdbare bar voor de verkoop van vers sap midden in de winkel. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მოძრავი ხილ-ბოსტნეულის ვიტამინ-ბარი შექმნილია იმისთვის, რომ ფრეში, ყავა ან სხვა პროდუქტი თითქმის ყველგან გაყიდოთ. მოძრავი ბარი ფრეშის გასაყიდად მაღაზიის ცენტრში. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -55,6 +61,16 @@
       "للاستخدام في وسط المتجر",
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Voor eiland / midden in de winkel",
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -87,6 +103,18 @@
       "السوبرماركت",
       "الفنادق",
       "الشوارع والواجهات البحرية"
+    ],
+    "nl": [
+      "Winkelcentra",
+      "Supermarkten",
+      "Hotels",
+      "Straten en boulevards"
+    ],
+    "ka": [
+      "სავაჭრო ცენტრები",
+      "სუპერმარკეტები",
+      "სასტუმროები",
+      "ქუჩები და სანაპიროები"
     ]
   }
 }

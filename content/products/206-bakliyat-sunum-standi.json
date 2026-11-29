@@ -11,14 +11,18 @@
     "en": "Pulses Display Stand",
     "de": "Präsentationsstand für Hülsenfrüchte",
     "fr": "Présentoir à légumineuses",
-    "ar": "ستاند عرض البقوليات"
+    "ar": "ستاند عرض البقوليات",
+    "nl": "Display voor peulvruchten",
+    "ka": "პარკოსნების სადგამი"
   },
   "descs": {
     "tr": "Ahşap panelli, aparatlı duvar tipi bakliyat tezgahı.",
     "en": "Wall-type pulses counter with wooden panels and fittings.",
     "de": "Wandtheke für Hülsenfrüchte mit Holzpaneelen und Zubehör.",
     "fr": "Comptoir mural pour légumineuses avec panneaux en bois.",
-    "ar": "طاولة جدارية للبقوليات بألواح وتجهيزات خشبية."
+    "ar": "طاولة جدارية للبقوليات بألواح وتجهيزات خشبية.",
+    "nl": "Wandtoonbank voor peulvruchten met houten panelen en beslag.",
+    "ka": "კედლის ტიპის პარკოსნების დახლი ხის პანელებითა და ფურნიტურით."
   },
   "images": [
     "media/products/bakliyat-sunum-standi-1.webp",
@@ -30,7 +34,9 @@
     "en": "Pulses Display Stand is designed to present pulses, nuts and dried fruit neatly and fresh-looking. Wall-type pulses counter with wooden panels and fittings. The wood finish gives the store a warm, natural feel.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Präsentationsstand für Hülsenfrüchte wurde entwickelt, um Hülsenfrüchte, Nüsse und Trockenobst ordentlich und frisch zu präsentieren. Wandtheke für Hülsenfrüchte mit Holzpaneelen und Zubehör. Die Holzoptik verleiht dem Geschäft eine warme, natürliche Atmosphäre.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Présentoir à légumineuses : une solution conçue pour présenter légumineuses, fruits secs et noix de façon nette et attrayante. Comptoir mural pour légumineuses avec panneaux en bois. La finition bois apporte une ambiance chaleureuse et naturelle.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند عرض البقوليات: صُمِّم لعرض البقوليات والمكسرات والفواكه المجففة بشكل مرتب وجذاب. طاولة جدارية للبقوليات بألواح وتجهيزات خشبية. يمنح التشطيب الخشبي المتجر أجواء دافئة وطبيعية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "ستاند عرض البقوليات: صُمِّم لعرض البقوليات والمكسرات والفواكه المجففة بشكل مرتب وجذاب. طاولة جدارية للبقوليات بألواح وتجهيزات خشبية. يمنح التشطيب الخشبي المتجر أجواء دافئة وطبيعية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Display voor peulvruchten is ontworpen om peulvruchten, noten en gedroogd fruit netjes en vers ogend te presenteren. Wandtoonbank voor peulvruchten met houten panelen en beslag. De houtafwerking geeft de winkel een warme, natuurlijke uitstraling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "პარკოსნების სადგამი შექმნილია პარკოსნების, თხილეულისა და ჩირის მოწესრიგებულად და ახალი იერით საჩვენებლად. კედლის ტიპის პარკოსნების დახლი ხის პანელებითა და ფურნიტურით. ხის მოპირკეთება მაღაზიას თბილ, ბუნებრივ იერს აძლევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -57,6 +63,16 @@
       "يُركَّب على امتداد الجدار",
       "تشطيب خشبي",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Langs de wand te plaatsen",
+      "Houtafwerking",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კედლის გასწვრივ განთავსება",
+      "ხის მოპირკეთება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -89,6 +105,18 @@
       "السوبرماركت",
       "محلات الأطعمة الفاخرة",
       "متاجر المواد الجافة"
+    ],
+    "nl": [
+      "Notenwinkels",
+      "Supermarkten",
+      "Delicatessezaken",
+      "Winkels voor droge levensmiddelen"
+    ],
+    "ka": [
+      "თხილეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "დელიკატესების მაღაზიები",
+      "მშრალი პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

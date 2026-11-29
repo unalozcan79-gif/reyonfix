@@ -9,14 +9,18 @@
     "en": "Watermelon Cutting Table",
     "de": "Wassermelonen-Schneidetisch",
     "fr": "Table de découpe de pastèques",
-    "ar": "طاولة تقطيع البطيخ"
+    "ar": "طاولة تقطيع البطيخ",
+    "nl": "Snijtafel voor watermeloen",
+    "ka": "საზამთროს საჭრელი მაგიდა"
   },
   "descs": {
     "tr": "Güvenli, hijyenik ve dayanıklı karpuz kesim tezgahı.",
     "en": "Safe, hygienic and durable watermelon cutting table.",
     "de": "Sicherer, hygienischer und langlebiger Schneidetisch für Melonen.",
     "fr": "Table de découpe sûre, hygiénique et durable.",
-    "ar": "طاولة تقطيع آمنة وصحية ومتينة."
+    "ar": "طاولة تقطيع آمنة وصحية ومتينة.",
+    "nl": "Veilige, hygiënische en duurzame snijtafel voor watermeloen.",
+    "ka": "უსაფრთხო, ჰიგიენური და გამძლე საზამთროს საჭრელი მაგიდა."
   },
   "images": [
     "media/products/karpuz-dilimleme-masasi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Watermelon Cutting Table is designed to show fruit and vegetables fresh, plentiful and tidy. Safe, hygienic and durable watermelon cutting table.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Wassermelonen-Schneidetisch wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Sicherer, hygienischer und langlebiger Schneidetisch für Melonen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Table de découpe de pastèques : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Table de découpe sûre, hygiénique et durable.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة تقطيع البطيخ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة تقطيع آمنة وصحية ومتينة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة تقطيع البطيخ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. طاولة تقطيع آمنة وصحية ومتينة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Snijtafel voor watermeloen is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Veilige, hygiënische en duurzame snijtafel voor watermeloen.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "საზამთროს საჭრელი მაგიდა შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. უსაფრთხო, ჰიგიენური და გამძლე საზამთროს საჭრელი მაგიდა.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -45,6 +51,12 @@
     ],
     "ar": [
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -77,6 +89,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

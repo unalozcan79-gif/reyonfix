@@ -11,14 +11,18 @@
     "en": "Low Open Bread Rack",
     "de": "Niedriges offenes Brotregal",
     "fr": "Étagère basse ouverte pour le pain",
-    "ar": "رف خبز منخفض مفتوح"
+    "ar": "رف خبز منخفض مفتوح",
+    "nl": "Laag open broodrek",
+    "ka": "დაბალი ღია პურის თარო"
   },
   "descs": {
     "tr": "Ekmek, pasta ve börek için kısa açık raf.",
     "en": "Low open rack for bread, cakes and pastries.",
     "de": "Niedriges, offenes Regal für Brot, Kuchen und Gebäck.",
     "fr": "Étagère basse ouverte pour pains, gâteaux et viennoiseries.",
-    "ar": "رف منخفض مفتوح للخبز والكيك والمعجنات."
+    "ar": "رف منخفض مفتوح للخبز والكيك والمعجنات.",
+    "nl": "Laag open rek voor brood, taart en gebak.",
+    "ka": "დაბალი ღია თარო პურის, ტორტისა და ცომეულისთვის."
   },
   "images": [
     "media/products/aynasiz-kisa-acik-ekmek-rafi-1.webp",
@@ -31,7 +35,9 @@
     "en": "Low Open Bread Rack is designed to keep bread and baked goods fresh, clean and in view. Low open rack for bread, cakes and pastries.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Niedriges offenes Brotregal wurde entwickelt, um Brot und Backwaren frisch, sauber und sichtbar zu halten. Niedriges, offenes Regal für Brot, Kuchen und Gebäck.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Étagère basse ouverte pour le pain : une solution conçue pour garder le pain et les viennoiseries frais, propres et bien visibles. Étagère basse ouverte pour pains, gâteaux et viennoiseries.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "رف خبز منخفض مفتوح: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. رف منخفض مفتوح للخبز والكيك والمعجنات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "رف خبز منخفض مفتوح: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. رف منخفض مفتوح للخبز والكيك والمعجنات.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Laag open broodrek is ontworpen om brood en gebak vers, schoon en zichtbaar te houden. Laag open rek voor brood, taart en gebak.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "დაბალი ღია პურის თარო შექმნილია იმისთვის, რომ პური და ცომეული ახალი, სუფთა და თვალსაჩინო იყოს. დაბალი ღია თარო პურის, ტორტისა და ცომეულისთვის.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "تصميم بسيط بدون مرآة",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Strak ontwerp zonder spiegel",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "მარტივი დიზაინი სარკის გარეშე",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "أقسام الخبز في السوبرماركت",
       "محلات الحلويات",
       "محلات المعجنات"
+    ],
+    "nl": [
+      "Bakkerijen",
+      "Broodafdelingen in supermarkten",
+      "Patisserieën",
+      "Bakkerswinkels"
+    ],
+    "ka": [
+      "საცხობები",
+      "სუპერმარკეტების პურის განყოფილებები",
+      "საკონდიტროები",
+      "საცხობ-მაღაზიები"
     ]
   }
 }

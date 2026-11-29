@@ -9,14 +9,18 @@
     "en": "Fresh Corn Kiosk",
     "de": "Maiskiosk",
     "fr": "Kiosque à maïs",
-    "ar": "كشك الذرة"
+    "ar": "كشك الذرة",
+    "nl": "Kiosk voor verse maïs",
+    "ka": "ახალი სიმინდის ჯიხური"
   },
   "descs": {
     "tr": "Tekerlekli, hijyenik mısır satış tezgahı.",
     "en": "Mobile, hygienic corn sales counter.",
     "de": "Mobile, hygienische Theke für den Maisverkauf.",
     "fr": "Comptoir mobile et hygiénique pour la vente de maïs.",
-    "ar": "طاولة متنقلة وصحية لبيع الذرة."
+    "ar": "طاولة متنقلة وصحية لبيع الذرة.",
+    "nl": "Verrijdbare, hygiënische verkooptoonbank voor maïs.",
+    "ka": "მოძრავი, ჰიგიენური სიმინდის სავაჭრო დახლი."
   },
   "images": [
     "media/products/taze-misir-sunum-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Fresh Corn Kiosk is designed to make fresh juice, coffee or product sales possible almost anywhere. Mobile, hygienic corn sales counter. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Maiskiosk wurde entwickelt, um Saft-, Kaffee- oder Warenverkauf fast überall zu ermöglichen. Mobile, hygienische Theke für den Maisverkauf. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Kiosque à maïs : une solution conçue pour vendre jus frais, café ou produits presque partout. Comptoir mobile et hygiénique pour la vente de maïs. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "كشك الذرة: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. طاولة متنقلة وصحية لبيع الذرة. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "كشك الذرة: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. طاولة متنقلة وصحية لبيع الذرة. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Kiosk voor verse maïs is ontworpen om vers sap, koffie of producten bijna overal te kunnen verkopen. Verrijdbare, hygiënische verkooptoonbank voor maïs. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ახალი სიმინდის ჯიხური შექმნილია იმისთვის, რომ ფრეში, ყავა ან სხვა პროდუქტი თითქმის ყველგან გაყიდოთ. მოძრავი, ჰიგიენური სიმინდის სავაჭრო დახლი. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "السوبرماركت",
       "الفنادق",
       "الشوارع والواجهات البحرية"
+    ],
+    "nl": [
+      "Winkelcentra",
+      "Supermarkten",
+      "Hotels",
+      "Straten en boulevards"
+    ],
+    "ka": [
+      "სავაჭრო ცენტრები",
+      "სუპერმარკეტები",
+      "სასტუმროები",
+      "ქუჩები და სანაპიროები"
     ]
   },
   "videos": [

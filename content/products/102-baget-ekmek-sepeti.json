@@ -11,14 +11,18 @@
     "en": "Baguette Basket",
     "de": "Baguettekorb",
     "fr": "Panier à baguettes",
-    "ar": "سلة الباغيت"
+    "ar": "سلة الباغيت",
+    "nl": "Stokbroodmand",
+    "ka": "ბაგეტის კალათა"
   },
   "descs": {
     "tr": "Baget ekmekleri düzenli ve hijyenik sergileyen sepet.",
     "en": "Basket displaying baguettes neatly and hygienically.",
     "de": "Korb, der Baguettes ordentlich und hygienisch präsentiert.",
     "fr": "Panier qui présente les baguettes proprement et hygiéniquement.",
-    "ar": "سلة تعرض الباغيت بترتيب ونظافة."
+    "ar": "سلة تعرض الباغيت بترتيب ونظافة.",
+    "nl": "Mand die stokbroden netjes en hygiënisch presenteert.",
+    "ka": "კალათა, რომელიც ბაგეტებს მოწესრიგებულად და ჰიგიენურად აჩვენებს."
   },
   "images": [
     "media/products/baget-ekmek-sepeti-1.webp",
@@ -31,7 +35,9 @@
     "en": "Baguette Basket is designed to keep bread and baked goods fresh, clean and in view. Basket displaying baguettes neatly and hygienically.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Baguettekorb wurde entwickelt, um Brot und Backwaren frisch, sauber und sichtbar zu halten. Korb, der Baguettes ordentlich und hygienisch präsentiert.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Panier à baguettes : une solution conçue pour garder le pain et les viennoiseries frais, propres et bien visibles. Panier qui présente les baguettes proprement et hygiéniquement.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "سلة الباغيت: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. سلة تعرض الباغيت بترتيب ونظافة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "سلة الباغيت: صُمِّم للحفاظ على الخبز والمخبوزات طازجة ونظيفة وظاهرة للزبائن. سلة تعرض الباغيت بترتيب ونظافة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Stokbroodmand is ontworpen om brood en gebak vers, schoon en zichtbaar te houden. Mand die stokbroden netjes en hygiënisch presenteert.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ბაგეტის კალათა შექმნილია იმისთვის, რომ პური და ცომეული ახალი, სუფთა და თვალსაჩინო იყოს. კალათა, რომელიც ბაგეტებს მოწესრიგებულად და ჰიგიენურად აჩვენებს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -53,6 +59,14 @@
     "ar": [
       "حجيرات بسلال",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Vakken met manden",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "კალათებიანი განყოფილებები",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -85,6 +99,18 @@
       "أقسام الخبز في السوبرماركت",
       "محلات الحلويات",
       "محلات المعجنات"
+    ],
+    "nl": [
+      "Bakkerijen",
+      "Broodafdelingen in supermarkten",
+      "Patisserieën",
+      "Bakkerswinkels"
+    ],
+    "ka": [
+      "საცხობები",
+      "სუპერმარკეტების პურის განყოფილებები",
+      "საკონდიტროები",
+      "საცხობ-მაღაზიები"
     ]
   }
 }

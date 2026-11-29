@@ -9,14 +9,18 @@
     "en": "Metal Bag Holder",
     "de": "Tütenhalter aus Metall",
     "fr": "Porte-sacs en métal",
-    "ar": "حامل أكياس معدني"
+    "ar": "حامل أكياس معدني",
+    "nl": "Metalen zakkenhouder",
+    "ka": "ლითონის პარკების დამჭერი"
   },
   "descs": {
     "tr": "Kasa ve manav alanlarında düzeni sağlayan sağlam metal poşetlik.",
     "en": "Sturdy metal bag holder keeping checkout and produce areas tidy.",
     "de": "Stabiler Tütenhalter für Ordnung an Kasse und Obstabteilung.",
     "fr": "Porte-sacs solide pour garder caisse et rayon fruits et légumes en ordre.",
-    "ar": "حامل أكياس متين يحافظ على ترتيب منطقة الدفع وقسم الخضار."
+    "ar": "حامل أكياس متين يحافظ على ترتيب منطقة الدفع وقسم الخضار.",
+    "nl": "Stevige metalen zakkenhouder die kassa- en groenteafdelingen netjes houdt.",
+    "ka": "მყარი ლითონის პარკების დამჭერი, რომელიც სალაროსა და ბოსტნეულის ზონას მოწესრიგებულს ინახავს."
   },
   "images": [
     "media/products/metal-posetlik-1.webp",
@@ -28,7 +32,9 @@
     "en": "Metal Bag Holder is designed to show fruit and vegetables fresh, plentiful and tidy. Sturdy metal bag holder keeping checkout and produce areas tidy.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Tütenhalter aus Metall wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Stabiler Tütenhalter für Ordnung an Kasse und Obstabteilung.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Porte-sacs en métal : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. Porte-sacs solide pour garder caisse et rayon fruits et légumes en ordre.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "حامل أكياس معدني: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حامل أكياس متين يحافظ على ترتيب منطقة الدفع وقسم الخضار.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "حامل أكياس معدني: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. حامل أكياس متين يحافظ على ترتيب منطقة الدفع وقسم الخضار.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Metalen zakkenhouder is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Stevige metalen zakkenhouder die kassa- en groenteafdelingen netjes houdt.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "ლითონის პარკების დამჭერი შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. მყარი ლითონის პარკების დამჭერი, რომელიც სალაროსა და ბოსტნეულის ზონას მოწესრიგებულს ინახავს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "هيكل معدني",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Metalen frame",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ლითონის კორპუსი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "السوبرماركت",
       "أقسام الخضار والفواكه",
       "متاجر المنتجات العضوية"
+    ],
+    "nl": [
+      "Groentezaken",
+      "Supermarkten",
+      "Groente- en fruitafdelingen",
+      "Biologische winkels"
+    ],
+    "ka": [
+      "ხილ-ბოსტნეულის მაღაზიები",
+      "სუპერმარკეტები",
+      "ხილ-ბოსტნეულის განყოფილებები",
+      "ორგანული პროდუქტების მაღაზიები"
     ]
   },
   "videos": [

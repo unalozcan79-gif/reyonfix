@@ -9,14 +9,18 @@
     "en": "Marble-Top Work Counter with Drawers",
     "de": "Arbeitstheke mit Marmorplatte und Schubladen",
     "fr": "Plan de travail marbre à tiroirs",
-    "ar": "طاولة عمل بسطح رخامي وأدراج"
+    "ar": "طاولة عمل بسطح رخامي وأدراج",
+    "nl": "Werktoonbank met marmeren blad en lades",
+    "ka": "მარმარილოს ზედაპირიანი უჯრიანი სამუშაო დახლი"
   },
   "descs": {
     "tr": "Şarküteri ve otel mutfakları için hijyenik çalışma tezgahı.",
     "en": "Hygienic work counter for delis and hotel kitchens.",
     "de": "Hygienische Arbeitstheke für Feinkost und Hotelküchen.",
     "fr": "Plan de travail hygiénique pour traiteurs et cuisines d’hôtel.",
-    "ar": "طاولة عمل صحية لمحلات الأجبان ومطابخ الفنادق."
+    "ar": "طاولة عمل صحية لمحلات الأجبان ومطابخ الفنادق.",
+    "nl": "Hygiënische werktoonbank voor delicatessezaken en hotelkeukens.",
+    "ka": "ჰიგიენური სამუშაო დახლი დელიკატესების მაღაზიებისა და სასტუმროს სამზარეულოებისთვის."
   },
   "images": [
     "media/products/mermer-ustlu-cekmeceli-calisma-tezgahi-1.webp",
@@ -28,7 +32,9 @@
     "en": "Marble-Top Work Counter with Drawers is designed to improve store layout and sales-floor efficiency. Hygienic work counter for delis and hotel kitchens. Drawer compartments keep products tidy and clean.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Arbeitstheke mit Marmorplatte und Schubladen wurde entwickelt, um Ordnung und Effizienz auf der Verkaufsfläche zu verbessern. Hygienische Arbeitstheke für Feinkost und Hotelküchen. Schubladenfächer halten die Ware ordentlich und sauber.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Plan de travail marbre à tiroirs : une solution conçue pour améliorer l’organisation et l’efficacité de la surface de vente. Plan de travail hygiénique pour traiteurs et cuisines d’hôtel. Les tiroirs gardent les produits rangés et propres.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "طاولة عمل بسطح رخامي وأدراج: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. طاولة عمل صحية لمحلات الأجبان ومطابخ الفنادق. تحافظ الأدراج على المنتجات مرتبة ونظيفة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "طاولة عمل بسطح رخامي وأدراج: صُمِّم لتحسين تنظيم المتجر وكفاءة مساحة البيع. طاولة عمل صحية لمحلات الأجبان ومطابخ الفنادق. تحافظ الأدراج على المنتجات مرتبة ونظيفة.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Werktoonbank met marmeren blad en lades is ontworpen om de winkelindeling en de efficiëntie van de verkoopvloer te verbeteren. Hygiënische werktoonbank voor delicatessezaken en hotelkeukens. Vakken met lades houden de producten netjes en schoon.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მარმარილოს ზედაპირიანი უჯრიანი სამუშაო დახლი შექმნილია მაღაზიის განლაგებისა და სავაჭრო დარბაზის ეფექტურობის გასაუმჯობესებლად. ჰიგიენური სამუშაო დახლი დელიკატესების მაღაზიებისა და სასტუმროს სამზარეულოებისთვის. უჯრიანი განყოფილებები პროდუქტს მოწესრიგებულსა და სუფთას ინახავს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -55,6 +61,16 @@
       "حجيرات بأدراج",
       "سطح رخامي",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Vakken met lades",
+      "Marmeren blad",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "უჯრიანი განყოფილებები",
+      "მარმარილოს ზედაპირი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -87,6 +103,18 @@
       "متاجر الأحياء",
       "محلات الأطعمة الفاخرة",
       "متاجر التجزئة"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Gemakswinkels",
+      "Delicatessezaken",
+      "Winkels"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ახლომდებარე მაღაზიები",
+      "დელიკატესების მაღაზიები",
+      "საცალო მაღაზიები"
     ]
   }
 }

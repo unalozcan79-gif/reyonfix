@@ -9,14 +9,18 @@
     "en": "Wooden Shelf Cladding",
     "de": "Regalverkleidung aus Holz",
     "fr": "Habillage d’étagères en bois",
-    "ar": "كسوة رفوف خشبية"
+    "ar": "كسوة رفوف خشبية",
+    "nl": "Houten schapbekleding",
+    "ka": "თაროების ხის მოპირკეთება"
   },
   "descs": {
     "tr": "Market raflarına sıcak ahşap görünüm kazandıran kaplama.",
     "en": "Cladding that gives store shelves a warm wooden look.",
     "de": "Verkleidung, die Ladenregalen eine warme Holzoptik verleiht.",
     "fr": "Habillage qui donne aux étagères un aspect bois chaleureux.",
-    "ar": "كسوة تمنح رفوف المتجر مظهرًا خشبيًا دافئًا."
+    "ar": "كسوة تمنح رفوف المتجر مظهرًا خشبيًا دافئًا.",
+    "nl": "Bekleding die winkelschappen een warme houtlook geeft.",
+    "ka": "მოპირკეთება, რომელიც მაღაზიის თაროებს თბილ ხის იერს აძლევს."
   },
   "images": [
     "media/products/market-rafi-ahsap-kaplama-1.webp",
@@ -28,7 +32,9 @@
     "en": "Wooden Shelf Cladding is designed to give the store its identity and make each section stand out. Cladding that gives store shelves a warm wooden look. The wood finish gives the store a warm, natural feel.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Regalverkleidung aus Holz wurde entwickelt, um dem Geschäft Identität zu geben und Abteilungen hervorzuheben. Verkleidung, die Ladenregalen eine warme Holzoptik verleiht. Die Holzoptik verleiht dem Geschäft eine warme, natürliche Atmosphäre.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Habillage d’étagères en bois : une solution conçue pour donner une identité au magasin et mettre chaque rayon en valeur. Habillage qui donne aux étagères un aspect bois chaleureux. La finition bois apporte une ambiance chaleureuse et naturelle.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "كسوة رفوف خشبية: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. كسوة تمنح رفوف المتجر مظهرًا خشبيًا دافئًا. يمنح التشطيب الخشبي المتجر أجواء دافئة وطبيعية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "كسوة رفوف خشبية: صُمِّم لمنح المتجر هوية مميزة وإبراز كل قسم. كسوة تمنح رفوف المتجر مظهرًا خشبيًا دافئًا. يمنح التشطيب الخشبي المتجر أجواء دافئة وطبيعية.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Houten schapbekleding is ontworpen om de winkel identiteit te geven en elke afdeling te laten opvallen. Bekleding die winkelschappen een warme houtlook geeft. De houtafwerking geeft de winkel een warme, natuurlijke uitstraling.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "თაროების ხის მოპირკეთება შექმნილია იმისთვის, რომ მაღაზიას იდენტობა მისცეს და თითოეული განყოფილება გამოარჩიოს. მოპირკეთება, რომელიც მაღაზიის თაროებს თბილ ხის იერს აძლევს. ხის მოპირკეთება მაღაზიას თბილ, ბუნებრივ იერს აძლევს.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "تشطيب خشبي",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Houtafwerking",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ხის მოპირკეთება",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "محلات اللحوم والأجبان",
       "المخابز",
       "محلات الخضار والفواكه"
+    ],
+    "nl": [
+      "Supermarkten",
+      "Slagerijen en delicatessezaken",
+      "Bakkerijen",
+      "Groentezaken"
+    ],
+    "ka": [
+      "სუპერმარკეტები",
+      "ხორცისა და დელიკატესების მაღაზიები",
+      "საცხობები",
+      "ხილ-ბოსტნეულის მაღაზიები"
     ]
   }
 }

@@ -9,14 +9,18 @@
     "en": "Container Kiosk",
     "de": "Container-Kiosk",
     "fr": "Kiosque conteneur",
-    "ar": "كشك حاوية"
+    "ar": "كشك حاوية",
+    "nl": "Containerkiosk",
+    "ka": "კონტეინერ-ჯიხური"
   },
   "descs": {
     "tr": "Taşınabilir konteyner içine kurulan büfe sistemi.",
     "en": "Kiosk system built into a transportable container.",
     "de": "Kiosksystem in einem transportablen Container.",
     "fr": "Kiosque intégré dans un conteneur transportable.",
-    "ar": "نظام كشك داخل حاوية قابلة للنقل."
+    "ar": "نظام كشك داخل حاوية قابلة للنقل.",
+    "nl": "Kiosksysteem ingebouwd in een verplaatsbare container.",
+    "ka": "ჯიხურის სისტემა, ჩაშენებული გადასატან კონტეინერში."
   },
   "images": [
     "media/products/konteyner-bufe-1.webp",
@@ -28,7 +32,9 @@
     "en": "Container Kiosk is designed to make fresh juice, coffee or product sales possible almost anywhere. Kiosk system built into a transportable container. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
     "de": "Container-Kiosk wurde entwickelt, um Saft-, Kaffee- oder Warenverkauf fast überall zu ermöglichen. Kiosksystem in einem transportablen Container. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
     "fr": "Kiosque conteneur : une solution conçue pour vendre jus frais, café ou produits presque partout. Kiosque intégré dans un conteneur transportable. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "كشك حاوية: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. نظام كشك داخل حاوية قابلة للنقل. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب."
+    "ar": "كشك حاوية: صُمِّم لإتاحة بيع العصائر الطازجة أو القهوة أو المنتجات في أي مكان تقريبًا. نظام كشك داخل حاوية قابلة للنقل. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Containerkiosk is ontworpen om vers sap, koffie of producten bijna overal te kunnen verkopen. Kiosksysteem ingebouwd in een verplaatsbare container. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "კონტეინერ-ჯიხური შექმნილია იმისთვის, რომ ფრეში, ყავა ან სხვა პროდუქტი თითქმის ყველგან გაყიდოთ. ჯიხურის სისტემა, ჩაშენებული გადასატან კონტეინერში. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
@@ -50,6 +56,14 @@
     "ar": [
       "بعجلات وسهل التنقل",
       "المقاس واللون والخامات حسب مشروعك"
+    ],
+    "nl": [
+      "Op wielen, gemakkelijk te verplaatsen",
+      "Maat, kleur en materialen afgestemd op uw project"
+    ],
+    "ka": [
+      "ბორბლებზე, ადვილად გადასაადგილებელი",
+      "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
   "uses": {
@@ -82,6 +96,18 @@
       "السوبرماركت",
       "الفنادق",
       "الشوارع والواجهات البحرية"
+    ],
+    "nl": [
+      "Winkelcentra",
+      "Supermarkten",
+      "Hotels",
+      "Straten en boulevards"
+    ],
+    "ka": [
+      "სავაჭრო ცენტრები",
+      "სუპერმარკეტები",
+      "სასტუმროები",
+      "ქუჩები და სანაპიროები"
     ]
   }
 }
