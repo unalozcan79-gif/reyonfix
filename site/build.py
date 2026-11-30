@@ -480,8 +480,8 @@ def navicons(L):
     return _NAV[L]
 
 from wafb import markup as wafb_markup
-# 1. numaraya WhatsApp'tan 60 dk yanıt gelmezse 2. temsilci (+90 543 344 32 16) önerilir
-AI_HTML = {L: ai_markup(L, CONTACT) + wafb_markup(L, CONTACT['wa'], '905433443216', '+90 543 344 32 16') for L in LANGS}
+# WhatsApp: masaüstünde uygulamayı doğrudan aç + mesai dışı bilgilendirme
+AI_HTML = {L: ai_markup(L, CONTACT) + wafb_markup(L) for L in LANGS}
 def page_ctx(L, cur, alts_paths, title, desc, active=None, ogimg=None, ogtype='website', jsonld=None, wa_link=None):
     t = T[L]
     r = lambda target: rel(target, cur)
