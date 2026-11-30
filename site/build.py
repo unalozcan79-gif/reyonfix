@@ -26,6 +26,7 @@ SEG = {
     'products': dict(tr='urunler', en='products', de='produkte', fr='produits', nl='producten', ar='products', ka='products'),
     'about': dict(tr='hakkimizda', en='about', de='ueber-uns', fr='a-propos', nl='over-ons', ar='about', ka='about'),
     'contact': dict(tr='iletisim', en='contact', de='kontakt', fr='contact', nl='contact', ar='contact', ka='contact'),
+    'blog': dict(tr='makaleler', en='articles', de='artikel', fr='articles', nl='artikelen', ar='articles', ka='articles'),
     'catalog': dict(tr='katalog', en='catalogue', de='katalog', fr='catalogue', nl='catalogus', ar='catalogue', ka='catalogue'),
 }
 
@@ -113,6 +114,27 @@ SEARCH_T['nl'] = dict(open='Producten zoeken', ph='Productnaam, modelcode of cat
 SEARCH_T['ka'] = dict(open='პროდუქტის ძიება', ph='პროდუქტის სახელი, მოდელის კოდი ან კატეგორია…', none='შედეგი ვერ მოიძებნა. სცადეთ სხვა სიტყვა ან მოგვწერეთ.', hint='მაგ. ზეითუნი, სარკე, OG-2', close='დახურვა', n='შედეგი')
 OLD_H.update(nl='Onze andere accounts', ka='ჩვენი სხვა ანგარიშები')
 VID_H.update(nl=('Productvideo', 'Video afspelen'), ka=('პროდუქტის ვიდეო', 'ვიდეოს ჩართვა'))
+BLOG_T = {
+ 'tr': dict(nav='Makaleler', h='Makaleler', lead='Mağaza ekipmanı seçerken işinize yarayacak rehberler ve uygulamalardan örnekler.', read='Makaleyi oku', rel='Bu yazıda geçen ürünler', by='Reyonfix ekibi', more='Diğer makaleler', months=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık']),
+ 'en': dict(nav='Articles', h='Articles', lead='Guides and examples from real projects to help you choose store equipment.', read='Read the article', rel='Products in this article', by='Reyonfix team', more='More articles', months=['January','February','March','April','May','June','July','August','September','October','November','December']),
+ 'de': dict(nav='Ratgeber', h='Ratgeber', lead='Ratgeber und Beispiele aus echten Projekten für die Wahl Ihrer Ladeneinrichtung.', read='Artikel lesen', rel='Produkte aus diesem Artikel', by='Reyonfix-Team', more='Weitere Artikel', months=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember']),
+ 'fr': dict(nav='Articles', h='Articles', lead='Guides et exemples de projets réels pour bien choisir votre agencement de magasin.', read='Lire l’article', rel='Produits cités dans cet article', by='L’équipe Reyonfix', more='Autres articles', months=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']),
+ 'nl': dict(nav='Artikelen', h='Artikelen', lead='Gidsen en voorbeelden uit echte projecten die u helpen bij het kiezen van winkelinrichting.', read='Lees het artikel', rel='Producten in dit artikel', by='Team Reyonfix', more='Meer artikelen', months=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december']),
+ 'ar': dict(nav='مقالات', h='مقالات', lead='أدلة وأمثلة من مشاريع حقيقية تساعدك على اختيار تجهيزات متجرك.', read='اقرأ المقال', rel='المنتجات الواردة في هذا المقال', by='فريق Reyonfix', more='مقالات أخرى', months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']),
+ 'ka': dict(nav='სტატიები', h='სტატიები', lead='გზამკვლევები და რეალური პროექტების მაგალითები მაღაზიის აღჭურვილობის შესარჩევად.', read='სტატიის წაკითხვა', rel='ამ სტატიაში ნახსენები პროდუქტები', by='Reyonfix-ის გუნდი', more='სხვა სტატიები', months=['იანვარი','თებერვალი','მარტი','აპრილი','მაისი','ივნისი','ივლისი','აგვისტო','სექტემბერი','ოქტომბერი','ნოემბერი','დეკემბერი']),
+}
+def load_articles():
+    out = []
+    d = os.path.join(ROOT, 'content', 'articles')
+    if os.path.isdir(d):
+        for f in sorted(os.listdir(d)):
+            if f.endswith('.json'):
+                out.append(json.load(open(os.path.join(d, f), encoding='utf-8')))
+    return sorted(out, key=lambda a: a['date'], reverse=True)
+ARTICLES = load_articles()
+def fmt_date(L, iso):
+    y, m, d = iso.split('-')
+    return f"{int(d)} {BLOG_T[L]['months'][int(m) - 1]} {y}"
 SEARCH_ICO = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>'
 
 SOCIAL_SVG = {
@@ -159,6 +181,7 @@ TPL['base'] = r'''<!doctype html>
 <li><a href="{{ r(p_products) }}"{% if active=='products' %} aria-current="page"{% endif %}>{{ t.nav_products }}</a></li>
 <li><a href="{{ r(p_about) }}"{% if active=='about' %} aria-current="page"{% endif %}>{{ t.nav_about }}</a></li>
 <li><a href="{{ r(p_catalog) }}"{% if active=='catalog' %} aria-current="page"{% endif %}>{{ t.nav_catalog }}</a></li>
+<li><a href="{{ r(p_blog) }}"{% if active=='blog' %} aria-current="page"{% endif %}>{{ bt.nav }}</a></li>
 <li><a href="{{ r(p_contact) }}"{% if active=='contact' %} aria-current="page"{% endif %}>{{ t.nav_contact }}</a></li>
 </ul></nav>
 <div class="srch" id="srch" role="search" data-idx="{{ r('/' ~ L ~ '/search.json') }}?v={{ idx_v }}" data-root="{{ r('/') }}" data-none="{{ st.none }}" data-n="{{ st.n }}">
@@ -176,7 +199,7 @@ TPL['base'] = r'''<!doctype html>
 <div class="fgrid">
 <div><a class="logo" href="{{ r(home) }}">{{ logo|safe }}<span>Reyon<b>fix</b></span></a><p style="margin-top:12px;max-width:320px">{{ t.footer_about }}</p></div>
 <div><h2>{{ t.nav_products }}</h2><ul>{% for c in fcats %}<li><a href="{{ r(c.path) }}">{{ c.name }}</a></li>{% endfor %}</ul></div>
-<div><h2>Reyonfix</h2><ul><li><a href="{{ r(p_products) }}">{{ t.all_products }}</a></li><li><a href="{{ r(p_about) }}">{{ t.nav_about }}</a></li><li><a href="{{ r(p_catalog) }}">{{ t.nav_catalog }}</a></li><li><a href="{{ r(p_contact) }}">{{ t.nav_contact }}</a></li></ul></div>
+<div><h2>Reyonfix</h2><ul><li><a href="{{ r(p_products) }}">{{ t.all_products }}</a></li><li><a href="{{ r(p_about) }}">{{ t.nav_about }}</a></li><li><a href="{{ r(p_catalog) }}">{{ t.nav_catalog }}</a></li><li><a href="{{ r(p_blog) }}">{{ bt.nav }}</a></li><li><a href="{{ r(p_contact) }}">{{ t.nav_contact }}</a></li></ul></div>
 <div><h2>{{ t.nav_contact }}</h2><ul><li>{{ c.street }}, {{ c.postal }} {{ c.city }} / {{ c.region }}</li><li><a class="ltr" href="tel:{{ c.phone1|replace(' ','') }}">{{ c.phone1 }}</a></li><li><a class="ltr" href="{{ wa_general }}" target="_blank" rel="noopener">{{ c.mobile }}</a></li><li><a href="mailto:{{ c.email }}">{{ c.email }}</a></li></ul>
 <div class="social">{% for n, u in c.social %}<a class="s-{{ n|lower }}" href="{{ u }}" target="_blank" rel="noopener me" aria-label="{{ n }}" title="{{ n }}">{{ social_svg[n]|safe }}</a>{% endfor %}<a class="s-whatsapp" href="{{ wa_general }}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">{{ social_svg['WhatsApp']|safe }}</a></div><p class="social-old">{{ old_h }}: {% for n, u in c.social_old %}<a href="{{ u }}" target="_blank" rel="noopener">{{ n }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
 </div>
@@ -349,6 +372,27 @@ TPL['about'] = r'''{% extends "base" %}{% block main %}
 {{ ctabox() }}
 {% endblock %}'''
 
+TPL['blog'] = r'''{% extends "base" %}{% block main %}
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ r(home) }}">{{ t.home }}</a></li><li aria-current="page">{{ bt.h }}</li></ol></nav>
+<div class="phead"><h1 class="h1">{{ bt.h }}</h1><p class="lead">{{ bt.lead }}</p></div>
+<div class="bl-grid">{% for a in arts %}<a class="bl-card" href="{{ r(a.path) }}"><div class="bl-im"><img src="{{ r(a.img) }}" alt="{{ a.alt }}" loading="lazy" width="700" height="700"></div><div class="bl-tx"><time datetime="{{ a.date }}">{{ a.datef }}</time><h2>{{ a.title }}</h2><p>{{ a.desc }}</p><span class="bl-more">{{ bt.read }} ›</span></div></a>{% endfor %}</div>
+<div style="height:90px"></div></div>
+{{ ctabox() }}
+{% endblock %}'''
+
+TPL['article'] = r'''{% extends "base" %}{% block main %}
+<article class="wrap art">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ r(home) }}">{{ t.home }}</a></li><li><a href="{{ r(p_blog) }}">{{ bt.h }}</a></li><li aria-current="page">{{ a.title }}</li></ol></nav>
+<header class="art-h"><p class="eyebrow"><time datetime="{{ a.date }}">{{ a.datef }}</time> · {{ bt.by }}</p><h1 class="h1">{{ a.title }}</h1><p class="lead">{{ a.desc }}</p></header>
+<figure class="art-fig"><img src="{{ r(a.img) }}" alt="{{ a.alt }}" width="1400" height="1400"></figure>
+<div class="art-body">{% for kind, val in a.body %}{% if kind == 'h2' %}<h2>{{ val }}</h2>{% elif kind == 'ul' %}<ul>{% for i in val %}<li>{{ i }}</li>{% endfor %}</ul>{% else %}<p>{{ val }}</p>{% endif %}{% endfor %}
+<p class="art-cta"><a class="btn btn-p" href="{{ wa_link }}" target="_blank" rel="noopener">{{ t.btn_whatsapp }}</a></p></div>
+</article>
+{% if related %}<section class="st-sec"><div class="wrap"><h2 class="h2" style="margin-bottom:24px">{{ bt.rel }}</h2><div class="grid">{% for p in related %}{{ card(p) }}{% endfor %}</div></div></section>{% endif %}
+{{ ctabox() }}
+{% endblock %}'''
+
 TPL['contact'] = r'''{% extends "base" %}{% block main %}
 <div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{ r(home) }}">{{ t.home }}</a></li><li aria-current="page">{{ t.contact_h }}</li></ol></nav>
@@ -383,7 +427,7 @@ TPL['ctabox'] = r'''{% macro ctabox() %}<section style="padding-top:0"><div clas
 TPL['404'] = r'''{% extends "base" %}{% block main %}<section class="center"><div class="wrap"><h1 class="h1">404</h1><p class="lead" style="margin:16px auto 28px">{{ t.not_found }}</p><a class="btn btn-p" href="{{ r(home) }}">{{ t.back_home }}</a></div></section>{% endblock %}'''
 
 # makroları her şablona ekle
-for k in ['home', 'products', 'category', 'product', 'about', 'catalog']:
+for k in ['home', 'products', 'category', 'product', 'about', 'catalog', 'blog', 'article']:
     TPL[k] = TPL[k].replace('{% extends "base" %}', '{% extends "base" %}{% from "macros" import card, stcard, pads, catnavbar, onlyrow with context %}{% from "ctabox" import ctabox with context %}', 1)
 for k in ['contact', '404']:
     TPL[k] = TPL[k].replace('{% extends "base" %}', '{% extends "base" %}{% from "ctabox" import ctabox with context %}', 1)
@@ -449,7 +493,7 @@ def page_ctx(L, cur, alts_paths, title, desc, active=None, ogimg=None, ogtype='w
     return dict(L=L, t=t, c=CONTACT, r=r, title=title, desc=desc[:158], canonical=absu(cur), alts=alts, langlinks=langlinks,
                 langnames=LANG_NAMES, locale=LOCALE[L], ogimg=ogimg, ogtype=ogtype, jsonld=[ld(j) for j in (jsonld or [])],
                 noindex=NOINDEX, active=active, logo=LOGO, chat=CHAT, home=path_home(L), p_products=path_products(L),
-                p_about=path_page(L, 'about'), p_contact=path_page(L, 'contact'), p_catalog=path_page(L, 'catalog'),
+                p_about=path_page(L, 'about'), p_contact=path_page(L, 'contact'), p_catalog=path_page(L, 'catalog'), p_blog=path_page(L, 'blog'), bt=BLOG_T[L],
                 wa_general=wa(t['wa_general']), wa_link=wa_link, fcats=fcats,
                 x=XT[L], s=ST[L], icons_svg=ICOSVG, catnav=navicons(L), social_svg=SOCIAL_SVG, old_h=OLD_H[L], ai_html=AI_HTML[L])
 
@@ -605,6 +649,30 @@ def build():
             ctx.update(img=dict(l='/img/' + img['l'], r=img['r']), catalog_url=CATALOG_URL[L], catalogs=CATALOG_URL, langs=LANGS)
             write(cur, env.get_template(tpl).render(**ctx)); sitemap.append((cur, alts))
 
+        # makaleler
+        bt = BLOG_T[L]
+        def art_path(L2, a): return f"{path_page(L2, 'blog')}{a['slugs'][L2]}/"
+        arts = [a for a in ARTICLES if L in a['titles']]
+        aview = [dict(path=art_path(L, a), title=a['titles'][L], desc=a['descs'][L], date=a['date'], datef=fmt_date(L, a['date']),
+                      img='/' + a['image'].replace('.jpg', '.webp'), alt=a['image_alt'][L]) for a in arts]
+        cur = path_page(L, 'blog'); alts = {l2: path_page(l2, 'blog') for l2 in LANGS}
+        ctx = page_ctx(L, cur, alts, f"{bt['h']} · Reyonfix", bt['lead'], active='blog',
+                       jsonld=[crumbs_ld([(t['home'], path_home(L)), (bt['h'], cur)])])
+        ctx.update(arts=aview)
+        write(cur, env.get_template('blog').render(**ctx)); sitemap.append((cur, alts))
+        for a, av in zip(arts, aview):
+            cur = av['path']; alts = {l2: art_path(l2, a) for l2 in LANGS if l2 in a['titles']}
+            art_ld = {"@context": "https://schema.org", "@type": "Article", "headline": av['title'], "description": av['desc'],
+                      "image": [absu('/' + a['image'])], "datePublished": a['date'], "dateModified": a['date'], "inLanguage": L,
+                      "author": {"@type": "Organization", "name": "Reyonfix", "url": BASE}, "publisher": {"@type": "Organization", "name": "Reyonfix", "url": BASE},
+                      "mainEntityOfPage": absu(cur)}
+            ctx = page_ctx(L, cur, alts, f"{av['title']} · Reyonfix", av['desc'], active='blog', ogimg=absu('/media/articles/vitamin-bar-og.jpg') if a['id'] == 1 else absu('/' + a['image']),
+                           ogtype='article', jsonld=[crumbs_ld([(t['home'], path_home(L)), (bt['h'], path_page(L, 'blog')), (av['title'], cur)]), art_ld],
+                           wa_link=wa(av['title'] + ' – ' + t['wa_general']))
+            rel_items = [pview(L, BYID[i]) for i in a.get('related', []) if i in BYID and L in BYID[i]['names']]
+            ctx.update(a=dict(av, body=a['bodies'][L]), related=rel_items)
+            write(cur, env.get_template('article').render(**ctx)); sitemap.append((cur, alts))
+
         # 404
         ctx = page_ctx(L, f'/{L}/404.html', {l2: path_home(l2) for l2 in LANGS}, f"404 · Reyonfix", t['not_found'])
         ctx['noindex'] = True
@@ -629,6 +697,8 @@ def build():
                 shutil.copy(CACHE + '/' + f, DIST + '/img/' + f)
         if os.path.isdir(ROOT + '/katalog'):
             shutil.copytree(ROOT + '/katalog', DIST + '/katalog')
+        if os.path.isdir(ROOT + '/media/articles'):
+            shutil.copytree(ROOT + '/media/articles', DIST + '/media/articles')
         if os.path.isdir(ROOT + '/admin'):
             shutil.copytree(ROOT + '/admin', DIST + '/admin')
         if os.path.isdir(ROOT + '/yonetim'):
