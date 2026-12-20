@@ -16,70 +16,102 @@
     "ka": "მოძრავი მწვანილის სადგამი დანისლვის სისტემით"
   },
   "descs": {
-    "tr": "Sisleme sistemiyle yeşilliği daha uzun süre taze tutan reyon.",
-    "en": "Misting system keeps leafy greens fresh for longer.",
-    "de": "Das Sprühnebelsystem hält Blattgemüse länger frisch.",
-    "fr": "La brumisation garde les légumes-feuilles frais plus longtemps.",
-    "ar": "نظام الرذاذ يحافظ على نضارة الخضار الورقية لفترة أطول.",
-    "nl": "Het vernevelingssysteem houdt bladgroenten langer vers.",
-    "ka": "დანისლვის სისტემა მწვანილს უფრო დიდხანს ინახავს ახალს."
+    "tr": "Sisleme sistemi ve gizli su haznesiyle maydanoz, marul, roka gibi yeşillikleri gün boyu taze tutan tekerlekli reyon.",
+    "en": "A mobile greens unit whose misting system and hidden water tank keep parsley, lettuce and rocket fresh all day.",
+    "de": "Mobiler Stand, dessen Sprühnebel und verdeckter Wassertank Petersilie, Salat und Rucola den ganzen Tag frisch halten.",
+    "fr": "Présentoir mobile dont la brumisation et le réservoir caché gardent persil, salade et roquette frais toute la journée.",
+    "ar": "ستاند متنقل يحافظ بنظام الرذاذ وخزان الماء المخفي على نضارة البقدونس والخس والجرجير طوال اليوم.",
+    "nl": "Verrijdbaar meubel waarvan de vernevelaar en het verborgen watertank peterselie, sla en rucola de hele dag vers houden.",
+    "ka": "მოძრავი სადგამი, რომლის დანისლვის სისტემა და ფარული წყლის ავზი ოხრახუშს, სალათასა და რუკოლას მთელი დღე ახალს ინახავს."
   },
   "images": [
     "media/products/tekerlekli-sisleme-sistemli-yesillik-reyonu-1.webp",
+    "media/products/tekerlekli-sisleme-sistemli-yesillik-reyonu-5.webp",
+    "media/products/tekerlekli-sisleme-sistemli-yesillik-reyonu-6.webp",
+    "media/products/tekerlekli-sisleme-sistemli-yesillik-reyonu-7.webp",
+    "media/products/tekerlekli-sisleme-sistemli-yesillik-reyonu-8.webp",
     "media/products/tekerlekli-sisleme-sistemli-yesillik-reyonu-2.webp",
     "media/products/tekerlekli-sisleme-sistemli-yesillik-reyonu-4.webp"
   ],
   "old_url": "https://manavreyonu.com.tr/urun/market-tekerli-orta-alan-manav-yesil-sebze-sislemeli-reyon/",
   "details": {
-    "tr": "Tekerlekli Sisleme Sistemli Yeşillik Reyonu, meyve ve sebzeyi taze, bol ve düzenli göstermek için tasarlandı. Sisleme sistemiyle yeşilliği daha uzun süre taze tutan reyon. Sisleme sistemi yeşilliklerin tazeliğini daha uzun korur. Tekerlekleri sayesinde mağaza içinde ya da dükkân önünde kolayca yer değiştirir.\n\nÜrün, mağazanızın ölçüsüne, rengine ve konseptine göre İstanbul’daki fabrikamızda üretilir; teslimat ve montajı kendi ekibimiz yapar. Teklif için ürün kodunu, ölçülerinizi ve varsa mağaza fotoğraflarınızı WhatsApp’tan gönderebilirsiniz.",
-    "en": "Mobile Greens Unit with Misting is designed to show fruit and vegetables fresh, plentiful and tidy. Misting system keeps leafy greens fresh for longer. The misting system keeps greens fresh for longer. Its castors let you move it easily around the store or out to the shopfront.\n\nIt is built in our Istanbul factory to your store’s dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
-    "de": "Mobiler Blattgemüsestand mit Sprühnebel wurde entwickelt, um Obst und Gemüse frisch, üppig und ordentlich zu präsentieren. Das Sprühnebelsystem hält Blattgemüse länger frisch. Das Sprühnebelsystem hält Blattgemüse länger frisch. Dank der Rollen lässt sie sich im Laden oder vor dem Geschäft leicht versetzen.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
-    "fr": "Présentoir mobile à brumisation : une solution conçue pour présenter fruits et légumes de façon fraîche, abondante et ordonnée. La brumisation garde les légumes-feuilles frais plus longtemps. La brumisation garde les légumes verts frais plus longtemps. Grâce à ses roulettes, il se déplace facilement dans le magasin ou devant la vitrine.\n\nIl est fabriqué dans notre usine d’Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
-    "ar": "ستاند متنقل للخضار الورقية بنظام رذاذ: صُمِّم لعرض الخضار والفواكه بشكل طازج ووفير ومرتب. نظام الرذاذ يحافظ على نضارة الخضار الورقية لفترة أطول. يحافظ نظام الرذاذ على نضارة الخضار الورقية لفترة أطول. بفضل عجلاته يمكن نقله بسهولة داخل المتجر أو أمامه.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
-    "nl": "Verrijdbaar bladgroentemeubel met vernevelaar is ontworpen om groente en fruit vers, overvloedig en overzichtelijk te tonen. Het vernevelingssysteem houdt bladgroenten langer vers. Het vernevelingssysteem houdt de groenten langer vers. Dankzij de wielen verplaatst u het eenvoudig door de winkel of naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
-    "ka": "მოძრავი მწვანილის სადგამი დანისლვის სისტემით შექმნილია იმისთვის, რომ ხილი და ბოსტნეული ახალი, უხვი და მოწესრიგებული ჩანდეს. დანისლვის სისტემა მწვანილს უფრო დიდხანს ინახავს ახალს. დანისლვის სისტემა მწვანილს უფრო დიდხანს ინახავს ახალს. ბორბლების წყალობით ადვილად გადააადგილებთ მაღაზიაში ან შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
+    "tr": "Tekerlekli Sisleme Sistemli Yeşillik Reyonu, maydanoz, dereotu, marul, roka, nane ve taze soğan gibi hızlı solan ürünleri gün boyu canlı ve diri göstermek için tasarlandı. Reyonun üstündeki ince sisleme hattı yeşilliklere düzenli aralıklarla su zerrecikleri püskürtür; ürün kurumaz, ağırlık kaybı ve fire azalır.\n\nTeşhir yüzeyi paslanmaz çelikten, delikli ve kademeli tepsilerden oluşur. Delikler fazla suyu aşağı süzer, böylece yapraklar suda beklemez ve çürümez. Kademeli yapı arkadaki ürünlerin de görünmesini sağlar; müşteri tezgaha yaklaşmadan tüm çeşidi görür. Ön ve yanlardaki şeffaf koruma camları ürünü dağılmaya karşı korurken görünürlüğü kesmez.\n\nAlt bölümde kapaklı bir dolap bulunur. Sisleme sisteminin su bidonları ve pompası bu dolabın içinde gizlenir; müşteri tarafında hortum ya da kablo görünmez, su ikmali de kapağı açıp bidonu değiştirmek kadar kolaydır. Bu sayede reyonu sabit bir su tesisatına bağlamanız gerekmez.\n\nGövde antrasit boyalı metal ve ahşap görünümlü yatay çıtalardan oluşur; hem modern marketlerde hem butik manavlarda şık durur. Sağlam tekerlekleri sayesinde reyon temizlik sırasında, kampanya dönemlerinde ya da sabahları dükkan önüne kolayca taşınır.\n\nÜrün, mağazanızın ölçüsüne, rengine ve konseptine göre İstanbul Sancaktepe'deki fabrikamızda üretilir; teslimat ve montajı kendi ekibimiz yapar. Teklif için ürün kodunu, ölçülerinizi ve varsa mağaza fotoğraflarınızı WhatsApp'tan gönderebilirsiniz.",
+    "en": "The Mobile Greens Unit with Misting is designed to keep fast-wilting produce such as parsley, dill, lettuce, rocket, mint and spring onions looking lively all day. A fine misting line above the display sprays water droplets at regular intervals, so the greens do not dry out and weight loss and waste are reduced.\n\nThe display surface is made of perforated, stepped stainless-steel trays. The perforations drain excess water, so leaves never sit in water and rot. The stepped layout keeps the back rows visible, letting shoppers see the whole range at a glance. Clear guard panels at the front and sides keep produce in place without blocking the view.\n\nThe lower section is a cabinet with doors. The misting system's water containers and pump are hidden inside, so no hoses or cables are visible to shoppers, and refilling is as simple as opening the door and swapping a container. The unit does not need a fixed water connection.\n\nThe body combines anthracite powder-coated metal with horizontal wood-look slats, suiting both modern supermarkets and boutique greengrocers. Sturdy castors make it easy to move for cleaning, promotions or out to the shopfront in the morning.\n\nIt is built in our Istanbul factory to your store's dimensions, colours and concept, and delivered and installed by our own team. For a quote, send us the product code, your measurements and any store photos via WhatsApp.",
+    "de": "Der mobile Blattgemüsestand mit Sprühnebel hält schnell welkende Ware wie Petersilie, Dill, Salat, Rucola, Minze und Frühlingszwiebeln den ganzen Tag frisch und ansehnlich. Eine feine Sprühnebelleitung über der Auslage versprüht in regelmäßigen Abständen Wassertröpfchen – das Grün trocknet nicht aus, Gewichtsverlust und Schwund sinken.\n\nDie Auslagefläche besteht aus gelochten, gestuften Edelstahlschalen. Überschüssiges Wasser läuft durch die Löcher ab, die Blätter stehen nie im Wasser und faulen nicht. Durch die Stufen bleiben auch die hinteren Reihen sichtbar. Klare Schutzscheiben vorne und seitlich halten die Ware an ihrem Platz, ohne die Sicht zu verdecken.\n\nIm Unterteil befindet sich ein Schrank mit Türen. Wasserkanister und Pumpe des Sprühsystems sind darin verborgen – für Kunden sind keine Schläuche oder Kabel sichtbar, und das Nachfüllen ist so einfach wie ein Kanisterwechsel. Ein fester Wasseranschluss ist nicht nötig.\n\nDer Korpus aus anthrazit beschichtetem Metall mit waagerechten Leisten in Holzoptik passt in moderne Supermärkte ebenso wie in Feinkost-Obstläden. Dank stabiler Rollen lässt er sich zum Reinigen, für Aktionen oder morgens vor den Laden leicht verschieben.\n\nGefertigt in unserer Fabrik in Istanbul nach Maß, Farbe und Konzept Ihres Geschäfts; Lieferung und Montage übernimmt unser eigenes Team. Für ein Angebot senden Sie uns Produktcode, Maße und gern Fotos Ihres Geschäfts per WhatsApp.",
+    "fr": "Le présentoir mobile à brumisation est conçu pour garder toute la journée bien fraîches les herbes et salades qui flétrissent vite : persil, aneth, laitue, roquette, menthe, oignons nouveaux. Une fine rampe de brumisation au-dessus de l'étal pulvérise régulièrement des gouttelettes d'eau ; les légumes ne se dessèchent pas, la perte de poids et la casse diminuent.\n\nLa surface d'exposition est faite de bacs en inox perforés et étagés. Les perforations évacuent l'excès d'eau : les feuilles ne trempent jamais et ne pourrissent pas. Les gradins laissent voir les rangs arrière, et des protections transparentes à l'avant et sur les côtés maintiennent les produits sans gêner la vue.\n\nLa partie basse est un meuble à portes. Les bidons d'eau et la pompe du système y sont cachés : aucun tuyau ni câble visible côté client, et le remplissage se résume à changer un bidon. Aucun raccordement fixe à l'eau n'est nécessaire.\n\nLa structure associe métal thermolaqué anthracite et lames horizontales aspect bois, pour les supermarchés modernes comme pour les primeurs haut de gamme. De robustes roulettes permettent de le déplacer facilement pour le nettoyage, une promotion ou devant la vitrine le matin.\n\nIl est fabriqué dans notre usine d'Istanbul selon les dimensions, couleurs et concept de votre magasin, puis livré et installé par notre équipe. Pour un devis, envoyez-nous le code produit, vos dimensions et des photos du magasin via WhatsApp.",
+    "ar": "صُمِّم ستاند الخضار الورقية المتنقل بنظام الرذاذ ليحافظ طوال اليوم على نضارة المنتجات سريعة الذبول مثل البقدونس والشبت والخس والجرجير والنعناع والبصل الأخضر. يرش خط رذاذ رفيع فوق العرض قطرات ماء على فترات منتظمة، فلا تجف الخضار ويقل فقدان الوزن والهدر.\n\nسطح العرض مصنوع من صوانٍ مدرّجة مثقّبة من الفولاذ المقاوم للصدأ. تصرّف الثقوب الماء الزائد فلا تبقى الأوراق في الماء ولا تتعفن، ويُبقي التدرّج الصفوف الخلفية ظاهرة. ألواح حماية شفافة في الأمام والجوانب تحفظ المنتجات دون أن تحجب الرؤية.\n\nفي الجزء السفلي خزانة بأبواب تُخفى فيها عبوات الماء ومضخة نظام الرذاذ، فلا تظهر أي خراطيم أو أسلاك للزبائن، ويتم التعبئة بمجرد تبديل العبوة. لا حاجة لتوصيل ثابت بشبكة المياه.\n\nيجمع الهيكل بين معدن مطلي بلون أنثراسايت وشرائح أفقية بمظهر الخشب، فيناسب السوبرماركت الحديث ومحلات الخضار الراقية. وتسهّل العجلات المتينة نقله للتنظيف أو للعروض أو إلى واجهة المحل صباحًا.\n\nيُصنع في مصنعنا في إسطنبول حسب مقاسات متجرك وألوانه وتصميمه، ويتولى فريقنا التسليم والتركيب. للحصول على عرض سعر، أرسل لنا رمز المنتج والمقاسات وصور المتجر إن وُجدت عبر واتساب.",
+    "nl": "Het verrijdbare bladgroentemeubel met vernevelaar houdt snel verwelkende producten zoals peterselie, dille, sla, rucola, munt en lente-uitjes de hele dag fris en aantrekkelijk. Een fijne vernevelingsleiding boven de uitstalling sproeit op vaste tijden waterdruppeltjes, zodat de groenten niet uitdrogen en gewichtsverlies en derving afnemen.\n\nHet uitstalvlak bestaat uit geperforeerde, getrapte bakken van roestvrij staal. Overtollig water loopt via de gaatjes weg, zodat bladeren nooit in het water staan en niet rotten. Door de trappen blijven ook de achterste rijen zichtbaar, en heldere schermen aan voor- en zijkant houden de producten op hun plek zonder het zicht te belemmeren.\n\nOnderin zit een kast met deuren. De waterbussen en de pomp van het systeem zitten daarin verborgen: de klant ziet geen slangen of kabels, en bijvullen is niet meer dan een bus wisselen. Een vaste wateraansluiting is niet nodig.\n\nDe behuizing combineert antraciet gepoedercoat metaal met horizontale latten in houtlook en past zowel in moderne supermarkten als in luxe groentezaken. Dankzij stevige wielen is het meubel gemakkelijk te verplaatsen voor schoonmaak, acties of 's ochtends naar de winkelpui.\n\nHet wordt in onze fabriek in Istanbul gebouwd op de maten, kleuren en het concept van uw winkel, en door ons eigen team geleverd en geplaatst. Stuur ons voor een offerte de productcode, uw maten en eventueel foto's van de winkel via WhatsApp.",
+    "ka": "მოძრავი მწვანილის სადგამი დანისლვის სისტემით შექმნილია იმისთვის, რომ სწრაფად ჭკნობადი პროდუქტი — ოხრახუში, კამა, სალათა, რუკოლა, პიტნა და მწვანე ხახვი — მთელი დღე ახალი და ცოცხალი ჩანდეს. ვიტრინის ზემოთ განთავსებული დანისლვის ხაზი რეგულარულად აფრქვევს წყლის წვეთებს, ამიტომ მწვანილი არ შრება და დანაკარგი მცირდება.\n\nსაჩვენებელი ზედაპირი შედგება უჟანგავი ფოლადის პერფორირებული, საფეხურებიანი ლანგრებისგან. ნახვრეტები ზედმეტ წყალს ატარებს, ფოთლები წყალში არ დგას და არ ლპება. საფეხურები უკანა რიგებსაც ხილულს ხდის, ხოლო წინა და გვერდითი გამჭვირვალე დამცავი პანელები პროდუქტს ადგილზე აკავებს ხედვის შეზღუდვის გარეშე.\n\nქვედა ნაწილში კარიანი კარადაა, სადაც დამალულია სისტემის წყლის ბიდონები და ტუმბო — მომხმარებელი ვერ ხედავს შლანგებს ან კაბელებს, შევსება კი მხოლოდ ბიდონის შეცვლაა. სტაციონარული წყალმომარაგება საჭირო არ არის.\n\nკორპუსი აერთიანებს ანტრაციტისფერ მეტალს და ხის იმიტაციის ჰორიზონტალურ ზოლებს, რაც თანამედროვე სუპერმარკეტსაც და ბუტიკ მაღაზიასაც უხდება. მყარი ბორბლების წყალობით ადვილად გადააადგილებთ დასუფთავებისას, აქციების დროს ან დილით მაღაზიის შესასვლელთან.\n\nმზადდება ჩვენს სტამბოლის ქარხანაში თქვენი მაღაზიის ზომების, ფერებისა და კონცეფციის მიხედვით, მიწოდებასა და მონტაჟს კი ჩვენი გუნდი ასრულებს. ფასის შეთავაზებისთვის გამოგვიგზავნეთ პროდუქტის კოდი, ზომები და, თუ გაქვთ, მაღაზიის ფოტოები WhatsApp-ით."
   },
   "features": {
     "tr": [
       "Orta alan (ada) kullanımı",
       "Tekerlekli, kolay taşınır",
       "Sisleme (nemlendirme) sistemi",
+      "Paslanmaz çelik, delikli ve kademeli tepsiler (su süzülür)",
+      "Alt dolapta gizli su haznesi ve pompa – tesisat gerekmez",
+      "Ön ve yanlarda şeffaf koruma camları",
+      "Antrasit gövde, ahşap görünümlü çıta kaplama",
       "Ölçü, renk ve malzeme projeye göre belirlenir"
     ],
     "en": [
       "Island / mid-floor use",
       "On castors, easy to move",
       "Misting system",
+      "Perforated, stepped stainless-steel trays (water drains away)",
+      "Hidden water tank and pump in the base cabinet – no plumbing needed",
+      "Clear guard panels at front and sides",
+      "Anthracite body with wood-look slat cladding",
       "Size, colour and materials tailored to your project"
     ],
     "de": [
       "Für die Raummitte (Insel)",
       "Auf Rollen, leicht zu verschieben",
       "Sprühnebelsystem",
+      "Gelochte, gestufte Edelstahlschalen (Wasser läuft ab)",
+      "Verdeckter Wassertank und Pumpe im Unterschrank – kein Wasseranschluss nötig",
+      "Klare Schutzscheiben vorne und seitlich",
+      "Anthrazitfarbener Korpus mit Leisten in Holzoptik",
       "Maße, Farbe und Material nach Projekt"
     ],
     "fr": [
       "Utilisation en îlot central",
       "Sur roulettes, facile à déplacer",
       "Système de brumisation",
+      "Bacs inox perforés et étagés (l'eau s'écoule)",
+      "Réservoir et pompe cachés dans le meuble bas – sans raccordement",
+      "Protections transparentes à l'avant et sur les côtés",
+      "Structure anthracite et lames aspect bois",
       "Dimensions, couleurs et matériaux selon votre projet"
     ],
     "ar": [
       "للاستخدام في وسط المتجر",
       "بعجلات وسهل التنقل",
       "نظام رذاذ للترطيب",
+      "صوانٍ مدرّجة مثقّبة من الستانلس (تصريف الماء)",
+      "خزان ماء ومضخة مخفيان في الخزانة السفلية – دون توصيلات",
+      "ألواح حماية شفافة في الأمام والجوانب",
+      "هيكل أنثراسايت مع شرائح بمظهر الخشب",
       "المقاس واللون والخامات حسب مشروعك"
     ],
     "nl": [
       "Voor eiland / midden in de winkel",
       "Op wielen, gemakkelijk te verplaatsen",
       "Vernevelingssysteem",
+      "Geperforeerde, getrapte rvs-bakken (water loopt weg)",
+      "Verborgen watertank en pomp in de onderkast – geen aansluiting nodig",
+      "Heldere schermen aan voor- en zijkant",
+      "Antraciet behuizing met latten in houtlook",
       "Maat, kleur en materialen afgestemd op uw project"
     ],
     "ka": [
       "კუნძულოვანი / დარბაზის ცენტრში გამოსაყენებელი",
       "ბორბლებზე, ადვილად გადასაადგილებელი",
       "დანისლვის (დატენიანების) სისტემა",
+      "უჟანგავი ფოლადის პერფორირებული, საფეხურებიანი ლანგრები",
+      "ფარული წყლის ავზი და ტუმბო ქვედა კარადაში – წყალგაყვანილობა არ სჭირდება",
+      "გამჭვირვალე დამცავი პანელები წინ და გვერდებზე",
+      "ანტრაციტისფერი კორპუსი, ხის იმიტაციის ზოლები",
       "ზომა, ფერი და მასალა თქვენი პროექტის მიხედვით"
     ]
   },
